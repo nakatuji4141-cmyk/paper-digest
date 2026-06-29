@@ -1,0 +1,6 @@
+# 実行のたびに再生成される中間生成物
+raw_papers.json
+
+# Python バイトコード
+__pycache__/
+*.pyc
