@@ -34,7 +34,7 @@ QUERIES = [
     "canopy arthropod community assembly",
 ]
 # 「あなたのメールアドレス」を入れると OpenAlex の優先レーンを使えます（任意）
-MAILTO = "your-email@example.com"
+MAILTO = "nakatuji.4141@gmail.com"
 MAX_PER_QUERY = 25
 # 雑誌の足切り。OpenAlex の 2yr_mean_citedness（計算方法はIFとほぼ同じ）で代用する。
 # 真のClarivate IFは有料DB専売のため無料APIでは取得不可。これは実質的な近似値。
