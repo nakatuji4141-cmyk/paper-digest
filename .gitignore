@@ -1,0 +1,2 @@
+# 中間生成物（毎回 fetch_papers.py が再生成するためコミット不要）
+raw_papers.json
