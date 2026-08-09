@@ -1,0 +1,307 @@
+[
+  {
+    "id": "https://openalex.org/W7172528298",
+    "title": "FunEndo: A Comprehensive Global-Scale Fungal Endophyte Repository",
+    "authors": [
+      "Mahdieh S. Hosseyni Moghaddam"
+    ],
+    "venue": "Fungal Diversity",
+    "source_id": "https://openalex.org/S150033744",
+    "if_proxy": 18.18,
+    "date": "2026-08-05",
+    "doi": "https://doi.org/10.65390/fdiv.2026.136016",
+    "oa_url": "https://www.bioacad.com/article/preview/10.65390/fdiv.2026.136016",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Fungal endophytes are ubiquitous plant symbionts with critical ecological roles in natural and managed ecosystems. Despite their importance, global patterns of diversity, host interactions, and environmental determinants remain poorly understood. Here, we present FunEndo, a comprehensive repository integrating ~105,000 records from over 4,500 studies, encompassing ~4,300 species across ~1,700 genera from ~4,100 plant species. Analyses reveal strong dominance of Ascomycota (91–95%) over Basidiomycota, with Sordariomycetes and Dothideomycetes as the most prevalent classes. Organ specificity across 1,359 fungal genera identified 201 genera (14.8%) significantly enriched in at least one organ (FDR &lt; 0.05), indicating non-random distributions. Normalized association profiles show plant organs act as discrete ecological niches, with fungal genera ranging from strict organ specialists to generalists across multiple tissues. Across datasets, 965 fungal genera were reported from multiple hosts. An association-based permutation test combined with bipartite network modularity analysis revealed no significant phylogenetic structuring of fungal–host associations (p &gt; 0.25), indicating that while interactions form distinct assemblages, community assembly is largely independent of host evolutionary relatedness and likely shaped by ecological filtering, environmental context, geographic overlap, and functional trait matching. Distance-based redundancy analysis further showed that community composition is influenced by host organ, growth form, climatic variables, and spatial structure, with organ identity as a primary determinant. Despite these factors, substantial residual variation remained, reflecting additional ecological and stochastic processes. FunEndo provides a global framework for exploring fungal endophyte diversity, highlighting organ specificity, weak phylogenetic constraints, and the influence of environmental and spatial processes, emphasizing the complexity of endophyte communities and the value of integrative, large-scale data assembly.",
+    "score": 11.0
+  },
+  {
+    "id": "https://openalex.org/W7172515941",
+    "title": "Decoupling of aboveground and belowground intraspecific trait variation along richness gradients in plants",
+    "authors": [
+      "Jing Yang",
+      "Jia Yao",
+      "Congling Zhang",
+      "Xiya Wang",
+      "Guochun Shen"
+    ],
+    "venue": "Annals of Botany",
+    "source_id": "https://openalex.org/S2254258",
+    "if_proxy": 3.04,
+    "date": "2026-08-04",
+    "doi": "https://doi.org/10.1093/aob/mcag246",
+    "oa_url": null,
+    "cited_by": 0,
+    "matched_query": "community ecology",
+    "abstract": "BACKGROUND AND AIMS: How intraspecific trait variation (ITV) responds to species richness remains an unresolved question in community ecology, with two competing expectations: the niche packing hypothesis predicts ITV convergence, while the competitive hierarchy hypothesis predicts divergence. Given distinct competitive mechanisms for light versus soil resources, aboveground and belowground ITV likely exhibit differential responses to species richness. However, empirical research has predominantly focused on aboveground traits, leaving a critical gap in understanding simultaneous aboveground-belowground responses. METHODS: This study addresses these gaps through a three-year controlled seedling experiment in Tiantong, Zhejiang, China, constructing experimental communities across species richness gradients (1, 2, 4, 8 species) and systematically measuring 11 key aboveground and belowground functional traits. KEY RESULTS: Our results reveal an aboveground-belowground decoupling pattern in which plants responded to increasing species richness through greater ITV in traits associated with the aboveground leaf-economics axis, but exhibited more complex belowground responses. Aboveground ITV of mean leaf area and specific leaf area increased significantly with richness, supporting the competitive hierarchy hypothesis. In contrast, ITV of root diameter decreased significantly with richness, indicating trait-specific rather than general support for the niche packing hypothesis. Species richness also drove directional shifts in mean trait values, with aboveground traits shifting toward greater resource acquisition and belowground traits shifting toward thicker-root resource-use strategies. This decoupling indicates plants simultaneously employ divergent strategies in different organ dimensions rather than uniform responses. CONCLUSIONS: The study reconciles long-standing theoretical conflicts by demonstrating that both competitive hierarchy and niche packing operate concurrently but in distinct plant compartments. These findings emphasize the necessity of integrated aboveground-belowground perspectives in explaining species coexistence in diverse communities.",
+    "score": 9.5
+  },
+  {
+    "id": "https://openalex.org/W7196956230",
+    "title": "Parasitic wasp‐associated polydnavirus and venom affect arthropod community assembly on wild cabbage via the caterpillar host",
+    "authors": [
+      "Sarah N. Kalisvaart",
+      "Gabriele Bolletta",
+      "Gabriel Joachim",
+      "Marcel Dicke",
+      "Maximilien A. C. Cuny",
+      "Erik H. Poelman"
+    ],
+    "venue": "Ecological Entomology",
+    "source_id": "https://openalex.org/S30982003",
+    "if_proxy": 2.06,
+    "date": "2026-08-06",
+    "doi": "https://doi.org/10.1111/een.70129",
+    "oa_url": "https://doi.org/10.1111/een.70129",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Abstract Plant responses to insect feeding mediate interactions with other community members and may influence community assembly on the induced plant. Since plants perceive herbivory through damage patterns and salivary components, changes in these herbivore traits, such as caused by parasitism, may alter herbivore‐induced plant‐mediated interactions. Upon parasitism, many parasitoids inject a combination of polydnavirus and venom into their host. In doing so, the host's behaviour and physiology are modified. The injection of polydnavirus has been identified as a prominent driver of plant‐mediated interactions initiated by parasitised herbivores. However, most evidence for such plant‐mediated effects comes from greenhouse or laboratory studies. We investigated the ecological consequences of parasitism and its associated injection components on assembly of arthropod communities in an open‐field setting. We exposed wild Brassica oleracea plants to herbivory by unparasitised Pieris brassicae caterpillars, caterpillars parasitised by Cotesia glomerata , caterpillars injected with polydnavirus and/or venom, and we used uninduced plants as control. We monitored the naturally occurring arthropod community on these plants throughout the growing season, focusing on both overall community composition and the abundance of individual species. Arthropod community composition was marginally affected by components of parasitism and subtle effects were found for interactions with specific herbivore species. Plants damaged by P. brassicae injected with both polydnavirus and venom were colonised more often by Mamestra brassicae caterpillars, Myzus persicae aphids and aphid parasitoids compared to uninduced plants or plants induced by unparasitised P. brassicae caterpillars. Our results show that parasitoid polydnavirus and venom, either alone or in combination, affect colonisation by members of the arthropod community in a natural field setting. These modulating effects deserve attention in future studies that investigate the dynamics of plant‐arthropod communities.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7172349297",
+    "title": "Bat community assembly in the ecotone of two neotropical biodiversity hotspots is determined by environmental filtering rather than historical factors",
+    "authors": [
+      "Daiana Cardoso Silva",
+      "Hernani F. M. Oliveira",
+      "Fabrícius M. C. B. Domingos"
+    ],
+    "venue": "Journal of Animal Ecology",
+    "source_id": "https://openalex.org/S33456383",
+    "if_proxy": 2.63,
+    "date": "2026-08-02",
+    "doi": "https://doi.org/10.1111/1365-2656.70327",
+    "oa_url": "https://doi.org/10.1111/1365-2656.70327",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Ecotones between major biomes represent strong ecological gradients and offer valuable opportunities to investigate the processes structuring biological communities. The ecotone between the Cerrado and the Atlantic Forest is one of the most extensive and biodiverse transition zones in South America. Here, we investigated the assembly processes of bat communities across the Cerrado-Atlantic Forest ecotone, contrasting the predictions of environmental filtering, competitive exclusion, and neutral assembly using a coevolutionary community assembly framework. We also evaluated how environmental and historical variables influence patterns of phylogenetic beta diversity and tested whether abrupt changes in community composition occur along the gradient from the ecotone towards the core areas of both biomes. We found that environmental filtering was better supported than competitive exclusion and neutral models in structuring bat communities within the ecotone. Variation in phylogenetic beta diversity was primarily explained by environmental variables, particularly precipitation seasonality, annual precipitation, annual temperature range, and canopy height. An abrupt change in phylogenetic beta diversity was detected from the ecotone towards the core of the Cerrado biome, whereas no comparable shift was observed towards the Atlantic Forest, indicating that distinct assembly processes operate along gradients associated with these two megadiverse biomes. Our results highlight the dominant role of environmental filtering in shaping bat communities in the Cerrado-Atlantic Forest ecotone and emphasise the importance of accounting for coevolutionary processes when interpreting community assembly patterns in Neotropical biodiversity hotspots.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7196942497",
+    "title": "Environmentally induced dynamics between intraindividual variation and trait means across vegetative, phenological, and floral traits",
+    "authors": [
+      "Charlotte Møller",
+      "Martí March‐Salas",
+      "Mar Sobral",
+      "Judith Haase",
+      "Pieter De Frenne",
+      "J. F. Scheepens"
+    ],
+    "venue": "American Journal of Botany",
+    "source_id": "https://openalex.org/S205086949",
+    "if_proxy": 2.46,
+    "date": "2026-08-07",
+    "doi": "https://doi.org/10.1002/ajb2.70244",
+    "oa_url": "https://doi.org/10.1002/ajb2.70244",
+    "cited_by": 0,
+    "matched_query": "functional diversity community",
+    "abstract": "PREMISE: Intraindividual variation in reiterated structures (e.g., leaves) represents an important dimension of phenotypic variation that contributes to functional diversity and the dynamics of ecological communities. It can be expressed differently across plant traits, but how environmental drivers affect intraindividual variation in different trait types remains unknown. METHODS: Here we subjected Galium odoratum to drought and shading treatments with a full-factorial experimental design to investigate environmental induction of intraindividual variation in vegetative, phenological, and floral traits and the dynamic relationships between trait mean responses and their variation. RESULTS: Intraindividual variation differed in magnitude between trait types, with vegetative traits having the highest variation and floral traits the lowest. Intraindividual variation differed among the environmental treatments with floral traits having the highest variation under control conditions, whereas vegetative traits had the highest amount of variation under the combined drought and early-shading treatment. Relationships between intraindividual variation and trait means varied across most traits and treatments, indicating environmentally induced dynamics in trait expressions. CONCLUSIONS: Intraindividual variation was environmentally inducible and dynamic depending on the treatment, suggesting that plastic responses in intraindividual variation may be an important component for mechanistic adjustments of plants to environmental stresses.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7197018770",
+    "title": "Ecology and bioreceptivity of basaltic rocks from Xitle volcano in Mexico",
+    "authors": [
+      "Maria F. Martínez-Báez Téllez",
+      "María del Pilar Ortega-Larrocea",
+      "Marie-Noëlle Guilbaud",
+      "Laurent Jouffret",
+      "Benjamín van Wyk de Vries"
+    ],
+    "venue": "Scientific Reports",
+    "source_id": "https://openalex.org/S196734849",
+    "if_proxy": 4.78,
+    "date": "2026-08-06",
+    "doi": "https://doi.org/10.1038/s41598-026-48812-9",
+    "oa_url": "https://www.nature.com/articles/s41598-026-48812-9.pdf",
+    "cited_by": 0,
+    "matched_query": "community ecology",
+    "abstract": "Monogenetic basaltic volcanoes, the most common volcano type on Earth, produce rock surfaces with diverse morphological and textural characteristics promoting wide biodiversity. We assess ecological colonization related to volcanic rock bioreceptivity for biological rock crust communities on Xitle volcano (Mexico City). We assessed the five main volcanic geoforms present: crater, lava tube, promontory, crevasse wall and flat lobe. Climatic conditions (insolation, altitude, humidity, temperature) and biological crust diversity were registered. Thin sections were made for rock physical properties: total porosity, pore size and surface texture. Mineral analysis through microprobe and X-ray diffraction was done. For the rock-life interface, we used optical, petrographic, scanning electron and confocal microscopes. The crust communities contain crustose, foliose, powdery and fruticose lichens; mosses, liverworts, algae, cyanobacteria and bacterial biofilms. The rocks vary significantly in porosity, texture and the community structure. Alpha diversity correlates with porosity, except for the tube being a completely different environment. Beta diversity analysis shows most similarity for flat lobe and promontory (43%). We conclude that rock properties like porosity are important for biodiversity and extrinsic factors like geomorphology have a major role. We introduce bioreceptivity study into natural field sites, broadening bioreceptivity research. We show that it is a useful ecological concept to explore the multiple ecological niches of lava flows and we illustrate the great biodiversity of basaltic volcanoes, and by extension the value of basalt for ecological construction.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7172503411",
+    "title": "Female visitors construct the robust architectural core of flower-visitor networks",
+    "authors": [
+      "Shigeki Kishi"
+    ],
+    "venue": "Scientific Reports",
+    "source_id": "https://openalex.org/S196734849",
+    "if_proxy": 4.78,
+    "date": "2026-08-05",
+    "doi": "https://doi.org/10.1038/s41598-026-65433-4",
+    "oa_url": "https://www.nature.com/articles/s41598-026-65433-4_reference.pdf",
+    "cited_by": 0,
+    "matched_query": "community ecology",
+    "abstract": "Abstract Complex ecological community stability is a central issue in ecology. While network robustness is widely evaluated using coextinction models, empirical metrics are highly sensitive to structural artifacts such as network size and connectance. Furthermore, the role of visitor sex in shaping network topology is frequently overlooked. This study investigated the true structural robustness of flower-visitor networks by partitioning them into female and male subnetworks. To rigorously disentangle topological resilience from size-dependent artifacts, empirical robustness metrics against both simulated visitor and flower extinctions were standardized into Z -scores using two distinct null models. While raw empirical measurements misleadingly suggested that the combined full networks were the most robust, null-model standardizations revealed a profound reversal. Against visitor extinctions, female subnetworks demonstrated significantly higher structural robustness than the full networks. This female-driven resilience persisted even when highly abundant eusocial bees were fully excluded. Conversely, this robustness was not observed against flower extinctions, reflecting a trophic asymmetry where plants act as indispensable hubs. These findings provide the first empirical evidence that female foraging behaviors construct the true, highly resilient architectural core of pollination communities.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7172483144",
+    "title": "Historical climatic and human settlement patterns leading up to the extinction of the Arabian leopard in the Sinai Peninsula",
+    "authors": [
+      "Omar Attum",
+      "Brad Bowman",
+      "Alaaeldin Soultan"
+    ],
+    "venue": "Scientific Reports",
+    "source_id": "https://openalex.org/S196734849",
+    "if_proxy": 4.78,
+    "date": "2026-08-05",
+    "doi": "https://doi.org/10.1038/s41598-026-59368-z",
+    "oa_url": "https://www.nature.com/articles/s41598-026-59368-z_reference.pdf",
+    "cited_by": 0,
+    "matched_query": "species coexistence",
+    "abstract": "Information on the environmental and spatial overlap between humans and apex predators can assist in deriving informed repatriation and human-predator coexistence. We used species distribution models to assess the historical (400–499 CE) spatial and environmental niche and overlap between human and Arabian leopard in the Sinai Peninsula, Egypt to better understand potential human-predator conflicts. Further, we assessed the association between the change in precipitation patterns and the change in suitable habitat of leopard and their main prey, Nubian ibex. There was high overlap between humans and leopards in their historical spatial and environmental niche, with roughly 80% of human suitable habitat occurring within the highest leopard habitat suitability. The higher probability of human settlement within 1 km from waterholes likely created the pretext for human-leopard conflicts and hunting of ibex. Leopard habitat suitability was primarily driven by the suitable habitat of its prey, which was shaped by higher precipitation, less extreme temperatures, proximity to waterholes, and increased terrain roughness. The 20th century was the driest during the past 1500 years, which together with other climatic factors, contributed to ibex and leopard distribution shrinking by 20% and 35%, respectively. This climatic change could have further isolated a declining leopard population from the other populations in Arabia and possibly intensified competition with humans over water and prey. It is imperative to derive strategies to increase tolerance of resource overlap during climate change if apex predators are to persist, with the management of native prey and drinking water crucial to minimize human-wildlife conflicts in arid environments.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7172494274",
+    "title": "Mapping Neighborhood Spatial Structure in Traditional Home Gardens Using UAV-Derived 3D Canopy Models",
+    "authors": [
+      "Norka M. Fortuny-Fernández",
+      "Emma A. Juárez-Acosta",
+      "Pablo Martínez",
+      "David García‐Callejas",
+      "Anne Damon",
+      "Natalia Y. Labrín-Sotomayor"
+    ],
+    "venue": "Remote Sensing",
+    "source_id": "https://openalex.org/S43295729",
+    "if_proxy": 4.62,
+    "date": "2026-08-05",
+    "doi": "https://doi.org/10.3390/rs18152605",
+    "oa_url": "https://doi.org/10.3390/rs18152605",
+    "cited_by": 0,
+    "matched_query": "species coexistence",
+    "abstract": "Understanding the spatial structure of tree communities is fundamental for evaluating ecological interactions and management dynamics in agroforestry systems. However, the structural complexity and small spatial scale of traditional agroecosystems often limit the use of conventional remote sensing approaches. Recent advances in drone-based photogrammetry offer new opportunities to reconstruct the three-dimensional structure of vegetation at high spatial resolution and to quantify tree-level structural attributes. In this study, we applied aerial photogrammetry from unmanned aerial vehicles (UAVs) to characterize the spatial structure of agroforestry systems in traditional home gardens (THGs) in the Yucatan Peninsula, Mexico. The immediate neighborhood structure of the tree community of 20 THGs distributed along a south–north precipitation gradient was analyzed using two focal species as anchor references: Spondias purpurea and Annona muricata. High-resolution orthomosaics and three-dimensional point cloud models were generated to estimate structural attributes, including tree height, crown area, crown surface area, and canopy volume, which were combined with field measurements of diameter at breast height. Spatial indices describing aggregation, dominance, and neighborhood diversity were calculated to evaluate tree spatial organization and potential interaction patterns. The UAV-derived structural metrics revealed significant differences in canopy architecture across regions and between focal species. Regardless of the focal species, trees in the southern region exhibited greater height, crown diameter, and canopy volume than those in the northern region. Moreover, the spatial arrangement of tree communities also differed depending on which focal species was considered as the anchor, suggesting contrasting strategies of canopy dominance and spatial coexistence. Finally, our results validate the use of drone-based photogrammetry as an effective approach for capturing fine-scale spatial structure in complex agroforestry systems. By enabling detailed three-dimensional reconstruction of tree canopies, UAV remote sensing offers an affordable, simple approach to investigate neighborhood interactions, management effects, and structural dynamics in traditional agroecosystems that are difficult to assess using conventional field- or satellite-based methods.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7201889818",
+    "title": "Integrating Multi-Season Sentinel-1/2 and Topographic Features to Improve Tree Species Diversity Estimation Accuracy",
+    "authors": [
+      "Wendou Liu",
+      "Shaozhi Chen",
+      "Tianbao Huang",
+      "Ram P. Sharma",
+      "Dongyang Han",
+      "Jiang Liu"
+    ],
+    "venue": "Remote Sensing",
+    "source_id": "https://openalex.org/S43295729",
+    "if_proxy": 4.62,
+    "date": "2026-08-07",
+    "doi": "https://doi.org/10.3390/rs18162651",
+    "oa_url": "https://doi.org/10.3390/rs18162651",
+    "cited_by": 0,
+    "matched_query": "forest canopy",
+    "abstract": "Accurate estimation of forest tree species diversity at regional scales is essential for biodiversity monitoring, forest resource management, and ecological conservation. Because tree species differ in canopy spectral responses and phenological dynamics, multi-season remote sensing observations can provide critical information for characterizing species composition and diversity patterns. However, the potential contribution of seasonal image features to improving remote-sensing-based tree species diversity estimation has often been insufficiently considered. In this study, the Yichun forest region in Heilongjiang Province, northeastern China, was selected as the study area. Sentinel-1, Sentinel-2, and topographic data were integrated to extract multi-seasonal spectral, vegetation index, texture, radar, and topographic features. The Boruta algorithm was used for feature selection, and random forest (RF), extreme gradient boosting (XGBoost), k-nearest neighbor (KNN), support vector regression (SVR), Bayesian regularized neural network (BRNN), and Stacking ensemble learning were developed to estimate and map Richness, Shannon, and Gini–Simpson indices. The results showed that: (1) Sentinel-2 optical features were the primary information source for tree species diversity estimation, topographic factors further improved model performance, and Sentinel-1 radar features mainly provided complementary structural information; (2) seasonal remote sensing features differed in their predictive ability, with Richness performing better in spring, while Shannon and Gini–Simpson achieved higher accuracy in winter. The four-season fusion scenario produced the highest accuracy for all three indices, with optimal R2 values of 0.51, 0.63, and 0.57, respectively; (3) the Stacking ensemble generally improved estimation accuracy and model stability, although the optimal model differed among diversity indices, with Stacking, SVR, and RF performing best for Richness, Shannon, and Gini–Simpson, respectively; and (4) summer Sentinel-2 NDVI, GNDVI, and NDWI contributed strongly to all three indices, elevation was particularly important for Richness, and winter vegetation indices and autumn red-edge bands and texture features were also informative for Shannon and Gini–Simpson. These findings indicate that integrating multi-seasonal remote sensing features and multi-source data using machine learning models can effectively improve forest tree species diversity estimation, providing technical support for regional forest biodiversity monitoring and precision forest management.",
+    "score": 5.0
+  },
+  {
+    "id": "https://openalex.org/W7201839215",
+    "title": "Multidimensional Nature of Geosites and its Implications for Geoheritage Inventories",
+    "authors": [
+      "Paweł Wolniewicz"
+    ],
+    "venue": "Geoheritage",
+    "source_id": "https://openalex.org/S166478399",
+    "if_proxy": 2.14,
+    "date": "2026-08-07",
+    "doi": "https://doi.org/10.1007/s12371-026-01407-2",
+    "oa_url": "https://doi.org/10.1007/s12371-026-01407-2",
+    "cited_by": 0,
+    "matched_query": "geodiversity",
+    "abstract": "Abstract Geosites are defined as coherent entities: geodiversity elements that reveal scientific or other significance. However, earlier studies have shown that many geosites are complex structures that differ by: 1) their spatial extent; 2) the involvement of different geological processes that 3) operated at diverse time scales; 4) the active or passive character; and 5) the influence of biotic and cultural factors. Although these traits of geosites, provisionally termed dimensions, have been researched in earlier contributions, the inventories that integrate all aspects of geosites have yet to be designed. In this conceptual paper, an initial version of an open source online inventory that uses a relational database, and incorporates complex structures identified within individual sites is developed. The inventory is tested using four case studies from central Europe that reveal the intricate arrangement of various geodiversity elements of geoscientific relevance, existing in the same location and shaped by a diverse set of geological processes operating at different spatial and time scales. The study shows that future evaluation and management activities may benefit from a detailed description of a potential geosite that identifies all relevant geodiversity features, their thematic scope, and their relationships with biotic and cultural components of the site.",
+    "score": 5.0
+  },
+  {
+    "id": "https://openalex.org/W7197037298",
+    "title": "Role of network positions in structuring fish metacommunities in subtropical streams",
+    "authors": [
+      "Qiang Li",
+      "Kai Tan",
+      "Shumiao Yu",
+      "Suyao Li",
+      "Ling Chu",
+      "Gengchen Wu"
+    ],
+    "venue": "Global Ecology and Conservation",
+    "source_id": "https://openalex.org/S2765061010",
+    "if_proxy": 2.73,
+    "date": "2026-08-06",
+    "doi": "https://doi.org/10.1016/j.gecco.2026.e04370",
+    "oa_url": "https://doi.org/10.1016/j.gecco.2026.e04370",
+    "cited_by": 0,
+    "matched_query": "metacommunity",
+    "abstract": "Spatial position within stream networks can determine the strengths of different metacommunity processes. The dendritic structure of stream networks has facilitated the development of the network position hypothesis; however, its generality remains controversial among studies. During the wet season, standardized surveys were conducted at 41 sampling sites along the Xin’an River. We evaluated the effect of network positions on taxonomic and functional β-diversity patterns of fish assemblages, comprising a broad range of habitats in stream networks such as the mainstem rivers, headwaters, and adventitious streams (which flow directly into mainstems). We observed the significant differences in fish taxonomic and functional β-diversity patterns and the influence of dispersal mechanisms and environmental filtering processes on fish communities across different network positions. Specifically, fish assemblages in mainstem rivers were influenced by both environmental and spatial variables. Spatial variables exerted stronger effects on taxonomic β-diversity, while environmental variables dominated functional β-diversity. In headwater streams, environmental and spatial variables accounted for the functional β-diversity, while only environmental variables explained their taxonomic aspects. Additionally, taxonomic β-diversity in adventitious streams was explained solely by spatial variables, whereas functional β-diversity was more strongly explained by spatial variables than by environmental factors. Different metacommunity processes between adventitious and headwater streams suggested that isolation of similarly ordered streams varies with their network position. These results broaden our understanding regarding the generality of the network position hypothesis under high‑connectivity conditions and highlight the importance of conserving fish assemblages by maintaining habitat heterogeneity in headwater streams and ensuring connectivity in mainstem rivers.",
+    "score": 5.0
+  },
+  {
+    "id": "https://openalex.org/W4404396757",
+    "title": "Bat communities of savanna biome in the Kruger National Park, South Africa",
+    "authors": [
+      "Markéta Staňková",
+      "Martin Hejda",
+      "Erin R. Brinkley",
+      "Jan Čuda",
+      "Sylvain Delabye",
+      "Llewellyn C. Foxcroft"
+    ],
+    "venue": "Scientific Reports",
+    "source_id": "https://openalex.org/S196734849",
+    "if_proxy": 4.78,
+    "date": "2026-08-05",
+    "doi": "https://doi.org/10.1038/s41598-026-64769-1",
+    "oa_url": "https://www.nature.com/articles/s41598-026-64769-1_reference.pdf",
+    "cited_by": 1,
+    "matched_query": "species coexistence",
+    "abstract": "<title>Abstract</title> The savanna habitats often harbour abundant and species-rich bat communities. Whether they represent mere <italic>ad hoc</italic> assemblages of incidentally co-occurring forms or distinct entities integrated by locally specific adaptations and balanced resource partitionings is largely unknown, as are the natural drivers shaping community variation at different spatial scales. An extensive dataset (130,888 acoustic bat records, 31 OTUs) was collected in 60 plots across Kruger National Park (KNP), South Africa; the plots were located (i) at perennial rivers, (ii) at seasonal rivers, and (iii) on dry crests away from any water source. Besides the effect of water availability, distance to campsites, and microgeographic variation on bat community richness and structure, we revealed (i) extensive homogeneity in community structure at local, subregional, and regional scales contrasting to a mosaic between-plot variation, (ii) absence of robust effects of environmental biotic and abiotic predictors on the distribution of individual OTUs and community variation, (iii) nearly identical pattern of habitat preferences in all community members approaching the centroid of KNP habitat variation, and (iv) an exceptionally high degree of community nestedness. These results suggest that the bat community of the KNP savanna biome represents a single entity consistently integrated with a network of coexistence relations that probably arose locally during long savanna history.",
+    "score": 5.0
+  },
+  {
+    "id": "https://openalex.org/W7172539597",
+    "title": "Quantitative reconstruction of the Yiwu Jurassic Forest in Northwest China and high forest productivity in the Middle Jurassic",
+    "authors": [
+      "Xu‐Dong Gou",
+      "Yun Guo",
+      "Tao Zhao",
+      "Stephen McLoughlin",
+      "Zhuo Feng"
+    ],
+    "venue": "Science Advances",
+    "source_id": "https://openalex.org/S2737427234",
+    "if_proxy": 12.3,
+    "date": "2026-08-05",
+    "doi": "https://doi.org/10.1126/sciadv.aeh1682",
+    "oa_url": "https://doi.org/10.1126/sciadv.aeh1682",
+    "cited_by": 0,
+    "matched_query": "forest canopy",
+    "abstract": "Forests constitute the dominant terrestrial ecosystems and play a critical role in global carbon cycling. However, the changing structure and function of forests through geological time remain poorly understood due to the scarcity of in situ fossil forests preserving detailed and physiologically important anatomical characters. On the basis of 78 in situ permineralized conifer stumps in the Yiwu Jurassic Forest of Xinjiang, China, we quantitatively reconstruct the forest using paleobotanical observations and ecological analyses. We found that this fossil forest has a random tree distribution with an average density of 126 trees per hectare, showing limited postestablishment competitive thinning; its estimated canopy height ranged from 10.47 to 43.95 meters, stand-level biomass was 276,192 to 386,946 kilograms per hectare, and a notable net primary productivity of 21.11 to 31.9 t/hm 2 ·a, which is three times higher than that of modern temperate conifer forests. Elevated temperature and atmospheric p CO 2 in the Middle Jurassic probably contributed to this high productivity. Our study indicates that tree density, canopy height, and biomass equivalent to modern forests had already emerged by the Middle Jurassic and that forests were functioning as major terrestrial carbon sinks.",
+    "score": 5.0
+  },
+  {
+    "id": "https://openalex.org/W7172548438",
+    "title": "GLOBAL FUNGAL CONSERVATION: STRATEGIES, CASE STUDIES, AND FUTURE PERSPECTIVES",
+    "authors": [
+      "Yazi Abdullah Jassim",
+      "Shaemaa Muhi Hasson AL-Amery",
+      "Ali Nasir Hussein",
+      "Batool Mohammed Hassan AL-Adily",
+      "Eman Fadhel Abbas Awadh"
+    ],
+    "venue": "Nativa",
+    "source_id": "https://openalex.org/S2737385128",
+    "if_proxy": 0.48,
+    "date": "2026-08-05",
+    "doi": "https://doi.org/10.31413/nat.v14i3.21230",
+    "oa_url": "https://periodicoscientificos.ufmt.br/ojs/index.php/nativa/article/download/21230/15851",
+    "cited_by": 0,
+    "matched_query": "functional diversity community",
+    "abstract": "ABSTRACT: Fungi are integral components of ecosystems, contributing to nutrient cycling, decomposition, and symbiotic interactions with plants. Despite their ecological, economic, and medicinal significance, fungal conservation has historically been neglected compared to plants and animals. This reviews the diversity of fungi, the threats they face, including habitat destruction, overexploitation, climate change, and invasive species, and the methods developed for their preservation. Both in situ strategies, such as habitat protection, regulated harvesting, and environmental monitoring, and ex situ approaches, including cryopreservation, lyophilization, and culture collections, are examined through global case studies. Notable examples include the conservation efforts in Egypt, which integrate scientific research, community engagement, and legal frameworks, and the maintenance of fungal specimens in major international culture collections. Additional case studies from the Mediterranean region highlight the importance of preserving natural habitats to sustain fungal functional diversity. Moreover, the role of education, culture, and community-based initiatives, particularly in the Middle East and North Africa, demonstrates that effective fungal conservation requires societal awareness alongside technical measures. Collectively, these examples illustrate that a combination of ecological, institutional, and cultural approaches is essential for the long-term preservation of fungal biodiversity and the stability of ecosystems. Keywords: fungal diversity; Ophiocordyceps sinensis; in-situ conservation; Hericium erinaceus culture; banks and laboratories; Amanita caesarea.",
+    "score": 5.0
+  }
+]
