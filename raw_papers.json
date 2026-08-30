@@ -1,0 +1,313 @@
+[
+  {
+    "id": "https://openalex.org/W7204605140",
+    "title": "Cross‐scale biogeochemical niche coordination links plant organs and community diversity",
+    "authors": [
+      "Mengguang Han",
+      "Josep Peñuelas",
+      "Marcos Fernández‐Martínez",
+      "Jordi Sardans",
+      "Gukailin Ao",
+      "Yunlong Hu"
+    ],
+    "venue": "Journal of Ecology",
+    "source_id": "https://openalex.org/S11271929",
+    "if_proxy": 4.94,
+    "date": "2026-08-28",
+    "doi": "https://doi.org/10.1111/1365-2745.70432",
+    "oa_url": null,
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Abstract The elemental composition (i.e. elementome) of plants is tightly related to their function. The element‐based niche (biogeochemical niche) offers a powerful framework to understand the biodiversity‐ecosystem functioning relationship. Yet, how biogeochemical niche varies with organ, plant ecological strategy and diversity remains unknown across scales. Here, through extensive measurement of leaf and root elemental traits in 1465 individual trees from 242 species along a tropical elevational gradient, we explore the variation patterns of plant biogeochemical niche at the individual, species, and community levels. Leaf and root biogeochemical niches are positively correlated, and both are positively associated with leaf mass per area, suggesting that slow‐growing species tend to exhibit broader biogeochemical niches than fast‐growing ones; and all these results are consistent across the three ecological scales. At the community level, both leaf and root biogeochemical niches significantly increase with increasing phylogenetic diversity, but are not related to species richness and evenness. Synthesis . These findings provide a mechanistic basis for how functional differentiation in bioelements supports plant coexistence and community assembly.",
+    "score": 12.5
+  },
+  {
+    "id": "https://openalex.org/W7163134536",
+    "title": "Urbanisation and habitat loss favour thermophilic and monogynous ant species",
+    "authors": [
+      "Basile Finand",
+      "Thibaud Monnin",
+      "Céline Bocquet",
+      "Angélique Bultelle",
+      "Pierre Fédérici",
+      "Léa Darmedru"
+    ],
+    "venue": "Peer Community Journal",
+    "source_id": "https://openalex.org/S4387278563",
+    "if_proxy": 2.72,
+    "date": "2026-08-27",
+    "doi": "https://doi.org/10.24072/pcjournal.775",
+    "oa_url": "https://doi.org/10.24072/pcjournal.775",
+    "cited_by": 0,
+    "matched_query": "metacommunity",
+    "abstract": "Environmental changes such as urbanisation and related habitat loss and fragmentation profoundly impact ecological communities by altering habitats, resources, and microclimates. Yet, the impacts of the resulting environmental conditions on metacommunity dynamics, ranging from species sorting to mass effects, remain a subject of debate. Ants, with diverse life histories and strong ecological effects, are ideal model species to study these pressures. We investigated the response of ant communities, including taxonomic and functional diversity, to urbanisation and habitat fragmentation in the Paris region, comparing wooded areas in 25 urban parks vs. 24 rural forests outside the city. We found a clear difference in species composition between urban and rural environments, with a higher prevalence of thermophilic species and a tendency for monogyny in the city. Forest communities were homogeneous across the size levels we studied, while park communities differed noticeably depending on park size, with larger parks harbouring more species. Our findings suggest that urbanisation selects specific ant traits and favours more thermophilic species, thereby increasing the mean thermal preference of urban communities. These selective effects influence which species can colonise and survive in different patches, shaping metacommunity structure and potentially affecting the resilience of ant communities under climate change.",
+    "score": 9.5
+  },
+  {
+    "id": "https://openalex.org/W7204252148",
+    "title": "Diversity Patterns and Community Assembly Mechanisms of Spontaneous Plant Communities in Urban Wastelands: A Case Study of Shenyang, China",
+    "authors": [
+      "Yumeng Zhang",
+      "Hongxia Li",
+      "Yuxuan Li",
+      "Yuandong Hu"
+    ],
+    "venue": "Diversity",
+    "source_id": "https://openalex.org/S130273055",
+    "if_proxy": 2.21,
+    "date": "2026-08-26",
+    "doi": "https://doi.org/10.3390/d18090510",
+    "oa_url": "https://doi.org/10.3390/d18090510",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Urban wastelands provide important habitats for spontaneous plants and contribute substantially to urban biodiversity. However, how community assembly mechanisms shift during succession in response to changes in plant community composition and function remains poorly understood. This study investigated spontaneous plant communities in 11 representative urban wastelands in the central urban area of Shenyang, China. Functional trait-based analyses and null models were used to examine changes in functional diversity and community assembly processes across successional stages. A total of 232 spontaneous plant species from 45 families and 149 genera were recorded. Species α-diversity increased but did not differ significantly among successional stages, while β-diversity was primarily driven by species turnover. Functional dispersion (FDis) and community-weighted mean (CWM) showed no significant overall successional changes, and functional trait structures were generally consistent with random expectations, suggesting important roles of stochastic processes with trait-dependent assembly patterns. These findings provide a case study for understanding the assembly mechanisms of spontaneous plant communities in urban wastelands and offer a theoretical basis for urban biodiversity conservation and the construction of near-natural plant communities.",
+    "score": 9.5
+  },
+  {
+    "id": "https://openalex.org/W7204077920",
+    "title": "Grassland destruction causes shifts in plant traits that persist during recovery",
+    "authors": [
+      "Ashish N. Nerlekar",
+      "André L. Giles",
+      "Norbert Hölzel",
+      "Mário G. B. Cava",
+      "Julien Piqueray",
+      "Natashi Pilon"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "source_id": "https://openalex.org/S125754415",
+    "if_proxy": 8.38,
+    "date": "2026-08-24",
+    "doi": "https://doi.org/10.1073/pnas.2533967123",
+    "oa_url": "https://doi.org/10.1073/pnas.2533967123",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Old-growth grasslands assemble over millennia and support high biodiversity and many ecosystem services, but continue to undergo widespread destruction for production of crops, timber, and minerals. How biodiversity recovers after grassland destruction and the functional consequences of this recovery can be informed by plant functional traits-i.e., morpho-physiological features that influence growth, survival, and reproduction. Yet we lack understanding of how functional traits differ between old-growth and secondary (i.e., recovering) grassland plant species at the global scale, hindering understanding of community assembly processes that transcend geographical regions. Addressing this gap, we synthesized trait data for 742 plant species from 24 studies across six continents to understand how plant species indicative of old-growth and secondary grasslands compare in their traits. Compared to old-growth grasslands, plants indicative of secondary grasslands were taller and had leaves with more nitrogen content, higher specific leaf area, and lower dry-matter content. Notably, these trait differences that make old-growth grassland plants more resource conservative and secondary grassland plants more resource acquisitive persisted over a century. Taken together, these findings help to explain why many secondary grasslands support altered plant communities for decades to centuries and emphasize the importance of old-growth grassland conservation in the light of the unique plant forms and functions they support. Persistent trait shifts associated with grassland destruction could accelerate nutrient cycling, and our findings provide guidance for recovering old-growth grassland biodiversity through ecological restoration.",
+    "score": 9.5
+  },
+  {
+    "id": "https://openalex.org/W7204557300",
+    "title": "Ecological theory sheds light on plasmid diversity and dynamics",
+    "authors": [
+      "Rémi Tuffet",
+      "Emma Acacia",
+      "Charles Coluzzi",
+      "Xavier Charpentier",
+      "Thomas Koffel",
+      "Samuel Venner"
+    ],
+    "venue": "PLoS Biology",
+    "source_id": "https://openalex.org/S154343897",
+    "if_proxy": 6.9,
+    "date": "2026-08-28",
+    "doi": "https://doi.org/10.1371/journal.pbio.3003918",
+    "oa_url": "https://doi.org/10.1371/journal.pbio.3003918",
+    "cited_by": 0,
+    "matched_query": "community ecology",
+    "abstract": "Bacterial genomes are remarkably dynamic, shaped by horizontal gene transfer. Plasmids are key actors in this process, fueling rapid bacterial adaptation to stresses such as antibiotics. Yet, plasmids follow evolutionary trajectories of their own, defying traditional genetic frameworks. Beyond the co-evolution of traits directly involved in plasmid-host relationships, it is now essential to draw from ecological theory to understand plasmid assemblages. By viewing plasmids as ecological entities competing for a shared resource, the bacterial host, we show that their distribution within bacterial genomes mirrors the structure of ecological communities. Our minimal stochastic model, inspired by community ecology, reveals that plasmid diversity arises from the combined action of niche differentiation and neutral processes. These results challenge deterministic views of genome organization, highlighting the central role of stochasticity and drift. This work establishes a theoretical bridge between microbial genomics and ecology, offering a new framework to understand—and potentially control—the evolution of bacterial genomes.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7204485754",
+    "title": "Seasonal dynamics of periphytic algal community assembly driven by climate-dominated multiscale mechanisms in subtropical Rivers",
+    "authors": [
+      "Xinyuan Liu",
+      "Siyang Yao",
+      "Zhenyu Huang",
+      "Kelong Hu",
+      "Ping Yang",
+      "Fang Hu"
+    ],
+    "venue": "Ecological Indicators",
+    "source_id": "https://openalex.org/S194154261",
+    "if_proxy": 9.22,
+    "date": "2026-08-27",
+    "doi": "https://doi.org/10.1016/j.ecolind.2026.115379",
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S1470160X26007806/pdf",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Periphytic algae are crucial bioindicators of aquatic ecosystem health and key drivers of nutrient cycling in subtropical rivers. However, their community assembly mechanisms, seasonal dynamics, and multiscale regulation by environmental factors remain poorly understood. Here, multi-season sampling was conducted across five representative rivers in the Poyang Lake Basin of China to explore the spatiotemporal patterns and regulatory mechanisms of periphytic algal community assembly. We integrated β-diversity partitioning, normalized stochasticity ratio (NST) analysis, random forest, and partial least squares path modeling. A total of 194 species spanning seven phyla of periphytic algae were identified, with Bacillariophyta, Chlorophyta, and Cyanophyta as the dominant groups (>95% of total species). Species turnover contributed substantially to community β-diversity (79.4%). Stochastic processes governed community assembly across three ecologically active seasons (NST = 0.59), with distinct seasonal shifts. High temperatures in summer strengthened deterministic environmental filtering, leading to weakened stochastic assembly processes in several rivers. Climatic factors, especially mean monthly precipitation, showed the great effects on community β-diversity and its components among the measured variables. Climatic factors regulated community assembly both directly and indirectly by altering water environment and nutrient levels, which overwhelmed the influence of spatial factors. This study highlights that seasonal climatic disturbance acts as the core driver of periphytic algal community assembly in subtropical rivers. The findings could inform targeted seasonal management for biodiversity conservation in the Poyang Lake Basin.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7204274305",
+    "title": "Hierarchies in Cohabitation Relations of Humans With Wild Animals in the Sundarbans",
+    "authors": [
+      "Camellia Biswas",
+      "Sharada Visweswara Channarayapatna",
+      "Chhavi Nath Pandey"
+    ],
+    "venue": "Anthrozoös",
+    "source_id": "https://openalex.org/S179102905",
+    "if_proxy": 2.01,
+    "date": "2026-08-26",
+    "doi": "https://doi.org/10.1080/08927936.2026.2717009",
+    "oa_url": null,
+    "cited_by": 0,
+    "matched_query": "species coexistence",
+    "abstract": "This paper investigates human–animal interactions in the Indian Sundarbans, examining patterns of cohabitation between humans and wild animals and how such relations are integrated into everyday life through cultural beliefs, ecological practices, and conservation regimes. Focusing on two animals, tiger (Panthera tigris tigris) and some snake species (Serpentes spp.), it explores why these interactions exist and how they are shaped by livelihood dependence, disaster, regulation, and cosmology across two forest-fringe field sites, Samsernagar and Kumirmari. Grounded in a qualitative, multimethodological approach informed by decolonial praxis, the research combines ethnography with community participation through participant observation, interviews, focus and general group discussions, storytelling, and household surveys, to develop a situated understanding of multispecies relationships. The findings show that cohabitation in the Sundarbans is not harmonious, nor is it merely reducible to conflict; rather, it is transient and negotiated across time and space. Tigers occupy the apex of the conservation hierarchy, moving historically from colonial intolerance to forced tolerance under post-independence legal protection, and toward conditional acceptance and traces of temporary coexistence. These shifts are mediated through regulation, livelihood dependence, tourism economies, and ecological disruptions following cyclones and salinity intrusion. In contrast, snakes emerge as voluntary cohabitants embedded in the everyday routines of both fringe and non-fringe villages. Although snakebite remains a public health concern, restraint toward snakes is sustained through customary healing practices, cosmological accountability anchored in the worship of Manasa, and their recognized ecological role within agrarian life. By tracing these differentiated relations, the paper shows that species hierarchy in the Sundarbans is layered and subjective. While the tiger dominates state-led conservation discourse and global visibility, snakes command everyday cosmological authority and moral regulation.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7204227731",
+    "title": "Canopies drive the reassembly of pollinator communities and interaction networks along tropical forest succession",
+    "authors": [
+      "Ugo Mendes Diniz",
+      "Dennis Böttger",
+      "Sabine Fernanda Viteri Lalama",
+      "Kilian Frühholz",
+      "Maximilian Pitz",
+      "Julia Windl"
+    ],
+    "venue": "Biodiversity and Conservation",
+    "source_id": "https://openalex.org/S5043789",
+    "if_proxy": 3.23,
+    "date": "2026-08-26",
+    "doi": "https://doi.org/10.1007/s10531-026-03432-7",
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s10531-026-03432-7.pdf",
+    "cited_by": 0,
+    "matched_query": "beta diversity",
+    "abstract": "Abstract Vertical stratification is a prominent driver of forest biodiversity. As canopy cover is lost rapidly worldwide, it is crucial to understand the role of stratification in maintaining and restoring key ecological processes during forest succession, such as pollination. Within a well-resolved recovery chronosequence in the northwestern Ecuadorian rainforest, we compiled an extensive database of over 20,000 diurnal and nocturnal pollinators and 2,000 interactions with plants and examined the interacting effects of recovery age and stratification on pollinator community recovery and interaction network reassembly. Stratification was a stronger predictor of pollinator abundance, alpha-diversity, functional richness, and beta-diversity than forest legacy (successional vs. old-growth). While most groups were strongly associated with canopies (moths, social bees, and nocturnal bees), orchid bees exhibited an inverse pattern. Across the entire chronosequence (0–38 years of recovery, plus old-growth forests), recovery status and stratification had significant, but group-dependent, effects on pollinator abundance and diversity. Interaction networks were most diverse and distinct in canopies, and the highest pollinator and interaction diversity was found in old-growth canopies. In successional forests, networks were comparable in size to active disturbance and early recovery only when both strata were combined. The largest and most generalized networks were found in well-connected old-growth forests, which harbored twice as many interactions as in other recovery stages when both strata were combined. Our study underlines the importance of stratification in supporting pollinator diversity during tropical forest succession and highlights the role of old canopies in safeguarding a diverse pool of pollinator species.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7204138365",
+    "title": "Resilience in the heights: Elevational filtering preserves taxonomic and functional beta diversity over time against biotic homogenization",
+    "authors": [
+      "Hugo Alejandro Álvarez",
+      "Guim Ursul",
+      "Mario Mingarro",
+      "Juan Pablo Cancela",
+      "Sara Castro‐Cobo",
+      "Robert J. Wilson"
+    ],
+    "venue": "Functional Ecology",
+    "source_id": "https://openalex.org/S174303711",
+    "if_proxy": 4.49,
+    "date": "2026-08-23",
+    "doi": "https://doi.org/10.1111/1365-2435.70437",
+    "oa_url": "https://doi.org/10.1111/1365-2435.70437",
+    "cited_by": 0,
+    "matched_query": "beta diversity",
+    "abstract": "Abstract Environmental heterogeneity generates taxonomic and functional beta diversity, but a key question regards whether heterogeneity can maintain functional diversity when global change causes range shifts, potentially causing biotic homogenization by favouring species sharing certain traits over others. We tested the capacity of environmental filtering to conserve taxonomic and functional beta diversity through time, using recent changes to butterfly communities across elevation gradients as a focal system. We sampled species in historic (1985–2005) and recent periods (2017–2022) in 163 discrete sites in four mountain ranges of the central Iberian Peninsula, a reservoir of genetic and taxonomic diversity during glacial periods. We used 35 binary traits to calculate functional diversity and partitioned pairwise Sørensen dissimilarity into turnover and nestedness for taxonomic beta diversity and functional replacement. In historical and recent periods, pairwise taxonomic and functional beta diversity were related to geographic distance and elevation. Distance had a stronger effect on taxonomic beta diversity than on functional replacement, suggesting different species played similar functional roles at equivalent elevations in different mountain ranges. However, the effects of distance on taxonomic and functional beta diversity decreased over time, whereas strong effects of elevation persisted in the recent period. Turnover was the main component of taxonomic and functional beta diversity, but the relative contribution of nestedness increased in the recent period, implying non‐random losses of rare species or gains of widespread species. Effects of mountain range and microclimate on taxonomic and functional differences at equivalent elevations also decreased over time. Variation over the elevation gradient in species richness per functional group generally persisted over time, although at some higher elevations, average richness per functional group increased. Despite some evidence of biotic and functional homogenization across four mountain ranges, effects of elevation on taxonomic and functional beta diversity persisted over time. These results emphasize the importance of elevational filtering to maintain taxonomic and functional differences related to ecosystem resilience, and support the role of environmental heterogeneity to sustain functional diversity and provide refugia from global change. Read the free Plain Language Summary for this article on the Journal blog.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7204187593",
+    "title": "Dual classification reveals diversity patterns and ecological differentiation of foliar endophytic fungi in alpine Rhododendron decorum",
+    "authors": [
+      "Zi-Yang Huang",
+      "Hong-Wei Shen",
+      "Wen-Can Wang",
+      "Yunxia Li",
+      "Xi-Jun Su",
+      "Kai Fang"
+    ],
+    "venue": "Environmental Microbiome",
+    "source_id": "https://openalex.org/S4210205086",
+    "if_proxy": 6.34,
+    "date": "2026-08-25",
+    "doi": "https://doi.org/10.1186/s40793-026-00954-z",
+    "oa_url": "https://doi.org/10.1186/s40793-026-00954-z",
+    "cited_by": 0,
+    "matched_query": "community ecology",
+    "abstract": "The ecological strategies of foliar endophytic fungi in alpine plants remain poorly understood, particularly regarding their niche breadth and spatial distribution. Here, we combined high-throughput sequencing with a dual classification framework based on niche breadth (generalists vs. specialists) and spatial distribution (shared vs. unique taxa) to investigate foliar fungal communities of Rhododendron decorum across five alpine regions in northwestern Yunnan. Foliar fungal communities were consistently dominated by specialists and unique taxa across sites. Niche breadth and spatial distribution were decoupled: 9.5% of specialists were widely distributed across all five sites, whereas 17.9% of generalists were restricted to single locations. Alpha and beta diversity varied geographically and decreased significantly with increasing elevation. Random forest analysis revealed that the key genera driving site differentiation were largely non-overlapping among the four ecological groups, with Phaeosphaeria ranking highest for generalists, Hermetothecium for specialists, Cyphellophora for shared OTUs, and Epicoleosporium for unique OTUs. Co-occurrence network analyses further uncovered distinct structural patterns: specialist networks were more interconnected, generalist networks more modular, shared networks larger and more connected, and unique networks more fragmented with higher modularity and lower clustering. Our dual-classification approach reveals that niche specialization and spatial distribution represent distinct dimensions of fungal ecology. These findings challenge the simplistic view that specialists are necessarily rare or spatially restricted, and underscore the value of integrating both frameworks for understanding microbial community organization in heterogeneous alpine ecosystems.",
+    "score": 5.5
+  },
+  {
+    "id": "https://openalex.org/W4408433257",
+    "title": "Evaluating soil CO₂ fluxes during the transition from peat swamp forest to an oil palm plantation",
+    "authors": [
+      "Nur Azima Busman",
+      "Akira Watanabe",
+      "Muhammad Zarul Shazreen",
+      "Faustina E. Sangok",
+      "Lulie Melling"
+    ],
+    "venue": "The Science of The Total Environment",
+    "source_id": "https://openalex.org/S86852077",
+    "if_proxy": 11.53,
+    "date": "2026-08-29",
+    "doi": "https://doi.org/10.1016/j.scitotenv.2026.182199",
+    "oa_url": "https://doi.org/10.5194/egusphere-egu25-11170",
+    "cited_by": 0,
+    "matched_query": "forest canopy",
+    "abstract": "The conversion of tropical peat swamp forests to oil palm plantations has significant implications for soil CO2 emissions. However, the extent of these changes remains highly uncertain, particularly across different stages of land-use conversion at a single site. Therefore, in this study, we present continuous measurements of soil CO2 flux, environmental conditions, and soil chemical properties from a peat swamp forest in Malaysia undergoing conversion to an oil palm plantation. The study, conducted from January 2011 to April 2022, encompasses three distinct phases: peat swamp forest (Jan 2011–Feb 2017), land preparation involving drainage, land clearing, and mechanical compaction (Mar 2017–Apr 2018), and oil palm plantation (May 2018–Apr 2022). Soil CO2 flux was measured on a monthly basis using the manual chamber method, and variations in environmental and soil chemical properties were also measured. Drainage during land preparation lowered the groundwater level (GWL) from −6.4 cm before conversion to −83.5 cm. The GWL further dropped to −112.8 cm in the first year of planting, then gradually increased from the second to the fourth year, reaching −65.7 cm. Air and soil temperatures also increased following conversion, peaking during the second year before starting to decrease in the third year of planting, possibly due to the growing of oil palm canopy. Soil total carbon and nitrogen contents remained unchanged throughout the study period, while the degree of humification and ash content increased after planting. Soil CO2 fluxes before conversion ranged from 30 to 403 mg C m−2 h−1, with no significant changes observed during land preparation (136–397 mg C m−2 h−1). However, soil CO2 fluxes increased during the first to the third year of oil palm planting (140–619 mg C m−2 h−1), followed by a decrease in the fourth year (140–368 mg C m−2 h−1). This decline may suggest that most of the labile carbon may have been lost during the first three years after planting. However, as this trend was observed only over one year, continued monitoring should be done. Soil CO2 flux showed a negative correlation with GWL before the conversion, but no such correlation was observed after conversion. This is likely due to the smaller variation in GWL following conversion, which is maintained by plantation management practices. Overall, our long-term measurements provide valuable insights into the temporal dynamics of soil CO2 flux during the conversion of tropical peat swamp forests to oil palm plantations, allowing for a more robust evaluation of the impacts of conversion.",
+    "score": 5.0
+  },
+  {
+    "id": "https://openalex.org/W7204599448",
+    "title": "Impacts of long-term precipitation change on plant diversity in an endangered savanna ecosystem",
+    "authors": [
+      "Robin Gillian Bradley"
+    ],
+    "venue": "Open Collections",
+    "source_id": "https://openalex.org/S7407053062",
+    "if_proxy": 0.0,
+    "date": "2026-08-28",
+    "doi": "https://doi.org/10.14288/1.0455567",
+    "oa_url": "https://doi.org/10.14288/1.0455567",
+    "cited_by": 0,
+    "matched_query": "beta diversity",
+    "abstract": "Precipitation, both in timing and amount, is predicted to drastically change in many regions due to climate change. One way to assess the impacts of precipitation changes on ecosystems is to examine how changes in precipitation influence changes in plant diversity. However, the impacts of precipitation change on plant diversity are inconclusive, often reported in the short term, and provide varying inferences depending on which metric is used, making it difficult to predict how plant communities will respond to climate change. Therefore, my objective was to test the hypothesis that long-term drought will cause the plant community to shift towards resource conservative species over time. I evaluated this hypothesis by quantifying the effects of long-term precipitation changes on a Garry oak savanna plant community across a decade of increased and decreased precipitation using multiple diversity metrics. Each year (2015-2025), community composition (species identity and percent cover) was recorded in drought, control, and irrigated plots. In 2025, I measured plant height, specific leaf area, and leaf nitrogen content of the 32 most common species to calculate the community weighted mean trait values for each plot in each year to assess the effects of changing rainfall on plant traits. I examined how multiple metrics of plant diversity, including species richness, temporal beta diversity, and community weighted mean trait values, responded to the precipitation treatments and ambient climate. I found that species richness, temporal beta diversity, and community weighted mean plant height, specific leaf area, and leaf nitrogen content were not impacted by the imposed rainfall treatments. However, I did find impacts of temperature on the plant community. Overall species richness and species richness of annual plants increased in years following warmer growing seasons (April-June), while species richness of perennial plants declined following warmer summers. Additionally, community weighted mean plant height declined after warmer summers. Collectively, these results suggest that temperature, but not rainfall, is a main driver of plant community change in the northern range of this endangered savanna ecosystem. More broadly, these results point to warming temperatures impacting mesic ecosystems more than precipitation change as climate change occurs.",
+    "score": 5.0
+  },
+  {
+    "id": "https://openalex.org/W7204452944",
+    "title": "Extensive forest canopy discoloration during the 2024 heat-drought in southeastern Central Europe: The response of sessile oak (Quercus petraea) in Croatia was consistent with premature leaf senescence",
+    "authors": [
+      "Anikó Kern",
+      "Hrvoje Marjanović"
+    ],
+    "venue": "Agricultural and Forest Meteorology",
+    "source_id": "https://openalex.org/S17729819",
+    "if_proxy": 5.63,
+    "date": "2026-08-27",
+    "doi": "https://doi.org/10.1016/j.agrformet.2026.111450",
+    "oa_url": "https://doi.org/10.1016/j.agrformet.2026.111450",
+    "cited_by": 0,
+    "matched_query": "forest canopy",
+    "abstract": "Extreme heat, drought, and pests impose growing stress on forests, causing canopy discoloration that is often difficult to attribute using remote sensing. In August 2024, large-scale premature leaf discoloration (PLD) occurred in forests of Southeastern Central Europe (SECE) associated with a prolonged heat-drought event. We analysed its spatial extent and species-specific occurrence using reflectance time-series from Terra/MODIS (2000–2026) and Harmonized Landsat and Sentinel-2 (2017–2025). The Green Red Vegetation Index (GRVI) was used to identify the timing of PLD. Red reflectance ( r red ) and NDVI, combined with tree-species distribution maps for Croatia, were used to analyse abiotic and biotic stress signals. An estimated 297–645 kha (1.7–2.5%) of SECE forests showed PLD in 2024. Species-specific analyses in Croatia (Slavonia) revealed that Quercus petraea was the most affected (69.4% in high-dominance stands), whereas Fagus sylvatica showed negligible PLD. In Q. robur, PLD was observed consistently since 2016 and associated primarily with the oak lace bug (OLB) infestation. Heat-drought PLD was characterized by rapid NDVI decline and sharp r red increase, whereas the OLB-consistent PLD showed slow NDVI decline and modest r red increase. Modelling results indicate that PLD proportion was positively associated with cumulative nighttime heat load and global radiation, rather than with maximum temperature. A strong increase in r red , a senescence-like NDVI decline, negligible PLD in F. sylvatica , and near-full recovery of Q. petraea suggest that the observed PLD was more consistent with the premature leaf senescence (PLS) hypothesis than with widespread acute leaf-tissue injury, but further research is needed.",
+    "score": 5.0
+  },
+  {
+    "id": "https://openalex.org/W7117615272",
+    "title": "Complementary, not competing: passive acoustic monitoring and point counts reveal different facets of bird communities in agricultural landscapes",
+    "authors": [
+      "Lucas Beseler",
+      "Markus A. Meyer",
+      "Michael Beckmann",
+      "Christina Fischer"
+    ],
+    "venue": "Ecological Indicators",
+    "source_id": "https://openalex.org/S194154261",
+    "if_proxy": 9.22,
+    "date": "2026-08-27",
+    "doi": "https://doi.org/10.1016/j.ecolind.2026.115358",
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S1470160X26007594/pdf",
+    "cited_by": 0,
+    "matched_query": "functional diversity community",
+    "abstract": "Reliable, scalable monitoring of declining bird communities is essential for evaluating conservation management. We compared species richness and community composition derived from passive acoustic monitoring (PAM) with those from traditional point counts in 11 winter wheat fields under pesticide-free agri-environment schemes (AES) versus conventional management, in Saxony-Anhalt, Germany. Additionally, we measured landscape complexity and field size. We paired both survey methods and validated automated detections against an independent blind-listening reference. Furthermore, we classified species according to functional traits, including habitat preference, trophic niche, body mass, and hand-wing index. A validation index combining the top-5% mean confidence and temporal coverage achieved an ≈ 84% expert-confirmation rate.PAM detected more species than point counts, averaging 74% higher species richness, while between-method overlap remained substantial. Nonmetric multidimensional scaling indicated partial separation by survey method and lower dispersion for PAM, consistent with more uniform communities under standardized sampling. Environmental vector fitting identified management regime (pesticide-free AES vs conventional) as the strongest correlate of community composition, whereas landscape complexity and field size had no significant effect. Method-specific responses to environmental gradients were similar: field-level richness rankings were congruent, and community-weighted traits differed little, aside from a modest shift toward open-habitat species in point counts. These results indicate that PAM increases total detections without altering the fundamental ecological signal captured by point counts. We recommend a hybrid workflow combining broad PAM networks with targeted point counts to deliver accurate, transparent, and scalable monitoring of AES as well as indicators for biodiversity assessments.",
+    "score": 5.0
+  },
+  {
+    "id": "https://openalex.org/W7204264824",
+    "title": "Prevention and containment of malaria in forest-fringe communities",
+    "authors": [
+      "Saurabh RamBihariLal Shrivastava",
+      "Prateek Sudhakar Bobhate",
+      "Swapnil Inkane",
+      "Prithvi Brahmanand Petkar"
+    ],
+    "venue": "Frontiers in Forests and Global Change",
+    "source_id": "https://openalex.org/S4210178346",
+    "if_proxy": 4.02,
+    "date": "2026-08-26",
+    "doi": "https://doi.org/10.3389/ffgc.2026.1872406",
+    "oa_url": "https://www.frontiersin.org/journals/forests-and-global-change/articles/10.3389/ffgc.2026.1872406/pdf",
+    "cited_by": 0,
+    "matched_query": "community ecology",
+    "abstract": "Forest-fringe areas are transitional zones between forests and human settlements, often inhabited by communities whose livelihoods depend on forest resources. A PubMed search was conducted using the keywords “malaria,” “forest,” and “surveillance” in the title field, and 30 articles were selected based on their relevance to the review objectives and analyzed. These zones may create favorable ecological conditions for Anopheles breeding, particularly where canopy cover, humidity, and shaded water bodies support vector survival. Given the specific ecological and social vulnerabilities of these settings, malaria control strategies should be tailored to forest-fringe populations rather than relying solely on conventional approaches. Malaria transmission in forest-fringe communities reflects complex interactions among forest ecosystems, land-use change, vector ecology, human behavior, and health system limitations. The proposed conceptual framework highlights the need to move beyond routine malaria control measures toward context-specific and forest-sensitive interventions.",
+    "score": 5.0
+  }
+]
