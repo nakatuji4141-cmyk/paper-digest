@@ -1,0 +1,319 @@
+[
+  {
+    "id": "https://openalex.org/W7204652046",
+    "title": "Effects of multi-scale drivers on plant diversity and forage quality in traditional wood-pastures of Transylvania (Romania)",
+    "authors": [
+      "Le Thuy Hang",
+      "Alessandro Bricca",
+      "Stefan Zerbe",
+      "Adrian Indreica",
+      "Johannes Metz",
+      "Sachin Bhattarai"
+    ],
+    "venue": "Agriculture Ecosystems & Environment",
+    "source_id": "https://openalex.org/S185297315",
+    "if_proxy": 6.71,
+    "date": "2026-08-30",
+    "doi": "https://doi.org/10.1016/j.agee.2026.110716",
+    "oa_url": "https://doi.org/10.1016/j.agee.2026.110716",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Traditional wood-pastures are agroforestry systems shaped by long-term low-intensity management. However, the relative importance of drivers of plant diversity and forage quality operating at different spatial scales in these systems remains poorly understood. We investigated 30 traditional wood-pasture sites in Transylvania (Romania) by integrating drivers i) at the large-scale: historical Corona satellite imagery from 1964, contemporary land-cover data, and CHELSA climatic data; ii) at the intermediate-scale: tree and woody configuration; and iii) at the fine-scale: soil surveys. We evaluated the interaction among landscape structure, site factors, plant diversity and forage quality. We analysed long-term changes in land use and woody cover across multiple spatial scales within wood-pasture mosaics. Using linear models and variation partitioning, we assessed the multi-scale environmental determinants on plant taxonomic and functional diversity, and forage quality of the wood-pastures. Landscape composition remained largely stable over six decades, although woody cover declined at most sites, indicating fine-scale structural change within a persistent land-cover mosaic. Climatic conditions such as annual precipitation was positively associated with forage quality and functional richness of specific leaf area, while mean annual temperature and pasture loss were negatively associated with functional richness of plant height. Current forest cover was related to functional richness related to leaf economics and seed mass, whereas soil carbon showed a positive relationship with species richness and leaf-trait diversity. Woody cover was linked to higher species richness but lower forage quality, suggesting a structural trade-off between biodiversity and palatability. Current land use explained the largest proportion of variation in forage quality and species richness, whereas climate and land-use change were more strongly associated with functional composition. These results support hierarchical environmental filtering, whereby regional climate and local habitat structure constrain community assembly more strongly than landscape composition. Our findings about this traditional multifunctional landscape highlight that conserving and restoring wood-pasture functionality requires combined management practices that optimise woody cover, grazing intensity, and soil quality.",
+    "score": 11.0
+  },
+  {
+    "id": "https://openalex.org/W7204897923",
+    "title": "Water use strategies and coexistence mechanisms of desert plants in relation to groundwater depth: evidence from stable oxygen isotope",
+    "authors": [
+      "Zhao Jie Chen",
+      "Xue Wu",
+      "Lu Gong",
+      "Jia Nan Zhang",
+      "Chang Liang Shao"
+    ],
+    "venue": "Frontiers in Plant Science",
+    "source_id": "https://openalex.org/S2493613807",
+    "if_proxy": 5.47,
+    "date": "2026-09-01",
+    "doi": "https://doi.org/10.3389/fpls.2026.1896220",
+    "oa_url": "https://doi.org/10.3389/fpls.2026.1896220",
+    "cited_by": 0,
+    "matched_query": "species coexistence",
+    "abstract": "Understanding the mechanisms of plant coexistence and vegetation -groundwater interactions in arid regions is critical for predicting ecosystem responses to environmental change. Groundwater depth is a key factor affecting plant water availability, yet how changes in groundwater accessibility shape the water-use strategies and niche differentiation of coexisting desert species remains unclear. We investigated three typical desert species ( Haloxylon persicum, Calligonum leucocladum , and Haloxylon ammodendron ) in the Kalamaili National Park candidate area, Xinjiang, China. Using stable oxygen isotope (δ 18 O) techniques combined with a mixing model, we analyzed plant water sources and use strategies across three phenological phases (May: leaf-out; July: peak physiological stress; September: pre-senescence), and examined the effects of groundwater depth on water-use patterns. Soil water isotope composition showed pronounced seasonal variation, with depletion in shallow layers (0 -40 cm) in spring and enrichment in summer and early autumn, while deep layers (100 -300 cm) remained relatively stable. The three species exhibited markedly different water-use strategies: H. ammodendron relied predominantly on groundwater (mean contribution: 37% -73% across seasons); C. leucocladum relied mainly on shallow and middle soil water (29% in spring, 31% in summer), consistent with its shallow but laterally extensive root system; H. persicum used both deep soil water and groundwater, but with lower groundwater dependence. Groundwater use proportion of H. ammodendron showed a significant negative correlation with groundwater depth ( P < 0.05), while those of the other two species were largely decoupled from groundwater. Our findings suggest that hydrological niche segregation among coexisting desert species may arise from asymmetric groundwater sensitivity --only the phreatophyte closely tracks groundwater fluctuations, whereas others compensate through flexible use of seasonally variable soil water --thereby reducing competition and stabilizing community coexistence. We propose this asymmetric response as a mechanism for transient coexistence or short-term niche differentiation in groundwater-dependent ecosystems, providing a conceptual framework for vegetation restoration and water resource management.",
+    "score": 9.5
+  },
+  {
+    "id": "https://openalex.org/W7204775297",
+    "title": "Drastic Biodiversity Transition as a Function of Rainfall Patterns: From Coastal Drylands to Amazonian Rainforests",
+    "authors": [
+      "Pablo C. Salazar",
+      "Alexs Arana Olivos",
+      "Jorge Durán",
+      "Rafael Villar",
+      "Cristina C. Bastías",
+      "Anke Jentsch"
+    ],
+    "venue": "Journal of Biogeography",
+    "source_id": "https://openalex.org/S138151673",
+    "if_proxy": 2.33,
+    "date": "2026-08-31",
+    "doi": "https://doi.org/10.1111/jbi.70346",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jbi.70346",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "ABSTRACT Aim By moving beyond traditional biome‐centric approaches to sample continuously across a massive ecotone, we investigate how species richness, community composition, and dominance of woody plants change across a strong longitudinal precipitation gradient and identify thresholds in water availability that drive shifts in community assembly between tropical dry forests and rainforests. Location A longitudinal precipitation gradient within and beyond the Marañon Valley, a biogeographic corridor linking Pacific dryland forests, Andean highland forests, and Amazon rainforests in northern Peru. Time Period Contemporary forests sampled between 2016 and 2020. Major Taxa Studied Woody tree species (angiosperms). Methods We modelled species richness, community composition, and species dominance in response to climatic and edaphic factors using floristic data from the first National Forest Inventory in Peru. Results Alpha diversity increased from the coastal drylands to the Andes, peaking at a 1299 mm annual precipitation threshold. Beyond this threshold in the Amazon, climatic factors no longer explain diversity patterns. Species composition shifted gradually, exhibiting sharp regional differences at 1265 mm. Species dominance patterns changed markedly along the longitudinal axis, from locally dominant, stress‐adapted species in drylands to regionally widespread low‐dominant species in the Amazon Forest. Main Conclusions Our findings indicate that major transitions in woody plant biodiversity are tightly linked to rainfall patterns up to a critical threshold, beyond which other factors likely govern community structure, highlighting the vulnerability and potential reorganization of these ecosystems under ongoing climatic change. Ultimately, this demonstrates that assessing the landscape as a continuum, rather than exploring isolated biomes, is crucial for capturing the non‐linear environmental thresholds that redefine community assembly rules on a global scale.",
+    "score": 9.5
+  },
+  {
+    "id": "https://openalex.org/W7207862012",
+    "title": "Three-Dimensional Open-Path Sequencing for Robotic Tea-Shoot Plucking via Hierarchical Ant Colony Optimization and Endpoint Coordination",
+    "authors": [
+      "Decheng Liu",
+      "Baijuan Wang",
+      "Pengfei Wang",
+      "Zhi Zhang",
+      "Yongguang Hu"
+    ],
+    "venue": "Agriculture",
+    "source_id": "https://openalex.org/S4210202585",
+    "if_proxy": 4.83,
+    "date": "2026-09-03",
+    "doi": "https://doi.org/10.3390/agriculture16171910",
+    "oa_url": "https://doi.org/10.3390/agriculture16171910",
+    "cited_by": 0,
+    "matched_query": "canopy ants",
+    "abstract": "Efficient three-dimensional (3D) open-path sequencing is important for robotic selective plucking because harvestable tea shoots are irregularly distributed in canopy space. This study formulates tea-shoot plucking as an open-path sequencing problem over preparatory plucking points and proposes a hierarchical ant colony optimization framework with endpoint-aware traversal-direction coordination. Preparatory points are decomposed into local operating regions, within which routes are optimized using ant colony optimization and 3-opt refinement. Centroid-level ant colony optimization then determines the cluster visiting order, followed by dynamic programming to select the traversal direction of each local route according to endpoint-to-endpoint connection costs. Across eleven simulated scenarios, including an unstructured Global-random control, the proposed method achieved the shortest mean route length in ten scenarios. In the Large-scale scenario, it achieved a mean route length of 13.973 ± 0.184 m, which was 10.5% and 2.9% lower than those obtained by global ant colony optimization and greedy insertion, respectively. On five real tea-field point-cloud datasets, the proposed method reduced mean route length by 0.57–3.15% relative to greedy insertion, with statistically significant improvements in four datasets. A preliminary CoppeliaSim assessment further showed that the optimized visiting sequence could be geometrically connected using smoothed local transfer trajectories. Overall, the proposed framework improves sequence-level route quality and computational efficiency for clustered 3D tea-shoot distributions, while its field-level operational benefits remain to be established through closed-loop robotic validation.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7206202006",
+    "title": "Toward a Conceptual Commons for Theory in Community Ecology",
+    "authors": [
+      "Chuliang Song"
+    ],
+    "venue": "Annual Review of Ecology Evolution and Systematics",
+    "source_id": "https://openalex.org/S119405978",
+    "if_proxy": 9.18,
+    "date": "2026-09-02",
+    "doi": "https://doi.org/10.1146/annurev-ecolsys-102824-121307",
+    "oa_url": null,
+    "cited_by": 0,
+    "matched_query": "community ecology",
+    "abstract": "Community ecology has developed a rich and increasingly diverse body of theory, but its rapid expansion has outpaced efforts to compare and synthesize competing frameworks. As a result, semantic ambiguity often masks genuine scientific disagreement. Using theories of species interactions as a lens, I organize this landscape along two axes: formalization (how theories are built) and function (why they are used). Within formalization, I contrast the model-driven culture (which imposes structure) with the data-driven culture (which discovers it), highlighting the distinct forms of misspecification that plague each. Within function, I distinguish three goals: building predictive heuristics, developing definitional frameworks, and running experiments in model worlds. I use this mapping to identify where and why distinct traditions talk past one another, drawing on examples from modern coexistence theory, diversity–stability relationships, niche theory, and network ecology. This analysis provides a diagnostic roadmap for pinpointing why models disagree, justifying the choice of formalization, and aligning questions with appropriate theoretical tools. Beyond diagnosis, I survey current integration efforts and outline practical steps toward synthesis. Finally, I address the human dimension of theoretical practice, arguing that artificial intelligence offers a major opportunity to democratize access to theory if training pivots from derivation to verification. This review lays the groundwork for a conceptual commons where diverse theories can be rigorously compared and productively combined.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7204939033",
+    "title": "Slope Aspect Modulates Alpine Meadow Spatial Homogeneity Through Niche Differences, Not Fitness Differences",
+    "authors": [
+      "Xiaotong Gong",
+      "Buqing Yao",
+      "Yongxiao Li",
+      "Li Ma",
+      "Renqianjie Shan",
+      "Ping Yang"
+    ],
+    "venue": "Ecology and Evolution",
+    "source_id": "https://openalex.org/S2482021738",
+    "if_proxy": 2.54,
+    "date": "2026-09-01",
+    "doi": "https://doi.org/10.1002/ece3.74255",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74255",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Slope aspect modulates the spatial homogeneity of plant communities by altering species coexistence mechanisms. Modern coexistence theory posits that stable coexistence depends on the balance between niche differences (stabilizing mechanisms) and fitness differences (competitive asymmetry). How topographic factors like slope aspect modulate these mechanisms to influence community spatial patterns in alpine ecosystems remains unclear. We hypothesize that slope aspect regulates the spatial homogeneity of alpine meadow communities primarily by altering niche differences, and that this mechanism is most pronounced on environmentally stressful aspects. We surveyed the community across four slope aspects (east, south, west, north) in Maqin County, Qinghai-Tibetan Plateau. We developed proxy indices to quantify niche difference (from phylogenetic diversity and community integrity) and fitness difference (from species evenness). Community spatial homogeneity was assessed as the inverse of spatial variability in biomass and species composition. Slope aspect significantly influenced niche differences but not fitness differences. Accordingly, homogeneity in species composition varied with aspect. Critically, variance partitioning revealed that niche difference was the primary regulator of both biomass and species composition homogeneity, but this regulatory role was significant only on the environmentally stressful west-facing slope. Our findings demonstrate that slope aspect shapes community assembly via niche-based filtering. The predominance of niche difference in driving spatial homogeneity specifically under the stringent conditions of west-facing slopes underscores the context-dependency of coexistence mechanisms and highlights the critical role of stabilizing mechanisms in maintaining community structure across topographic gradients.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7161975765",
+    "title": "Evaluating the ecosystem-friendliness and suitability of potential future autochthonous tree species for ecosystem-based restoration",
+    "authors": [
+      "Axel Schick",
+      "Pierre L. Ibisch",
+      "Yojana Adhikari",
+      "Louica Delius",
+      "Adrian L. Dingler",
+      "Bernhard Götz"
+    ],
+    "venue": "Frontiers in Forests and Global Change",
+    "source_id": "https://openalex.org/S4210178346",
+    "if_proxy": 4.05,
+    "date": "2026-09-01",
+    "doi": "https://doi.org/10.3389/ffgc.2026.1895173",
+    "oa_url": "https://doi.org/10.3389/ffgc.2026.1895173",
+    "cited_by": 1,
+    "matched_query": "forest canopy",
+    "abstract": "Introduction With Regulation (EU) 2024/1991 on nature restoration (NRR), the European Union has created a binding framework to restore damaged ecosystems to good condition and halt the loss of biodiversity. A central objective of the NRR is the restoration of forest ecosystems, with the proportion of forests dominated by native tree species being defined as an indicator of success. However, the definition of a “native tree species” according to the NRR - as a species that occurs in its natural, former, or potential range which could be achieved without direct human introduction - raises practical and scientific questions of interpretation. Methods Against this background, this study develops and applies a multi-criteria evaluation framework to assess the ecological suitability of tree species that could potentially reach Germany through natural migration. The framework integrates three core dimensions: A. biogeographic proximity, B. phylogenetic proximity to the autochthonous flora, and C. ecosystem friendliness. Four main criteria were established for the latter, based on the species’ contributions to the functionality and adaptive capacity of forest ecosystems: 1. habitat function, 2. soil ecological effects, 3. microclimatic regulation and 4. promotion of resistance and adaptive resilience. These components were combined into a Tree Suitability Index (TSI) used to classify species according to their potential compatibility with German forest ecosystems. Results A total of 100 tree species were evaluated, including 17 archaeophytes and 83 neophytes from adjacent biogeographic regions, which could potentially migrate to Germany (for which the new term “metecophytes” is proposed). Several showed high potential for integration into Central European forest ecosystems, most notably Fagus orientalis (TSI 11), the only species classified as very well suited, together with well-suited species such as Fraxinus angustifolia , Quercus frainetto, and Tilia tomentosa . Sensitivity analyses indicated that soil-related processes, microbial interactions, and canopy-mediated microclimate regulation were the most influential determinants of ecosystem friendliness. Discussion The proposed framework provides a transparent and adaptable tool for evaluating potential future tree species under climate change and contributes to evidence-based discussions on the future species composition of forests.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7204709157",
+    "title": "Synergistic Regulation of Plankton Communities by Polyculture of Grass Carp and Crucian Carp: Seasonal Dynamics and Interaction Networks Based on eDNA",
+    "authors": [
+      "Liming Shao",
+      "Haipeng Guo",
+      "Yi Zhou",
+      "Haiqi Li",
+      "Wuhui Li",
+      "Chongqing Wang"
+    ],
+    "venue": "Biology",
+    "source_id": "https://openalex.org/S153489431",
+    "if_proxy": 3.5,
+    "date": "2026-08-30",
+    "doi": "https://doi.org/10.3390/biology15171468",
+    "oa_url": "https://doi.org/10.3390/biology15171468",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Large-water fisheries are central to China’s freshwater aquaculture, but their sustainability is threatened by eutrophication from traditional high-density stocking. Polyculture of grass carp and crucian carp offers an ecologically sound alternative; nevertheless, its direct effects on plankton communities require further study. We conducted monthly sampling from July to December 2023 (over two seasons within a single aquaculture cycle) in polyculture ponds and used eDNA metabarcoding (18S V9) with high-throughput sequencing. We detected 288 planktonic taxa across 28 phyla and 290 genera based on eDNA sequence assignment. Alpha diversity (Chao1, Shannon, Simpson) peaked in autumn and was lowest in winter, with Chao1 showing greater seasonal variation. Beta diversity revealed season as the dominant factor (R2 = 0.287, p = 0.012), with significant summer–winter divergence. Null-model analysis indicated stochastic processes (56.3%) slightly exceeded deterministic filtering (43.7%), and stochasticity was higher in summer (67.2%), suggesting fish bioturbation and grazing create heterogeneous microhabitats. Co-occurrence networks were dominated by positive links (87.3%), with Cryptomonas as a central hub, implying mutualism and niche complementarity. This study is the first to integrate eDNA metabarcoding with community assembly theory to elucidate seasonal succession and interactions in this polyculture. Our findings confirm that polyculture sustains diversity and stability via top-down (grazing) and bottom-up (nutrient release) effects, providing eDNA-based taxonomic evidence for management of large-water aquaculture.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7208791108",
+    "title": "Effects of Flash Flood Events on Freshwater Communities in the Alpine Stream Corsaglia (Cuneo Province, Italy)",
+    "authors": [
+      "Anna Marino",
+      "Marta Moriondo",
+      "Laura Gruppuso",
+      "Margherita Abbà",
+      "Stefano Fenoglio",
+      "Alessandro Candiotto"
+    ],
+    "venue": "Water",
+    "source_id": "https://openalex.org/S134216166",
+    "if_proxy": 4.26,
+    "date": "2026-09-04",
+    "doi": "https://doi.org/10.3390/w18172202",
+    "oa_url": "https://doi.org/10.3390/w18172202",
+    "cited_by": 0,
+    "matched_query": "beta diversity",
+    "abstract": "Alpine streams are increasingly exposed to multiple disturbances, including extreme flood events, expected to become more frequent under climate change, and the expansion of small hydropower plants (SHPs). Understanding the resilience of aquatic communities and the ability of biomonitoring tools to detect disturbance-driven changes is essential for ecological assessment. We conducted an eleven-year monitoring programme (2014–2024) in the Corsaglia Stream (Northwestern Italy), comprising 16 sampling campaigns before, during, and after two flood events and SHP construction. Macroinvertebrate and fish communities were analysed using taxonomic, functional, and temporal beta-diversity metrics. Macroinvertebrates were assessed using the nationally standardised STAR_ICMi biomonitoring index and the recently developed Flow-T index. Macroinvertebrate assemblages showed high resilience, recovering taxonomic richness while maintaining “Good ecological status” despite severe flood-induced collapse. Recovery followed a nestedness-to-turnover trajectory, indicating recolonization from refugia rather than community replacement. Flow-T detected transient functional changes not captured by STAR_ICMi. In contrast, fish communities exhibited persistent structural changes, with reduced abundance, marked shifts in species composition, and slower recovery of native salmonids and European bullhead (Cottus gobio) under combined flood and hydropower impacts. These findings show that integrating taxonomic, functional, and temporal approaches improves ecological assessment beyond single-index biomonitoring approaches such as STAR_ICMi alone.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7207773191",
+    "title": "Synergistic effects of hydrology and microtopography on plant community assembly in a modified lakeshore zone: a case study of lake Chaohu",
+    "authors": [
+      "Zhen Yuan",
+      "Wanxue Liao",
+      "Quanwei Li",
+      "Bibi Ye",
+      "Zhaosheng Chu"
+    ],
+    "venue": "Frontiers in Environmental Science",
+    "source_id": "https://openalex.org/S2596204836",
+    "if_proxy": 4.86,
+    "date": "2026-09-03",
+    "doi": "https://doi.org/10.3389/fenvs.2026.1796176",
+    "oa_url": "https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2026.1796176/pdf",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Interactions between hydrology and microtopography are a key factor shaping habitat heterogeneity in lakeshore zones, yet their synergistic effects on the Chaohu lakeshore plant communities remain unclear. Here, we addressed this issue by delineating four flooding zones along an elevation gradient and selecting four microtopographic types: Estuarine Zone, Sheltered Cove, Windward Upland, and Terraced Wave-Breaker to explore how their combined effects shape community structure and diversity. We conducted systematic field vegetation surveys and soil physicochemical measurements, and employed non-metric multidimensional scaling, two-way permutational multivariate analysis of variance, and redundancy analysis to quantify the individual and interactive effects of hydrology and microtopography on plant community composition and species diversity. Results showed that: (1) Hydrology predominantly shaped plant community differentiation along the elevation gradient, with composition transitioning from hygrophytes and hydrophytes to meso-xerophytes as flooding decreased; (2) The ecological effect of microtopography varied with hydrological conditions—masked by strong hydrological filtering in long-term flooded areas, it drove further differentiation by regulating local conditions as flooding stress weakened; (3) Species diversity was jointly regulated by both factors, with richness peaking in the short-term flooding zone and the Estuarine Zone hosting the highest species diversity. This study clarifies plant community assembly under anthropogenic disturbance, highlighting the synergy between hydrology and microtopography as key to understanding regional biodiversity patterns, and offering a basis for lakeshore restoration through integrated hydrological and microtopographic management.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7207624172",
+    "title": "Seasonal Phenology and Temporal Niche Differentiation of Dung Beetle Communities in Yak Dung from Alpine Meadows of the Eastern Qilian Mountains",
+    "authors": [
+      "Liang Mao",
+      "Yuping Gou",
+      "Shaochong Wei",
+      "Haijie Zhao",
+      "Jintao Shi",
+      "Xiaojun Yu"
+    ],
+    "venue": "Biology",
+    "source_id": "https://openalex.org/S153489431",
+    "if_proxy": 3.5,
+    "date": "2026-09-03",
+    "doi": "https://doi.org/10.3390/biology15171524",
+    "oa_url": "https://doi.org/10.3390/biology15171524",
+    "cited_by": 0,
+    "matched_query": "species coexistence",
+    "abstract": "Warm-season alpine meadow pastures on the Qinghai–Tibet Plateau receive large inputs of yak dung, yet the temporal organization of dung beetle communities inhabiting this resource remains poorly understood. From May to October 2025, we investigated dung beetle communities inhabiting yak dung in warm-season alpine meadow pastures of the eastern Qilian Mountains. A total of 28,208 beetles were collected, of which 27,068 individuals representing 12 scarabaeoid taxa were retained for community analyses. The community was dominated by Aphodius, with A. sublimbatus and A. erraticus as the dominant species. Community composition, density, biomass, and diversity showed pronounced monthly variation. Both density and biomass peaked in August, reaching 31.44 adults/pat and 407.38 mg/pat, respectively. Hill–Shannon diversity remained relatively high from July to September, whereas Sørensen beta diversity declined from 0.305 in May to 0.090 in August, indicating greater similarity in community composition among transects in August. Species activity timing and niche breadth also varied markedly among months, while mean Pianka niche overlap increased from 0.567 in May to 0.752 in August and subsequently declined. These results indicate seasonal niche differentiation among dung beetle species in both activity timing and resource use, which may reduce prolonged resource-use overlap and thereby facilitate species coexistence. This study provides a basis for understanding the seasonal dynamics, resource use, and coexistence of dung beetle communities in alpine grazing ecosystems.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7207766923",
+    "title": "Beyond discharge concentrations: effects of wastewater nutrient loads on river macroinvertebrate communities",
+    "authors": [
+      "Gemma Burgazzi",
+      "Anna Marino",
+      "Stefano Fenoglio",
+      "Daniele Nizzoli",
+      "Alessandro Scibona",
+      "Elena Barbieri"
+    ],
+    "venue": "Hydrobiologia",
+    "source_id": "https://openalex.org/S4210238371",
+    "if_proxy": 2.17,
+    "date": "2026-09-03",
+    "doi": "https://doi.org/10.1007/s10750-026-06364-z",
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s10750-026-06364-z.pdf",
+    "cited_by": 0,
+    "matched_query": "functional diversity community",
+    "abstract": "Abstract Excessive anthropogenic inputs of nitrogen and phosphorus into surface waters remain a major challenge for river ecosystem management, with wastewater treatment plants (WWTPs) representing key point sources of nutrients, particularly in densely populated regions. In this study, we investigated the effects of nutrient loads from WWTPs of different sizes (i.e. small, medium, and large) on macroinvertebrate communities across the Po River District (Northern Italy). Using basin-scale nutrient load estimates and macroinvertebrate metrics derived from Water Framework Directive, we assessed taxonomic, functional, and trait-based response to nitrogen and phosphorus loads. Results showed that large and small WWTPs contributed the greatest nutrient loads, and that these loads were significantly associated with shifts in community structure and functional diversity. High nutrient loads favoured tolerant taxa, reduced diversity of sensitive groups, and promoted trait modalities linked to enriched and depositional habitats. Responses of functional traits were particularly pronounced for small WWTPs, indicating strong ecological effects despite their limited size. Our findings underscore the need to integrate load-based approaches into regulatory frameworks, moving beyond concentration-based standards to capture cumulative nutrient pressures, especially under increasing hydrological intermittence and water scarcity in river networks.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7204990646",
+    "title": "Elevational Patterns of Avian Community Diversity in the Daba Mountains and Their Underlying Drivers",
+    "authors": [
+      "Mengyao Li",
+      "Fangyuan Liu",
+      "Xing-Jiang Song",
+      "Chunpo Tian",
+      "Yan Shi",
+      "Song YaoQiang"
+    ],
+    "venue": "Diversity",
+    "source_id": "https://openalex.org/S130273055",
+    "if_proxy": 2.22,
+    "date": "2026-09-02",
+    "doi": "https://doi.org/10.3390/d18090537",
+    "oa_url": "https://doi.org/10.3390/d18090537",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Mountain ecosystems serve as natural laboratories for studying biodiversity distribution along elevational gradients. This study was conducted at Hualongshan National Nature Reserve in the Daba Mountains, Shaanxi Province, using line transect surveys, mist-netting, and passive acoustic monitoring (PAM). We systematically examined the spatial variation and drivers of bird community diversity along the elevational gradient, integrating α and β diversity across taxonomic, functional, and phylogenetic dimensions. A total of 91 bird species from 8 orders and 33 families were recorded, among which breeding birds (84 species) were dominated by Oriental (55.95%) and Palaearctic (26.19%) species, reflecting significant transitional characteristics between the two realms. Alpha diversity exhibited a mid-elevation unimodal pattern, peaking at 1951~2250 m in the coniferous and broad-leaved mixed forest zone. β diversity decomposition revealed that taxonomic diversity was dominated by turnover, functional diversity by nestedness, and phylogenetic diversity by balanced contributions of both, indicating asynchrony among dimensions. Random forest models identified precipitation difference as the primary driver of taxonomic β diversity, while Enhanced Vegetation Index (EVI) difference dominated functional β diversity, revealing differentiated mechanisms by which water availability and vegetation productivity shape species composition and functional structure, respectively. Our findings highlight the asynchrony of multidimensional bird diversity, emphasizing that a single dimension cannot fully capture community assembly mechanisms, and provide theoretical and practical reference for mountain biodiversity conservation.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7125477440",
+    "title": "Opposing effects of shared and unshared networks drive species coexistence in intransitive competitive ecosystems",
+    "authors": [
+      "guanming Guo",
+      "zeyu Zhang",
+      "Jiacheng Xiong"
+    ],
+    "venue": "Oikos",
+    "source_id": "https://openalex.org/S200794352",
+    "if_proxy": 2.63,
+    "date": "2026-09-02",
+    "doi": "https://doi.org/10.1002/oik.12093",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/oik.12093",
+    "cited_by": 0,
+    "matched_query": "community ecology",
+    "abstract": "Understanding the mechanisms of species coexistence in intransitive competitive communities, which is generally considered favorable for promoting biodiversity maintenance, has long been a crucial issue in ecology. The role of species dispersal along different pathways in shaping species coexistence and community stability remains highly unexplored. Using a classical metacommunity framework embedding heterogeneous networks, we explore the effects of different dispersal networks hierarchy and species dispersal modes on species coexistence. Species in shared networks fail to achieve stable coexistence, ultimately leading to monoculture dominance. The rate at which extinctions occur accelerates with increasing network heterogeneity. In contrast, in unshared networks, higher heterogeneity promotes species biodiversity, enabling multispecies coexistence. Furthermore, biodiversity patterns under these two dispersal network configurations exhibit diametrically opposed trends. Moreover, increasing ecosystem size generally enhances community stability, though the manifestation of this stability (delayed extinction versus reduced fluctuations) depends on the network configuration. Our findings reveal that maintaining species diversity requires simultaneous consideration of both dispersal network heterogeneity and species dispersal routes.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7204998863",
+    "title": "Dietary niche partitioning and seasonal variation between rat species on an oceanic island",
+    "authors": [
+      "Grace Yee",
+      "Travis Ingram",
+      "Tim Jowett",
+      "Priscilla M. Wehi"
+    ],
+    "venue": "Isotopes in Environmental and Health Studies",
+    "source_id": "https://openalex.org/S77847288",
+    "if_proxy": 1.96,
+    "date": "2026-09-02",
+    "doi": "https://doi.org/10.1080/10256016.2026.2722636",
+    "oa_url": "https://www.tandfonline.com/doi/pdf/10.1080/10256016.2026.2722636?needAccess=true",
+    "cited_by": 0,
+    "matched_query": "species coexistence",
+    "abstract": "On oceanic islands, invasive rats represent a significant threat to native species, especially seabirds. However, we do not yet fully understand the ecological impacts of rats or how their dietary niches are affected when more than one rat species is present. Our aim was to examine kiore (Rattus exulans) and ship rat (R. rattus) isotopic niche overlap on Chatham Island, and to determine the threat they might pose to at-risk or threatened native bird species, including endemic species such as the parea (Hemiphaga chathamensis), and an endangered ground-nesting seabird, the tāiko (Pterodroma magenta), in the island's only large remaining tract of forest. Liver stable isotope analysis (δ13C and δ15N) for kiore and ship rats showed some segregation between species in isotopic niche space. Generally, there was low overlap of hypervolumes defined by diet proportions between species, but some seasonal variation in the degree of overlap, and differences between kiore and ship rat niche size that likely facilitate coexistence. Mixing models indicated that birds, but probably not tāiko, were dominant food sources for both species. Proportions of parea and passerines varied across seasons, while invertebrates and plants were also represented. The occurrence of birds in the diet of both rats may be due to either direct predation or scavenging. The results suggest that, as expected, rat control is a critical element of native species management in this remaining forest, most likely acting to protect small forest birds and endemic species like parea, although it remains unclear whether rats are directly impacting endangered populations of ground-nesting birds.",
+    "score": 6.5
+  }
+]
