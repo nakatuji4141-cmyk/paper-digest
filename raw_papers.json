@@ -1,0 +1,312 @@
+[
+  {
+    "id": "https://openalex.org/W7212118960",
+    "title": "What Drives Understory Plant Functional Diversity in Karst Plantations? Critical Roles of Canopy Gap and Soil Nitrogen",
+    "authors": [
+      "Shufang Li",
+      "Xiaohui Luo",
+      "Haoxin Wu",
+      "Songzhuo Li",
+      "Luqi Wang",
+      "Jin Tan"
+    ],
+    "venue": "Forests",
+    "source_id": "https://openalex.org/S71324801",
+    "if_proxy": 3.58,
+    "date": "2026-09-10",
+    "doi": "https://doi.org/10.3390/f17091083",
+    "oa_url": "https://doi.org/10.3390/f17091083",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Establishing plantations in areas characterized by fragile natural vegetation emerges as a crucial approach to ecological restoration in karst regions. However, strong environmental filtering in karst regions constrains the ecological functions of understory plant communities. As the key stand structure and soil environmental factors driving community assembly remain elusive, variations in functional diversity are highly unpredictable, hindering the full realization of community functional potential. Based on a two-year investigation across 3 plantation types (36 plots) in the Liujiang River basin, we recorded stand structure and understory species abundances, quantified soil physicochemical properties, measured 8 leaf traits of understory plants encompassing leaf morphological, physiological, and chemical traits, and calculated community-weighted mean trait values to represent community-level leaf traits. Mixed-effects models were employed to elucidate the key drivers of understory leaf functional diversity. Results showed that Eucalyptus grandis × urophylla plantations supported the highest understory species diversity (10 species), temporally increased community-level leaf traits, and increased function diversity over other stands by 20.53%. In Pinus massoniana plantations, community-level leaf traits remained stable, but functional dispersion significantly increased by 24.47% temporally. In Bauhinia purpurea plantations, understory plants exhibited thicker, smaller leaves and significantly higher C:N ratios, accompanied by a 37.77% decline in functional evenness and an 11.42% decline in dispersion. Canopy gap and soil total nitrogen were the critical drivers for understory leaf functional diversity. Under light-nitrogen co-limitation, intensified environmental filtering suppressed relative abundance of subordinate species. Conversely, leveraging high trait plasticity, Bidens pilosa and Miscanthus floridulus dominated community-level trait trade-offs, determining functional variation approaches. Therefore, a synergistic management strategy, optimizing aboveground light and supplementing belowground nitrogen, should be considered to break single-species dominance and maintain functional diversification.",
+    "score": 11.0
+  },
+  {
+    "id": "https://openalex.org/W7212060509",
+    "title": "Environmental heterogeneity shapes divergent assembly processes and network stability of plankton communities along a tropical island coast: Evidence from Hainan Island",
+    "authors": [
+      "Zhicheng Guo",
+      "Jing Yuan",
+      "Weili Wang",
+      "Peiliang Li",
+      "Dawei Su"
+    ],
+    "venue": "Ecological Indicators",
+    "source_id": "https://openalex.org/S194154261",
+    "if_proxy": 9.28,
+    "date": "2026-09-10",
+    "doi": "https://doi.org/10.1016/j.ecolind.2026.115388",
+    "oa_url": "https://doi.org/10.1016/j.ecolind.2026.115388",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Understanding how plankton communities respond to environmental heterogeneity is essential for assessing tropical island coastal ecosystems and supporting region-specific management. Based on data from 59 environmental monitoring stations, including 16 stations with plankton samples, this study investigated the spatial differentiation, assembly processes, network characteristics, and environmental response pathways of phytoplankton and zooplankton communities along the coast of Hainan Island. We integrated analyses of community diversity, β-diversity, community assembly, co-occurrence networks, and piecewise structural equation modelling (piecewise SEM). The results showed marked heterogeneity in salinity, nutrients, chlorophyll a , suspended solids, and dissolved oxygen among coastal sectors. Regional differences in both communities were weak at higher taxonomic levels. In contrast, genus-level β-diversity showed significant sectoral effects in both groups, with stronger spatial differentiation in phytoplankton than in zooplankton (PERMANOVA: R 2 = 0.65, P = 0.002; R 2 = 0.58, P = 0.001). At the α-diversity level, zooplankton showed clearer regional differentiation, whereas phytoplankton α-diversity did not differ significantly among sectors. Community assembly analysis suggested that phytoplankton deviated more strongly from neutral expectations and was jointly influenced by environmental filtering and spatial processes, whereas zooplankton showed a greater contribution of stochastic processes, with dispersal limitation and undominated processes playing more important roles. Co-occurrence network analysis and piecewise SEM further identified region-specific network organization and variation in network-derived stability metrics, with statistical associations between environmental gradients and network properties being predominantly indirect and involving community composition and diversity. These findings reveal hierarchical responses of coastal plankton communities to environmental heterogeneity along a tropical island coast and provide ecological evidence for coastal ecosystem assessment, biodiversity evaluation, and region-specific management.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7212145885",
+    "title": "Economic spectrum of desert ephemeral plants along a precipitation gradient in the Gurbantungut desert: aboveground and belowground functional traits determine productivity",
+    "authors": [
+      "Ailin Zhang",
+      "Zihui Ren",
+      "Lin Shi",
+      "Hao Guo",
+      "Yong Jiang",
+      "Jinfei Yin"
+    ],
+    "venue": "Ecological Indicators",
+    "source_id": "https://openalex.org/S194154261",
+    "if_proxy": 9.28,
+    "date": "2026-09-10",
+    "doi": "https://doi.org/10.1016/j.ecolind.2026.115450",
+    "oa_url": "https://doi.org/10.1016/j.ecolind.2026.115450",
+    "cited_by": 0,
+    "matched_query": "functional diversity community",
+    "abstract": "Precipitation is a pivotal factor regulating ecosystem patterns and processes in arid and semi-arid regions and plays a significant role in plant community development. This study aims to elucidate the variation patterns of above-ground and belowground functional traits in herbaceous plant communities along natural precipitation gradients, as well as the specific mechanisms through which shifts in community-weighted mean trait values influence productivity. Six sampling points were established along a precipitation gradient (115, 120, 125.8, 135, 137.5, and 160 mm) in the Gurbantunggut Desert. Species diversity, biomass, and leaf and root functional traits were measured to investigate their trends and interrelationships. Results indicate that increasing precipitation enhanced community cover and biomass, both of which exhibited rising trends, whereas community richness did not follow a similar pattern. Above- and belowground functional traits varied in accordance with the plant economic spectrum: under lowest precipitation, stands exhibited a high-turnover strategy characterized by high specific leaf area and specific root length; Under comparatively higher precipitation, a high-investment strategy prevailed, featuring larger individual size and thicker root diameter. Structural equation modeling (SEM) revealed that variations in herbaceous plant functional traits and soil total nitrogen content were the primary pathways influencing above- and belowground biomass. Specifically, specific leaf area (SLA) was negatively correlated with aboveground biomass, while belowground root diameter (RD) was positively correlated with belowground biomass. This study contributes a scientific basis for predicting how desert ecosystems may respond to future precipitation pattern changes and for understanding community succession mechanisms. It also holds important implications for functional trait–based ecological management strategies and biodiversity protecting.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7212074626",
+    "title": "Environmental filtering shapes patch dynamics across isolated mesophotic reefs",
+    "authors": [
+      "Nicole Pittoors",
+      "Sarah M. Tweedt",
+      "Luke McCartin",
+      "Samuel A. Vohsen",
+      "Luisa Lopera",
+      "Sophia Mihalek"
+    ],
+    "venue": "Science Advances",
+    "source_id": "https://openalex.org/S2737427234",
+    "if_proxy": 12.73,
+    "date": "2026-09-09",
+    "doi": "https://doi.org/10.1126/sciadv.aeg9582",
+    "oa_url": "https://doi.org/10.1126/sciadv.aeg9582",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Mesophotic coral ecosystems (MCEs; ∼30 to 150 meters) are major but poorly understood benthic habitats. We used Autonomous Reef Monitoring Structures (ARMS) and integrated metabarcoding (mtCOI and 18 S ), image analysis, and hydrodynamic modeling across six mesophotic banks in the Texas-Louisiana Shelf to test whether community assembly is governed by environmental filtering or dispersal limitation. Local environmental conditions explained nearly twice as much compositional variance as geographic effects. Differences in water visibility, an inverse proxy for benthic nepheloid layer (BNL) intensity, and depth predicted community dissimilarity up to 10-fold better than geographic distance. The BNL was the dominant filter, whereas depth effects were weaker and taxon specific. Hydrodynamic simulations revealed dispersal is variable but not limiting. These findings identify the BNL as a key physical driver linking shelf oceanography, biodiversity, and ecosystem function. Suspended particle dynamics associated with BNLs merit integration into conservation planning as critical mediators of ecological connectivity in mesophotic and other patchy reef systems globally.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7212028108",
+    "title": "Parasitoids Reduce Growth Rate of Oak-Feeding Caterpillars",
+    "authors": [
+      "Freerk Molleman",
+      "Ahmet Tambay",
+      "Soumen Mallick",
+      "Stéphanie Llopis",
+      "Andréas Prinzing",
+      "Urszula Walczak"
+    ],
+    "venue": "Diversity",
+    "source_id": "https://openalex.org/S130273055",
+    "if_proxy": 2.25,
+    "date": "2026-09-09",
+    "doi": "https://doi.org/10.3390/d18090554",
+    "oa_url": "https://doi.org/10.3390/d18090554",
+    "cited_by": 0,
+    "matched_query": "forest canopy",
+    "abstract": "Koinobiont parasitoids have been shown to both reduce and increase the growth rate of caterpillars. However, no comprehensive study has been conducted on several caterpillar hosts of a given plant species. Moreover, most of the existing case studies are on large caterpillars attacking crop plants. This may not be representative of the effect of parasitoids on the growth of caterpillars that feed on trees. We sampled caterpillar communities from the canopy of oak trees (Quercus robur and Q. petraea) in a forest in France and from one in Poland, measured their growth rate, and noted parasitoid exit. The details of the methods varied between study years and locations, and this was partially accounted for statistically. Across six species of Lepidoptera, parasitoids reduced caterpillar growth rate on average. The effect of parasitism appeared to vary widely within and across lepidopteran species, indicating diversity in the outcome of plant–herbivore–parasitoid interactions. Further studies should verify this result and determine if the reduced growth rate is accompanied by lower plant consumption rates. If so, plants would immediately benefit from attracting parasitoids when they are attacked by caterpillars, and forestry practices that increase parasitoid abundance could reduce folivory partly without delay.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7211963847",
+    "title": "Beyond suppression: fire ethnoecology, climate change, and local perceptions surrounding the Chapada Diamantina National Park, Brazil",
+    "authors": [
+      "Caique Dantas Vasconcelos",
+      "Eraldo Medeiros Costa Neto",
+      "Elmo Borges de Azevêdo Koch",
+      "Heitor Oliveira Braga"
+    ],
+    "venue": "Journal of Ethnobiology and Ethnomedicine",
+    "source_id": "https://openalex.org/S83197289",
+    "if_proxy": 5.94,
+    "date": "2026-09-08",
+    "doi": "https://doi.org/10.1186/s13002-026-00957-7",
+    "oa_url": "https://doi.org/10.1186/s13002-026-00957-7",
+    "cited_by": 0,
+    "matched_query": "community ecology",
+    "abstract": "Fire is central to the ecology and culture of Brazilian biomes and has long been used by local and traditional communities for land management, yet Brazilian policy has historically marginalized or criminalized these practices, overlooking local knowledge. Understanding how people around protected areas perceive fire, and how those perceptions relate to a changing climate, matters for designing integrated, socially legitimate fire policies. We documented local perceptions of fire around the Chapada Diamantina National Park (Bahia, northeastern Brazil) through semi-structured interviews with 50 residents across nine localities, addressing perceptions, uses, and perceived impacts of fire and traditional management practices. Material was examined through thematic and content analysis, with descriptive frequencies reporting the proportion of participants mentioning each theme. Impact-oriented perceptions predominated: environmental impacts were mentioned by 90% (especially vegetation loss, fauna mortality, and water degradation), yet 64% still recognized controlled or traditional fire as legitimate for land clearing, pasture renewal, and cultivation. Climate change was a recurrent concern, with 76% associating more frequent or intense fire with hotter, drier, less predictable conditions and 36% reporting that traditional burning has become riskier; prevention was emphasized by 60%, environmental education by 56%, and health impacts by 24%. Participants described concrete control techniques (firebreaks and guivara , the local form of the slash-and-burn technique coivara ) and a perceived decline in agricultural burning since the Park’s creation, while volunteer brigade members voiced scepticism toward state-led integrated fire management. Participants framed fire through a predominantly risk-oriented lens while continuing to value controlled burning, and reported growing uncertainty in the environmental cues that historically guided burning. These accounts are consistent with locally experienced climatic change and point to fire policies that engage traditional knowledge, education, and adaptive strategies. As a cross-sectional, perception-based study, it documents how fire is interpreted at one point in time rather than demonstrating measured change in practices or fire regimes.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7211939481",
+    "title": "Revisitation dynamics and fine-scale habitat use of tigers in a tropical dry deciduous forest of central India",
+    "authors": [
+      "Supratim Dutta",
+      "Ramesh Krishnamurthy"
+    ],
+    "venue": "Frontiers in Ecology and Evolution",
+    "source_id": "https://openalex.org/S2597028195",
+    "if_proxy": 3.22,
+    "date": "2026-09-08",
+    "doi": "https://doi.org/10.3389/fevo.2026.1929428",
+    "oa_url": "https://doi.org/10.3389/fevo.2026.1929428",
+    "cited_by": 0,
+    "matched_query": "forest canopy",
+    "abstract": "Introduction Understanding how apex predators allocate space-use intensity within their home ranges is essential for linking individual-level movement decisions to broader ecological and conservation management. This study presents the first investigation of recursive movement ecology in tiger from the Indian subcontinent, examining the environmental determinants of site revisitation frequency and patch residence time in the tropical dry deciduous forests of Panna Tiger Reserve, central India. Methods Using continuous GPS telemetry data of 12 resident tigers across three seasons (summer, monsoon, winter), recursive-use patches were quantified at a 250-m analytical neighbourhood, and revisitation rate and residence time were modelled separately using mixed-effects fine-scale habitat-use models. Results Revisited sites were non-randomly distributed with respect to all measured covariates, although effect sizes differed: tree canopy height produced the strongest univariate separation between revisited and available sites, whereas distance to villages and water showed intermediate separation, while enhanced vegetation index and topographic position showed weaker separation. Females had consistently higher descriptive revisitation and residence-time values than males, and both metrics were highest in summer and lowest during monsoon. The mixed-effects models revealed persistent sex- and season-specific non-linearity. Topographic position showed the most consistent negative linear association around average conditions, but the complete response curves demonstrated cohort-specific curvature. Associations with water, vegetation greenness, canopy structure, and village distance differed between revisitation and residence time, showing that frequently returned-to sites were not necessarily the places where tigers remained longest. Fixed environmental effects explained a modest proportion of variation relative to models including tiger identity, emphasizing substantial individual heterogeneity. Discussion These results identify recursive space use as a distinct dimension of tiger habitat use and show that fine-scale site fidelity in dry deciduous forests reflects context-dependent associations with structural vegetation, hydrology, topography, and human-use interfaces rather than a single habitat optimum.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7211875380",
+    "title": "Functional traits variation and adaptive strategies of epilithic bryophytes in degraded karst ecosystem",
+    "authors": [
+      "Hu Xinyue",
+      "Yan Lü",
+      "Hengbin Zhang",
+      "Xiaona Li"
+    ],
+    "venue": "Frontiers in Plant Science",
+    "source_id": "https://openalex.org/S2493613807",
+    "if_proxy": 5.53,
+    "date": "2026-09-07",
+    "doi": "https://doi.org/10.3389/fpls.2026.1847125",
+    "oa_url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1847125/pdf",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Studies on the variation in plant functional traits provide an important theoretical perspective for elucidating the mechanisms of community assembly and the adaptive strategies of species to their environments. Bryophytes, as pioneer groups undergoing active succession in natural ecosystems, can exert significant ecological benefits, including water retention and soil stabilization, in the ecologically fragile karst regions of southwest China. However, studies on the variation of their functional traits are still insufficient. Therefore, this study selected Guizhou Province (Nidang Stone Forest)-one of the regions most representative of degraded karst ecosystems in Southwest China-as the study area. Focusing on epilithic bryophytes, we aimed to explore the interspecific and intraspecific variation patterns of their functional traits, as well as the adaptive strategies they use to cope with environmental stress through trait trade-offs and combinations. The results showed that the functional traits of epilithic bryophytes exhibit a trait variation pattern of “physiological convergence - morphological differentiation”. Their responses to environmental signals were associated with taking nutrient related traits (C: P ratio, C: N ratio, phosphorus content) as the key hub traits for resource transmission, and the functional integration between morphological traits (increased middle cell vertical wall thickness and middle cell width) and photosynthetic physiological traits (increased non-photochemical quenching, nitrogen content, phosphorus content, calcium content and decreased relative chlorophyll content, maximum photochemical efficiency actual photochemical efficiency of PS II, C: P ratio, C: N ratio, N: P ratio). Such trait variations may enhance nutrient immobilization, potentially contributing to the ecological restoration and sustainable development of degraded karst ecosystems. This study deepens the understanding of functional traits variation in bryophytes, thereby furnishing a theoretical basis for forecasting the adaptive mechanisms of epilithic bryophytes in response to environmental stress and their potential ecological roles across degraded karst ecosystems. It also offers a theoretical reference for the rehabilitation of these ecosystems.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7211946108",
+    "title": "Functional differentiation of ground‐dwelling beetle communities as an adaptation to fragile alluvial fan habitats in arid regions",
+    "authors": [
+      "Yang Wenbin",
+      "Shuyu Zhang",
+      "Min Zhao",
+      "Qiaoling Ma",
+      "Yuan Wang",
+      "Xue Ma"
+    ],
+    "venue": "Insect Science",
+    "source_id": "https://openalex.org/S77581241",
+    "if_proxy": 2.48,
+    "date": "2026-09-07",
+    "doi": "https://doi.org/10.1111/1744-7917.70353",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1744-7917.70353",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Alluvial fans are typically fragile and unstable landforms in arid regions, and their bioenvironmental coupling mechanisms remain unclear. The aims of this study were to test the hypothesis that elevation gradients drive beetle functional group differentiation through environmental filtering, reveal the core strategies of functional group adaptation to fragile habitats, and provide a theoretical basis for arid ecological restoration. Five transects were established along the alluvial fan elevation gradient, and ground-dwelling beetles were collected using pitfall trapping. Species and functional diversity analyses were conducted, and functional groups were classified using hierarchical clustering. The associations between functional traits and environmental factors were analyzed using RLQ and fourth-corner analysis. A total of 8251 ground-dwelling beetles were collected, and community diversity varied significantly with elevation. The first two axes of the RLQ explained 91.28% of total co-inertia. Feeding habits, activity rhythms, hind legs, antennae, and head width were significantly correlated with environmental variables. The five functional groups showed a gradient distribution from the fan apex to the fan margin: \"broad-headed nocturnal saprophagous group → nocturnal carnivorous group → nocturnal phytophagous group → diurnal phytophagous group → long-legged and long-antennae diurnal phytophagous group.\" Combined with partial least squares structural equation modeling (PLS-SEM), this study confirmed the rule that alluvial fan instability regulates habitat heterogeneity through elevation gradients, which in turn drives beetle functional group differentiation. Functional groups can serve as indicators of habitat stability. This study deepens understanding of insect community assembly mechanisms in fragile landforms and provides scientific support for arid ecosystem protection and restoration.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7211908415",
+    "title": "Geodiversity patterns in the neovolcanic mountains of the Western Carpathians (Slovakia): Integrating quantitative and qualitative approaches",
+    "authors": [
+      "Mária Barančoková",
+      "Daniela Babicová",
+      "Andrej Raniak",
+      "Maroš Nikolaj"
+    ],
+    "venue": "CATENA",
+    "source_id": "https://openalex.org/S44098145",
+    "if_proxy": 5.74,
+    "date": "2026-09-07",
+    "doi": "https://doi.org/10.1016/j.catena.2026.110581",
+    "oa_url": null,
+    "cited_by": 0,
+    "matched_query": "geodiversity",
+    "abstract": "",
+    "score": 6.0
+  },
+  {
+    "id": "https://openalex.org/W7211871324",
+    "title": "Mechanisms underlying the effects of alpine wetland vegetation succession on the community assembly and functional potential of nirK-type denitrifier",
+    "authors": [
+      "Jiao Tang",
+      "Shijia Zhou",
+      "Ni Zhang",
+      "Chen Chen",
+      "Kelong Chen"
+    ],
+    "venue": "Frontiers in Microbiology",
+    "source_id": "https://openalex.org/S2484704948",
+    "if_proxy": 5.46,
+    "date": "2026-09-07",
+    "doi": "https://doi.org/10.3389/fmicb.2026.1914409",
+    "oa_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1914409/pdf",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Denitrification in alpine wetlands critically regulates regional nitrogen budgets and N 2 O emissions, and nirK -harboring denitrifiers represent an important functional group involved in nitrite reduction during denitrification. Spatial heterogeneity across distinct plant communities can modulate soil microenvironments, thereby shaping N 2 O production, consumption, and emission dynamics. Here, using a space-for-time substitution approach, we investigated four successional stages—early (BS), transitional (CR), middle (EN), and mature (LS)—in the alpine wetlands of Qinghai Lake. High-throughput sequencing combined with a null model framework was applied to characterize the coupling between microbial community patterns and their functional potential. Vegetation succession stimulated microhabitat divergence characterized by shifts in total nitrogen (TN), total carbon (TC), and the carbon-to-nitrogen ratio (CNR). This environmental filtering induced a directional microbial succession, culminating in the highest diversity at the LS stage. The CNR emerged as the primary driver accounting for community variance, mediating a microhabitat niche separation that selectively enriched key heterotrophic denitrifiers (such as Sinorhizobium and Paracoccus ). The βNTI null model revealed that deterministic processes governed community assembly; notably, the underlying assembly rules underwent a fundamental shift as succession advanced, becoming dominated by heterogeneous selection at the LS stage. Co-occurrence networks peaked in complexity at the EN stage but reorganized into a more consolidated, modular, and highly competitive topology at the LS stage. Furthermore, functional profiling indicated that while the BS stage was functionally oriented toward nitrate respiration and nitrogen fixation, the LS stage exhibited a distinct advantage in possessing predicted denitrification-related functional profiles. In summary, vegetation succession reshaped nirK -type denitrifier communities via environmental filtering, steering the assembly mechanisms from stochasticity toward determinism; meanwhile, the “insurance effect” of the diverse community structure sustained stable functional output amid nutrient fluctuations. This study clarifies that vegetation succession is a core driving force of the nitrite-reducing potential of nirK -type denitrifiers, providing micro-scale mechanistic insights for the restoration of degraded alpine wetlands, vegetation reconstruction, and the maintenance of regional nitrogen homeostasis under changing climates.",
+    "score": 5.5
+  },
+  {
+    "id": "https://openalex.org/W7212166849",
+    "title": "Agro-pastoral management drives rapid and directional butterfly community dynamics: Evidence from three decades of high-resolution data",
+    "authors": [
+      "Cristina De Gracia",
+      "Constantí Stefanescu",
+      "Andreu Ubach",
+      "Jordi Jubany",
+      "Daniel Oró",
+      "A. Aldezábal"
+    ],
+    "venue": "Agriculture Ecosystems & Environment",
+    "source_id": "https://openalex.org/S185297315",
+    "if_proxy": 6.74,
+    "date": "2026-09-10",
+    "doi": "https://doi.org/10.1016/j.agee.2026.110731",
+    "oa_url": "https://doi.org/10.1016/j.agee.2026.110731",
+    "cited_by": 0,
+    "matched_query": "functional diversity community",
+    "abstract": "Grasslands are among the most biodiverse ecosystems, but one of the most threatened in the temperate region. While land-use changes, through intensification or abandonment, can rapidly transform these habitats, how grassland-dependent communities respond over time to different management regimes remains poorly understood. We analysed long-term butterfly monitoring data from two contrasting ecological contexts in Catalonia (NE Spain), a coastal agricultural plain undergoing restoration and a montane grassland experiencing intensification. We examined butterfly community composition using ordination, cutting-point detection, turnover and mixed models. Butterfly communities, after correcting for climate, responded rapidly to management transitions, with detectable shifts emerging within one to two years. However, at the coastal site, turnover peaked around transition events, suggesting that community change was driven primarily by episodic disturbance events. In contrast at the montane site, turnover also varied among stable management regimes, reflecting the greater ecological specialisation of the resident butterfly community. Species richness remained stable across management regimes at the coastal site, despite marked compositional turnover, indicating species replacement, but at the montane site it varied, with intensive fodder and high-grazing regimes supporting the lowest diversity values. Extensive grazing combined with mowing regimes promotes the highest functional diversity at both sites. At the montane site, high diversity and functional redundancy may have contributed to maintaining stable community structure despite species turnover, although this may mask vulnerabilities if land use becomes more intensive montane. These findings reinforce the value of long-term butterfly monitoring as an early-warning system for management-driven ecological change, and highlight the conservation importance of heterogeneous, extensively managed grasslands.",
+    "score": 5.0
+  },
+  {
+    "id": "https://openalex.org/W7131040489",
+    "title": "Environmental drivers shape soil mite communities along succession, with limited links to litter decomposition in upper Andean tropical forests",
+    "authors": [
+      "Dennis Castillo-Figueroa",
+      "Camilo Castillo-Avila"
+    ],
+    "venue": "Soil Ecology Letters",
+    "source_id": "https://openalex.org/S4210176820",
+    "if_proxy": 2.9,
+    "date": "2026-09-09",
+    "doi": "https://doi.org/10.1007/s42832-026-0489-1",
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s42832-026-0489-1.pdf",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Abstract Mite composition varied among sites but was stable between wet and dry seasons. Succession altered mite composition but not abundance or richness. Microclimatic and edaphic factors drive mite communities, with group specific responses. Few associations between mites and litter decay rates were found. Mites exert a limited overall influence on decomposition in Andean montane forests. Mites contribute directly and indirectly to several ecosystem functions such as nutrient cycling, soil formation, litter decomposition, and biological control. Despite their importance, the processes driving mite community assembly remain poorly understood in tropical montane ecosystems, where mite composition is unique and environmental gradients are steep. Here, we examined the structure of mite communities, their ecological drivers, successional patterns, and their associations with litter decomposition in upper Andean tropical forests (UATF). We collected 168 soil samples (30 cm × 30 cm × 5 cm) across four climatic seasons (two wet, two dry) from 14 permanent plots in four UATF sites. Microclimatic data were recorded using dataloggers, forest and soil data were collected through field sampling and soil analysis, and decay rates of 15 plant species were measured using reciprocal litter experiments. In total, 1387 mites were collected, belonging to 31 families and 42 morphospecies. Mite communities varied markedly among sites but not between seasons, and were more abundant in the litter layer. While total Acari abundance and richness showed no significant differences along succession, Sarcoptiformes increased in abundance, reflecting their link to litter accumulation in old-growth forests. Community composition shifted strongly between mature and secondary forests. Total Acari were primarily associated with microclimatic conditions and soil nutrients, although responses varied among groups. Associations between mite attributes and decay rates were detected, but most litter species showed no link, suggesting a limited overall influence on decomposition. Our study provides a first step toward understanding the factors shaping mite communities and their associations with litter decay in UATF.",
+    "score": 5.0
+  },
+  {
+    "id": "https://openalex.org/W7212003575",
+    "title": "First Cophylogenetic Reconstruction of Hemipteran Insect–Phytoplasma Associations Reveals Eco-Evolutionary Dynamics",
+    "authors": [
+      "Valeria Trivellone",
+      "Chris H. Dietrich"
+    ],
+    "venue": "Insects",
+    "source_id": "https://openalex.org/S28057480",
+    "if_proxy": 2.97,
+    "date": "2026-09-09",
+    "doi": "https://doi.org/10.3390/insects17090942",
+    "oa_url": "https://doi.org/10.3390/insects17090942",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Vector-borne plant pathogens exhibit a remarkable capacity to colonize distantly related hosts, reflecting long-term ecological and evolutionary interactions among pathogens, plants, and insect vectors. Phytoplasmas, which are obligate bacterial parasites transmitted by hemipteran insects, represent a model system for investigating how host–pathogen associations diversify across ecological and evolutionary timescales. Despite extensive knowledge of phytoplasma diversity and vector relationships, the historical processes shaping these associations remain poorly understood. Here, we investigated the eco-evolutionary dynamics of global phytoplasma–hemipteran associations using complementary cophylogenetic approaches that integrate phylogenetic relationships, divergence time estimates, and host association data. We tested the hypothesis that community assembly of phytoplasma–vector networks over the last ~300 million years has been driven by multiple processes, including host switching, lineage duplication, and cospeciation, with additional influences from environmental change and historical biogeography. Our analyses revealed limited evidence for cospeciation across the evolution of the associations. Instead, duplication, host switching, and lineage losses were the predominant processes shaping current associations, with more than 90 inferred incongruent links between phytoplasmas and their insect hosts. A significant cophylogenetic signal was detected only between Psyllidae and phytoplasma group 16SrX, suggesting a history of relative ecological stability or specialization following their concurrent emergence in the Late Cretaceous. Reconstruction of the origins of phytoplasma associations with particular families of insect vectors indicates that the common ancestor of modern Cicadellidae may have already acquired an association with phytoplasmas, but that associations with other vector families were acquired more recently. These findings indicate that phytoplasma–vector associations are largely dynamic and shaped by ecological opportunity rather than strict codiversification. Integrating evolutionary history with ecological interactions provides a framework to better understand the emergence, persistence, and potential future spread of vector-borne plant diseases.",
+    "score": 5.0
+  },
+  {
+    "id": "https://openalex.org/W7212002309",
+    "title": "Complex non-falciparum transmission and widespread insecticide resistance sustain hyperendemic malaria in Penka-Michel, a focus of the Cameroon highlands",
+    "authors": [
+      "Belinda Claire Kiam",
+      "Ibrahima Ibrahima",
+      "Jean Arthur Mbida Mbida",
+      "Aline Gaëlle Bouopda-Tuedom",
+      "Luc Abate",
+      "Samuel White"
+    ],
+    "venue": "Scientific Reports",
+    "source_id": "https://openalex.org/S196734849",
+    "if_proxy": 5.05,
+    "date": "2026-09-09",
+    "doi": "https://doi.org/10.1038/s41598-026-69358-w",
+    "oa_url": "https://www.nature.com/articles/s41598-026-69358-w_reference.pdf",
+    "cited_by": 0,
+    "matched_query": "species coexistence",
+    "abstract": "A 12-month longitudinal entomological study (September 2023-August 2024) in the Western Highlands of Cameroon (Penka-Michel) investigated malaria transmission dynamics and insecticide resistance markers, including target-site resistance (L1014F, N1575Y, G119S- Ace1 ) and metabolic resistance (E205D -CYP6P3 , L119F -GSTe2 , CYP6P9a/b ) mutations. Malaria transmission was driven by the coexistence of three species: Anopheles funestus (43.7%), Anopheles gambiae (42.9%), and Anopheles ziemanni (13.5%). The study site was hyperendemic with an annual Entomological Inoculation Rate (EIR) of 839.5 infective-bites/human/year. Plasmodium falciparum predominated at 51.9% (68/131), though a significant non- falciparum burden was observed ( P. malariae : 14.5%, 19/131; P. ovale : 15.3%, 20/131), including mixed infections (18.3%, 24/131). Anopheles funestus was the principal driver (Infection Rate, IR, of 7.8%) for P. falciparum and P. ovale curtisi, which peaked in the later rainy season (November). Anopheles gambiae (IR=5.4%) primarily vectored P. malariae , maintaining a sustained peak during the dry season (January). Widespread insecticide resistance was marked by high frequencies of target-site and metabolic resistance markers. Possible associations were observed between L119F-GSTe2 mutations with P. ovale curtisi transmission (IRR=1.15, p =0.03), and L1014F-kdr mutation with P. malariae (IRR=2.2, p =0.04). These dynamics underscore the intricate nature of a multifaceted, species-diverse system, where seasonal vector efficiency and insecticide resistance perpetuate the hyperendemicity of the frequently disregarded non- falciparum malaria species.",
+    "score": 5.0
+  }
+]
