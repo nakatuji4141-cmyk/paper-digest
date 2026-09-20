@@ -1,0 +1,311 @@
+[
+  {
+    "id": "https://openalex.org/W7213055464",
+    "title": "Limited evidence of interspecific competition despite high niche overlap among Ectatomma Smith, 1858 (Hymenoptera: Formicidae: Ectatomminae) ants in the Brazilian Cerrado",
+    "authors": [
+      "Nataly Mendes Neves",
+      "Ruthe E. O. S. Leão",
+      "Lino A. Zuanon",
+      "Karen Neves",
+      "Heraldo L. Vasconcelos"
+    ],
+    "venue": "Studies on Neotropical Fauna and Environment",
+    "source_id": "https://openalex.org/S136898295",
+    "if_proxy": 0.63,
+    "date": "2026-09-14",
+    "doi": "https://doi.org/10.1080/01650521.2026.2725754",
+    "oa_url": "https://doi.org/10.6084/m9.figshare.33769763",
+    "cited_by": 0,
+    "matched_query": "species coexistence",
+    "abstract": "Niche partitioning is a key mechanism to explain species coexistence. However, congeneric species are expected to display high niche overlap due to shared evolutionary history. We evaluated the extent of niche differentiation among six Ectatomma species, a prevalent ant genus in the Brazilian Cerrado. We found that habitat specialization had limited influence on coexistence, as most species occurred in savannas rather than in dry forest habitats. There was large overlap in daily time of foraging as most species were active throughout the day and night, except notably for E. opaciventre which was a predominantly diurnal forager. The range of thermal tolerances was positively correlated with body size, as larger Ectatomma were both more heat and cold tolerant. However, interspecific differences in thermal tolerances were relatively small and did not fully explain the differences in daily foraging schedules. Mean trophic position was similar for most species, except between those that forage on the ground and in trees. In agreement with the limited niche differences, patterns of species co-occurrences did not differ from the random expectation. We suggest that the coexistence of Ectatomma species in the Cerrado savannas is facilitated by their solitary foraging behavior which reduces resource monopolization and agonistic encounters.",
+    "score": 12.5
+  },
+  {
+    "id": "https://openalex.org/W7213467312",
+    "title": "Urban land-use filtering favors herbaceous spontaneous flora and reshapes alien-native composition in a semi-humid inland city",
+    "authors": [
+      "Yichao Wang",
+      "Qian Wang",
+      "Xinyi Zhang",
+      "Xinna Li",
+      "Mir Muhammad Nizamani",
+      "Qinghui Sun"
+    ],
+    "venue": "Frontiers in Plant Science",
+    "source_id": "https://openalex.org/S2493613807",
+    "if_proxy": 5.57,
+    "date": "2026-09-17",
+    "doi": "https://doi.org/10.3389/fpls.2026.1926163",
+    "oa_url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1926163/pdf",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Urban spontaneous plants record how vegetation responds to land use, disturbance, management, and propagule pressure, but their composition and assembly remain insufficiently studied in semi-humid inland cities. We surveyed 151 urban functional units (UFUs) in Jinan, China, combining field vegetation inventories, high-resolution land-cover interpretation, socioeconomic and management variables, and count-data robustness models to test how urban habitat filters structure spontaneous plant richness and composition. Across all UFUs, 379 vascular plant species were recorded, including 140 spontaneous species. The spontaneous flora was almost entirely herbaceous (138 species, 98.6%), with only two woody species occurring as seedlings and no mature spontaneous trees recorded. Alien species accounted for 74 spontaneous species (52.9%), slightly exceeding native species. Spontaneous richness differed among UFUs, with residential districts supporting the highest mean richness and transportation areas supporting the lowest. Exploratory linear regression identified positive associations of richness with residential land use, fertilization frequency, housing price, and UFU area. After accounting for overdispersed count data, however, negative binomial models retained residential land use and total UFU area as the most stable positive predictors, whereas fertilization and housing price were not significant. These results indicate that spontaneous plant diversity in Jinan is primarily organized by land-use filtering and habitat capacity, while socioeconomic and management gradients provide weaker and model-dependent signals. The study highlights the value of UFU-based analysis for linking urban plant community assembly with practical land-management units in rapidly urbanizing inland cities.",
+    "score": 9.5
+  },
+  {
+    "id": "https://openalex.org/W7213251651",
+    "title": "Planting diversity and density shape native plant survival and community assembly in tropical forest restoration",
+    "authors": [
+      "Michala L. Phillips",
+      "Corie Yanger",
+      "Jonah Kuwahara‐Hu",
+      "Erin Datlof",
+      "Stephanie G. Yelenik"
+    ],
+    "venue": "Restoration Ecology",
+    "source_id": "https://openalex.org/S191257319",
+    "if_proxy": 2.48,
+    "date": "2026-09-15",
+    "doi": "https://doi.org/10.1111/rec.70539",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/rec.70539",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Abstract Introduction Forest restoration in Hawaii is underway due to past large‐scale conversion of forests to pastures dominated by invasive grasses. Secondary succession is limited by grass dominance and a lack of native seed rain, making outplanting a viable restoration strategy. Objective We conducted a multi‐year field experiment at Hakalau Forest National Wildlife Refuge to test how species richness and planting density influence outplant survival, cover, and growth. Methods We planted eight native species representing trees, a shrub, a fern, and a vine in combinations of two, four, and eight species at single and double planting densities. We measured survival and growth of outplants as well as percent cover of all plants in the experimental plots for 3 years. Results Overall survival across all species was high (76 ± 2.5%) but varied by species; shrubs and vines had the lowest survivorship, likely due to grass competition, while a four‐species combination of trees and a fern had the highest survivorship. Outplant cover increased over time, with the greatest cover observed in double‐density plantings of four and eight species. Invasive grass cover also increased across all treatments, with little evidence that outplantings reduced grass cover relative to controls. Relative growth rates were unaffected by species combination or density. Conclusions While overall cover differences were modest by the final monitoring period, planting density and species selection shaped early establishment. These results support multi‐species, high‐density planting as a strategy to enhance survivorship, accelerate canopy development, and support habitat creation.",
+    "score": 9.5
+  },
+  {
+    "id": "https://openalex.org/W7213441405",
+    "title": "Spatial Patterns and Associated Factors of Intestinal Antibiotic Resistance Genes in Farmed Bullfrogs From Selected Farms Across Major Production Regions in China",
+    "authors": [
+      "Yang Xu",
+      "Rui Chen",
+      "Qiang Wei",
+      "Zhiming Liu",
+      "Jianguo Xiang",
+      "Deliang Li"
+    ],
+    "venue": "Integrative Zoology",
+    "source_id": "https://openalex.org/S90680744",
+    "if_proxy": 2.18,
+    "date": "2026-09-17",
+    "doi": "https://doi.org/10.1111/1749-4877.70202",
+    "oa_url": "https://doi.org/10.1111/1749-4877.70202",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "The proliferation of antibiotic resistance genes (ARGs) in aquaculture ecosystems poses substantial ecological and public health risks. This study conducted a cross-provincial investigation of intestinal ARG profiles in American bullfrogs (Aquarana catesbeiana) from selected farms across 10 major production regions in China. The results showed widespread pollution in the sampled bullfrog aquaculture waters, characterized by high nitrogen and phosphorus levels (total nitrogen: 4.1-7.6 mg/L; total phosphorus: 0.63-5.82 mg/L) and contamination by heavy metals such as copper and zinc. A total of 106 ARG subtypes were detected, dominated by tetracycline (1.71%) and sulfonamide (0.44%) resistance genes. Among the sampled farms, the Sichuan site exhibited the highest overall ARG abundance (10.77%). Eight high-risk ARGs, such as ermB, floR, and qnrA, were identified and were significantly associated with heavy metals, opportunistic pathogens such as Escherichia and Bacteroides, and mobile genetic elements (MGEs). The intestinal microbiota was dominated by Proteobacteria (35.27%) and Firmicutes (27.32%), while reduced microbial diversity was observed in samples from certain sites with relatively high ARG abundance, particularly the sampled farm in Sichuan. ARG community assembly was primarily consistent with stochastic processes, whereas variation in ARG profiles was significantly associated with MGEs, geographic location, heavy metals, environmental factors, and opportunistic pathogens. These results suggest a potential interplay between stochastic ecological dynamics and environmental selection in shaping ARG patterns. Overall, these findings indicate that anthropogenic pollutants and microbial dynamics may jointly contribute to ARG dissemination in bullfrog aquaculture, underscoring the urgency of implementing targeted strategies to mitigate antibiotic resistance risks.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7213507604",
+    "title": "Plant species diversity and functional diversity relations at different levels of salinization in desert-oasis transition zone of the Hexi Corridor",
+    "authors": [
+      "Zhuopeng Fan",
+      "Yuanzhi Yue",
+      "Hongyong Wang",
+      "Meng Yuan",
+      "Huming Dai",
+      "Zongsheng Wu"
+    ],
+    "venue": "Ecological Indicators",
+    "source_id": "https://openalex.org/S194154261",
+    "if_proxy": 9.29,
+    "date": "2026-09-17",
+    "doi": "https://doi.org/10.1016/j.ecolind.2026.115493",
+    "oa_url": "https://doi.org/10.1016/j.ecolind.2026.115493",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Soil salinization, a typical form of land degradation in arid regions, poses a serious threat to ecosystem stability. However, systematic understanding of the coupling relationship between species diversity and functional diversity and its underlying mechanisms along salinization gradients remains limited. In this study, we investigated plant community characteristics and soil physicochemical properties along a salinization gradient in the desert-oasis transition zone of the eastern and central Hexi Corridor in northwestern China. By integrating Random Forest (RF), Redundancy Analysis (RDA), and Partial Least Squares Path Modeling (PLS-PM), we examined variations in species and functional diversity, their interrelationships, and their responses to environmental factors during the salinization process. Results showed that the soil environment exhibited clear ion differentiation along the salinization gradient, with the accumulation of Na + , Ca 2+ , Mg 2+ , SO₄ 2− , and Cl − serving as key drivers distinguishing salinization levels. As salinization intensified, species richness and community density decreased significantly. Environmental filtering was strongest at the moderate salinization stage, where species diversity was lowest and functional traits were most convergent. Functional diversity, measured by functional dispersion (FDis) and Rao's quadratic entropy (RaoQ), first decreased and then increased with increasing salinization, indicating a shift in plant trait responses from convergence under moderate stress to divergence under severe stress. Accordingly, the coupling relationship between species diversity and functional diversity exhibited a typical “weak–strong–weak” pattern, indicating that the correspondence between taxonomic and functional dimensions of biodiversity was strongest at intermediate salinization levels and weaker at both low and high salinization levels. PLS-PM results further showed that salinization was directly associated with reduced species diversity and indirectly related to both species and functional diversity through soil pH and total soil salt content (TSC). Overall, these findings suggest that increasing salinization may strengthen environmental filtering and be associated with shifts in community assembly processes, from environmental filtering dominance toward differentiation of salt-tolerance strategies, providing scientific support for vegetation restoration and management of saline-alkali lands in arid regions.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7213271711",
+    "title": "Distribution patterns and conservation status of anurans in Kanga forest reserve, Eastern Arc Mountains, Tanzania",
+    "authors": [
+      "Geofrey Mugini",
+      "Fredrick Ojija",
+      "Ratan Chowdhury",
+      "Gisandu K. Malunguja"
+    ],
+    "venue": "Environmental and Experimental Biology",
+    "source_id": "https://openalex.org/S4210190225",
+    "if_proxy": 0.73,
+    "date": "2026-09-14",
+    "doi": "https://doi.org/10.22364/eeb.24.21",
+    "oa_url": "https://journal.lu.lv/eeb/article/download/3366/2932",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Understanding the ecological drivers of anuran assemblages is essential for biodiversity conservation in tropical montane ecosystems. This study assessed anuran diversity, distribution patterns, conservation status, and environmental determinants of species in Kanga Forest Reserve (KFR), an important component of the Eastern Arc Mountain Forests of Tanzania. Standardized surveys were conducted across four elevational categories and major habitat types to evaluate how habitat structure and environmental conditions influence anuran communities. A total of 455 individuals representing 22 species, 12 genera, and seven families were recorded. Species abundances were highest in lowland and sub-montane forests, whereas farmland and montane forests had fewer individuals. Similarly, diversity was highest in lowlands (H’ = 2.45) and lowest in farmland (H’ = 1.80), indicating anthropogenic impacts. Forest-restricted taxa, including Callulina kanga and Probreviceps cf. durirostris, were largely confined to structurally intact forest habitats, whereas species such as Chiromantis rufescens and Ptychadena anchietae exhibited broader ecological tolerances. Integrated analyses revealed that anuran distributions were influenced primarily by hydrological conditions and forest structural complexity. Water bodies, canopy cover, tree density, leaf litter, and mature trees emerged as the strongest predictor of species occurrence, closely associated with species persistence and community composition. The results therefore demonstrate that habitat complexity and moisture availability function as key ecological filters shaping community assembly within KFR. Conservation assessment revealed species spanning multiple IUCN Red List categories, including Critically Endangered, Endangered, Vulnerable, and Near Threatened taxa, highlighting the reserve’s importance as a refuge for threatened anurans. This study provides a robust baseline for long-term monitoring and delivers testable ecological evidence to guide conservation planning, habitat restoration, and adaptive management within KFR and the broader Eastern Arc Mountain ecosystem.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7212363240",
+    "title": "Fire Ants Under the Ecological Homeostasis Lens",
+    "authors": [
+      "John Richard Smith",
+      "SHAI/HATI"
+    ],
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "source_id": "https://openalex.org/S4306400562",
+    "if_proxy": 0.03,
+    "date": "2026-10-13",
+    "doi": "https://doi.org/10.5281/zenodo.22726733",
+    "oa_url": "https://doi.org/10.5281/zenodo.22726733",
+    "cited_by": 0,
+    "matched_query": "species coexistence",
+    "abstract": "Executive Summary Fire ants (Solenopsis invicta) are assessed by government and independent sources as Australia's most economically consequential invasive species trajectory, with potential to exceed the combined annual damage of feral cats, wild dogs, foxes, camels, rabbits and cane toads if left unmanaged. Applying the Ecological Homeostasis (EH) / CDR Sweep lens to the current national response yields three findings. The system is in a Stuck Cycle, not a collapsing one. Two decades of broadscale chemical treatment and biosecurity zoning have held the core South East Queensland infestation without closing the eradication loop — outlier nuclei continue to re-seed via human-assisted movement of soil, mulch, turf and containers, most recently reaching Central Queensland's Bowen Basin and the Sunshine Coast. A genuine condensation nucleus is forming. CSIRO's RNAi (RNA interference) gene-silencing research offers a precision-control pathway that could materially lower the off-target cost and long-run chemical burden of the program — but it remains gated on an unsolved delivery-stability problem (getting the molecule intact through the ant's gut and shared colony-wide) and has not yet left the laboratory. The binding constraint is governance, not biology. Funding consistency to the stated 2032 target, off-target risk assessment, and public trust in \"gene-silencing bait\" now sit on the critical path — a Salisbury-Poisoning-Problem-shaped risk where the technical solution could outrun the governance case built for it. Unlike EH applications to native disease vectors (e.g. tsetse fly), fire ants occupy no legitimate ecological niche to be rebalanced. The homeostasis-consistent objective here is full recoherence — removal of the invader and restoration of the pre-2001 baseline — not managed coexistence. RNAi's role is to make that recoherence path lower-cost and lower-collateral, not to redefine the goal.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7213543584",
+    "title": "A novel framework to modelling regulation of prey populations by a generalist predator",
+    "authors": [
+      "Andrew Y. Morozov",
+      "Boris W. Berkhout",
+      "Donald DeAngelis"
+    ],
+    "venue": "BMC Biology",
+    "source_id": "https://openalex.org/S25903957",
+    "if_proxy": 6.09,
+    "date": "2026-09-18",
+    "doi": "https://doi.org/10.1186/s12915-026-02732-2",
+    "oa_url": "https://doi.org/10.1186/s12915-026-02732-2",
+    "cited_by": 0,
+    "matched_query": "species coexistence",
+    "abstract": "Abstract Background In ecological communities, a predator often feeds on several food sources. Such a predator is known as a generalist, and its feeding is traditionally modelled by a functional response. However, the conventional concept of the functional response is not applicable to predators for which feeding niches of individual predators are much narrower than that of the entire predator population. Therefore, the predator population effectively consists of cohorts of specialists, each of which has its specific diet. In this case, modelling predator-prey interactions requires an alternative approach. The objectives of this study are twofold. First, we provide an empirical example of a generalist predator consisting of cohorts of specialists to motivate our theoretical study. Second, we develop a mathematical framework to modelling food consumption of a generalist predator consisting of specialised feeders. Results Firstly, we experimentally show that the freshwater predatory snail Anentome helena , feeding on non-predatory snails, has individual feeding niches that are much narrower than that of the entire predator population. Then, we present a new generic framework to model food webs with a generalist predator consisting of individuals with very narrow feeding niches. The proposed modelling approach allows for switching among specialist cohorts, governed by variation in profitability of each foraging strategy. Using a model of trophic interactions, we show that structuring within the predator population promotes coexistence of competing prey species; however, the outcome depends on the initial configuration of specialist cohorts within the predator population. The system exhibits oscillations of prey densities while maintaining an approximately constant predator density; this pattern was not reported in previous predator-prey models. Conclusions We critically revisit the long-standing concept of the functional response of a generalist predator. We argue that if individual foragers within the predator population develop a stable preference for a particular food resource, feeding cannot be described using the traditional functional response modelling approach based on the total predator density. Using our new modelling framework, accounting for individual preferences, we demonstrate the existence of novel patterns of predator-prey dynamics. These patterns predict high biodiversity in ecosystems, long-term ecological transients, and the possibility of a new type of predator-prey cycles.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7213473330",
+    "title": "Cross-feeding enables robust coexistence between four bacterial species",
+    "authors": [
+      "Snorre Sulheim",
+      "Miguel Teixeira",
+      "Eric Ulrich",
+      "Alisson Gillon",
+      "Samuele Testa",
+      "Prajwal Padmanabha"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "source_id": "https://openalex.org/S125754415",
+    "if_proxy": 8.55,
+    "date": "2026-09-17",
+    "doi": "https://doi.org/10.1073/pnas.2607664123",
+    "oa_url": "https://doi.org/10.1073/pnas.2607664123",
+    "cited_by": 0,
+    "matched_query": "species coexistence",
+    "abstract": "Resource supply is generally considered a dominant driver of microbial diversity. Here, using a four-species bacterial consortium, we asked whether coexistence can emerge from interactions between species rather than being dictated by the external environment. Across 31 simple nutrient conditions, including 16 single-resource environments, all four species survived and coexisted over eight growth-and-dilution cycles. We then chose 28 additional conditions to further probe the boundaries of coexistence by varying resource concentrations, temporal dynamics, nutrient complexity and relief of auxotrophy-driven dependencies, and only observed the extinction of a single species in one of these conditions. Although the community composition in each environment was largely shaped by species' fitness on the supplied resources, experimental assays and consumer-resource modeling showed that the coexistence was explained by cross-feeding and niche partitioning of metabolic byproducts. These metabolic interactions were strong enough to sustain coexistence even for species that failed to exhibit significant growth on the supplied resources in monoculture. Furthermore, robust coexistence across environments appears to be an emergent property of the community itself, ingrained in the members' metabolic byproduct profiles and niche differences. These findings demonstrate that the richness of microbial consortia is ultimately governed by these intrinsic metabolic traits, rather than being strictly dictated by the number or identity of the externally supplied resource.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7213450755",
+    "title": "More than lava flows: mapping cultural ecosystem services in Katla UNESCO geopark via user-generated content",
+    "authors": [
+      "Andrzej Tucki",
+      "Jacek Osojca",
+      "Mateusz Hałka"
+    ],
+    "venue": "Tourism Geographies",
+    "source_id": "https://openalex.org/S116072112",
+    "if_proxy": 6.39,
+    "date": "2026-09-17",
+    "doi": "https://doi.org/10.1080/14616688.2026.2733854",
+    "oa_url": null,
+    "cited_by": 0,
+    "matched_query": "geodiversity",
+    "abstract": "This study advances digital tourism geographies by examining the spatial distribution of Cultural Ecosystem Services (CES) within the Katla UNESCO Global Geopark, Iceland, using user-generated content (UGC). Drawing on 12,386 geolocated Flickr photographs collected between 2015 and 2025, the research applies a rule-based semantic classification of user tags combined with spatial statistics to explore how visitors articulate cultural values associated with geodiversity. Results reveal an activity mosaic where 71.7% of observations reflect nature appreciation, primarily clustered around hydrological and cryospheric features like waterfalls and glaciers. Spatial modeling and Local Indicators of Spatial Association (LISA) identify strong visitor concentrations along the southern coastal corridor, alongside dispersed, specialized engagement in the interior highlands. These findings demonstrate that social media platforms function as infrastructures through which visitors selectively communicate place-based experiences, contributing to the co-production of tourism geographies. However, Flickr data remain indicative rather than fully representative, capturing the behaviors of digitally active visitors. By mapping publicly articulated CES, this study offers a scalable, transparent framework for geopark management to identify underused areas, alleviate pressure on saturated coastal nodes, and diversify tourism flows while integrating geodiversity and sense of place into digital tourism research.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7213272199",
+    "title": "Synergistic and Trade‐Off Effects of Plant Communities on Slope Runoff and Sediment Yield",
+    "authors": [
+      "Menghan Wu",
+      "Jian Hou",
+      "Qingsheng Zhong"
+    ],
+    "venue": "Land Degradation and Development",
+    "source_id": "https://openalex.org/S153614898",
+    "if_proxy": 3.42,
+    "date": "2026-09-15",
+    "doi": "https://doi.org/10.1002/ldr.70900",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ldr.70900",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "ABSTRACT Plant community functional structure plays an important role in regulating slope runoff and sediment yield on the Loess Plateau. Based on runoff plot monitoring and vegetation surveys in the Yangjuangou catchment, we used partial least squares regression (PLSR) and variable importance in projection (VIP) analysis to assess the effects of community functional structure on runoff coefficient and soil loss per unit rainfall. Runoff and sediment yield were affected by a largely similar set of community functional structure indices, although their relative contributions differed between the two processes. Among these indices, the community weighted mean of total root length was the most important for both runoff and sediment yield. Functional diversity indices also contributed more to sediment yield than to runoff. These results suggest that runoff and sediment yield are governed by similar components of community functional structure, whereas sediment yield is more strongly associated with functional diversity. This study provides a basis for vegetation restoration, species selection, and community assembly aimed at soil and water conservation on the Loess Plateau.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7212657788",
+    "title": "Differential Responses of Flowering Functional Groups to Species Loss Altered Community Flowering-Date Synchrony and Reduced Temporal Stability in an Alpine Meadow",
+    "authors": [
+      "Pingyu Liu",
+      "Shiqi Xiong",
+      "Jun Chen",
+      "Wenzhang Dai"
+    ],
+    "venue": "Plants",
+    "source_id": "https://openalex.org/S4210230202",
+    "if_proxy": 5.04,
+    "date": "2026-09-14",
+    "doi": "https://doi.org/10.3390/plants15182822",
+    "oa_url": "https://doi.org/10.3390/plants15182822",
+    "cited_by": 0,
+    "matched_query": "species coexistence",
+    "abstract": "Understanding how biodiversity loss alters flowering patterns in plant communities is crucial for predicting species coexistence, community dynamics, and ecosystem functioning under global change. Using phenological records from 2017 to 2023 within a 12-year species removal experiment in a Tibetan alpine meadow, we examined responses of early-, mid-, and late-flowering functional groups and changes in community flowering-date synchrony and temporal stability. Species removal tended to advance first flowering but more consistently delayed last flowering and extended flowering duration, with differential responses among flowering functional groups leading to contrasting changes in community flowering-date synchrony: forb removal decreased synchrony, whereas grass and dominant-sedge removal increased synchrony. Forb removal, grass removal, and proportional thinning also reduced the temporal stability of community first and last flowering dates. Declining species richness and lower richness stability were associated with increased phenological divergence among flowering functional groups, which predicted 88% and 85% of the variation in community-wide dispersion of first and last flowering dates, respectively. Greater dispersion was associated with lower temporal stability only for first flowering. These findings suggest a temporal-niche pathway through which species loss may reorganize community flowering phenology and help predict long-term changes in floral resource availability and ecosystem functioning in alpine meadows.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7213585078",
+    "title": "Land-use intensification reshapes soil biodiversity via trophic-level-specific shifts in community assembly",
+    "authors": [
+      "Xiaoxu Qi",
+      "Xinyi Yin",
+      "Dingyi Wang",
+      "Yuxi Huang",
+      "Jing Sheng",
+      "Zhengkun Hu"
+    ],
+    "venue": "Agriculture Ecosystems & Environment",
+    "source_id": "https://openalex.org/S185297315",
+    "if_proxy": 6.82,
+    "date": "2026-09-18",
+    "doi": "https://doi.org/10.1016/j.agee.2026.110757",
+    "oa_url": null,
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "",
+    "score": 6.0
+  },
+  {
+    "id": "https://openalex.org/W7213544887",
+    "title": "Inventory of vascular plants and conservation-related taxa in pure Quercus mongolica stands in Gangwon-do, South Korea",
+    "authors": [
+      "Sung Je Lee",
+      "Yong-Ki Kim",
+      "Yong-Sik Hong",
+      "Kwang Jin Cho"
+    ],
+    "venue": "Biodiversity Data Journal",
+    "source_id": "https://openalex.org/S2764367193",
+    "if_proxy": 1.33,
+    "date": "2026-09-18",
+    "doi": "https://doi.org/10.3897/bdj.14.e206902",
+    "oa_url": "https://doi.org/10.3897/bdj.14.e206902",
+    "cited_by": 0,
+    "matched_query": "forest canopy",
+    "abstract": "Pure Quercus mongolica stands are a major component of temperate deciduous broad-leaved forests in South Korea and provide important habitats for vascular plant diversity. Although Q. mongolica forests have been widely studied in terms of community structure, succession and relationships with environmental factors, large-scale plot-based floristic information focused specifically on stands in which Q. mongolica dominates the canopy layer remains limited. This study aimed to document the vascular flora of pure Q. mongolica stands in Gangwon-do and to provide baseline information for floristic diversity assessment, long-term monitoring and conservation management using plot-level occurrence data. Field surveys were conducted from 2019 to 2023 across 1,098 plots established in representative pure Q. mongolica stands. For each plot, vascular plant occurrence data were compiled and selected environmental characteristics of the plots were summarised. The identified taxa were classified according to taxonomic rank and conservation- and management-related categories, including Korean endemic plant taxa, endangered wild plant taxa, Red List plant taxa, floristic target plant taxa, alien plant taxa and ecosystem-disturbing plant taxa. A total of 594 vascular plant taxa were recorded, comprising 103 families, 288 genera, 539 species, 45 varieties, seven subspecies and three forms. The dataset included 20,906 plot-level occurrence records. The families with the highest numbers of taxa were Asteraceae, Rosaceae, Liliaceae, Ranunculaceae, Poaceae and Fabaceae. The number of taxa per plot ranged from 5 to 55, indicating variation in local taxon richness amongst plots of pure Q. mongolica stands. Conservation- and management-related taxa included 32 Korean endemic taxa, one Class II endangered wild plant taxon, 21 Korean Red List plant taxa, 172 floristic target plant taxa, seven alien plant taxa and two ecosystem-disturbing plant taxa. The floristic target plant taxa consisted of 42 Grade I, 44 Grade II, 57 Grade III, 24 Grade IV and 5 Grade V taxa. In addition, 85 taxa listed on the IUCN Red List were identified. These results show that pure Q. mongolica stands in Gangwon-do contain diverse vascular plant assemblages and may serve as habitats for taxa of conservation and phytogeographical interest. The plot-based floristic inventory presented here provides baseline information for biodiversity assessment, long-term monitoring and conservation management of Q. mongolica -dominated temperate deciduous broad-leaved forests in Korea. By linking plot-level occurrence records with environmental metadata, the dataset can support future comparisons of floristic composition amongst Q. mongolica forests.",
+    "score": 5.0
+  },
+  {
+    "id": "https://openalex.org/W7213554560",
+    "title": "Carbon stocks and biodiversity diverge between seasonally flooded and semi-evergreen tropical forests in the Yucatan Peninsula: implications for conservation in a threatened dry landscape",
+    "authors": [
+      "Jorge Omar López-Martínez",
+      "Pedro A. Macario-Mendoza",
+      "Gabriel Alejandro Gómez-Rodríguez",
+      "Miguel A. Munguia-Rosas",
+      "Fabien Charbonnier",
+      "Oscar S. Siordia"
+    ],
+    "venue": "Frontiers in Forests and Global Change",
+    "source_id": "https://openalex.org/S4210178346",
+    "if_proxy": 4.08,
+    "date": "2026-09-18",
+    "doi": "https://doi.org/10.3389/ffgc.2026.1862978",
+    "oa_url": "https://doi.org/10.3389/ffgc.2026.1862978",
+    "cited_by": 0,
+    "matched_query": "forest canopy",
+    "abstract": "Seasonally dry tropical forests (SDTF) host ecologically distinct vegetation types, with differences in forest structure, taxonomic diversity, and aboveground carbon stocks that remain insufficiently quantified. We compared a semi-evergreen tropical forest (SETF) and a seasonally flooded lowland forest (SFLF) in the Calakmul region of south-eastern Mexico. A total of 2,622 trees were recorded across 10 plots (40 subplots; n = 20 per type), measuring forest structure parameters such as basal area, canopy height, and clear bole height. We estimated above-ground carbon stocks, taxonomic diversity (Hill’s q0–q2 indices using iNEXT rarefaction/extrapolation), and floristic composition (NMDS, PERMANOVA). Basal area, canopy height, and carbon stocks were significantly higher in SETFs (33.4 m 2 ha −1 , 15.3 m, 118.9 t C ha −1 ) compared to SFLFs (24.1 m 2 ha −1 , 11.5 m, 63.6 t C ha −1 ), while stem density showed no difference between the two. A linear mixed model explained 97.4% of the variance in carbon stocks (marginal R 2 = 0.974), with basal area as the strongest single predictor (semi-partial R 2 = 0.255), partly reflecting the shared allometric basis of basal area and carbon estimates. Leaf area index made no independent contribution, suggesting that seasonal flooding reduces carbon storage primarily through smaller individual stem size rather than differences in stand density or canopy cover. Contrary to our prediction, Shannon and Simpson diversity indices were significantly higher in the SFLF at a standardised sample size, indicating that periodic flooding reduces competitive dominance and promotes more equitable abundance distributions, rather than decreasing species richness. Floristic composition differed entirely between the two types (PERMANOVA R 2 = 0.73). Given projected drought trends for the Yucatán Peninsula, shifts in flooding seasonality could drive landscape-scale carbon losses that low-resolution global models may miss. These findings underscore the ecological importance of seasonally flooded forests and the risk of systematically undervaluing them in carbon-based conservation strategies.",
+    "score": 5.0
+  }
+]
