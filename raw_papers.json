@@ -1,0 +1,316 @@
+[
+  {
+    "id": "https://openalex.org/W7214063414",
+    "title": "Does topography matter in the canopy? Spatial variation of ant assemblages across vertical and horizontal gradients",
+    "authors": [
+      "Kohei Nakatsuji",
+      "Soki Shinkawa",
+      "Yuta Kobayashi",
+      "Shin Ugawa",
+      "Tomohiro Yoshida"
+    ],
+    "venue": "Insect Conservation and Diversity",
+    "source_id": "https://openalex.org/S149404603",
+    "if_proxy": 2.95,
+    "date": "2026-09-22",
+    "doi": "https://doi.org/10.1111/icad.70146",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/icad.70146",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Abstract Both vertical stratification and topography are fundamental drivers of insect community assembly in forest ecosystems. However, how these multidimensional gradients interact remains poorly understood. We hypothesized that the influence of topography on ant communities would be less pronounced in the canopy than on the forest floor, because extreme environmental filtering in the upper strata restricts the community to a specialized set of species regardless of local topography. Ant communities were sampled using bait traps in the canopy (8–11 m) and on the forest floor (0 m) across 26 plots representing different topographic positions and forest ages within subtropical evergreen broad‐leaved forests in Japan. Thirty ant species were identified. α ‐diversity was significantly higher on the forest floor, peaking on floor‐level ridges, whereas β ‐diversity was higher in the canopy. Overall species composition was influenced independently by both vertical stratum and topography, with no significant interaction detected. This indicates that the effects of vertical stratification are maintained across different topographies and that significant topographic effects consistently shape ant communities across both forest strata. Our findings demonstrate that topography and vertical stratification are primary, independent drivers of spatial heterogeneity in subtropical ant communities. By providing distinct environmental conditions across the forest profile, this multidimensional geodiversity supports diverse ant assemblages at the landscape scale. Accounting for these multidimensional environmental gradients is essential for understanding the complex mechanisms of community assembly in forest ecosystems.",
+    "score": 12.5
+  },
+  {
+    "id": "https://openalex.org/W7213972554",
+    "title": "Large-scale solar parks reshape ground arthropod assembly in the Tengger desert",
+    "authors": [
+      "Yongzhen Wang",
+      "Jing Fang",
+      "Zhibin He",
+      "Jushan Liu",
+      "Xiaogan Zhou",
+      "Hu Liu"
+    ],
+    "venue": "Journal of Cleaner Production",
+    "source_id": "https://openalex.org/S58516903",
+    "if_proxy": 13.16,
+    "date": "2026-09-22",
+    "doi": "https://doi.org/10.1016/j.jclepro.2026.149528",
+    "oa_url": "https://doi.org/10.1016/j.jclepro.2026.149528",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "The photovoltaic desertification control model effectively suppresses aeolian activity while promoting vegetation recovery and soil improvement, yet its impact on the diversity and function of ground arthropods remains unclear. This study was conducted at the Jiuduntan Photovoltaic Demonstration Park, located on the southern edge of the Tengger Desert. We sampled ground arthropods using pitfall trapping in the solar park (SP), the adjacent straw checkerboard barrier (SCB) and natural sand dune (SD) areas. Vegetation and soil factors were examined to identify the primary factors associated with ground arthropod community assembly. We found that: (1) The solar parks boosted shrub density, cover, and herb richness but reduced shrub richness, herb cover, and biomass versus straw checkerboard barrier and natural sand dune areas. Soil water content and hardness declined markedly in the solar parks, with nutrients unchanged. (2) Community structure of ground arthropods differed significantly across the natural sand dune, straw checkerboard barrier, and solar park areas. A sequential decline in both total abundance and species richness was observed along the gradient from natural sand dune to solar park, with a concomitant increase in evenness index. (3) The solar park elicited divergent responses from arthropods: beetles and ants declined significantly in both abundance and richness, whereas other insects increased and spiders remained unchanged. (4) Ground arthropod assemblages across different areas were primarily shaped by shrub cover, soil water content, and soil hardness, with beetles demonstrating greater environmental sensitivity than spiders. In short, photovoltaic desertification control rapidly promotes vegetation recovery and alters the physical environment, such as soil moisture and hardness, thereby driving the assembly changes of ground arthropods.",
+    "score": 9.5
+  },
+  {
+    "id": "https://openalex.org/W7213919618",
+    "title": "Multi-scale responses of soil nematode communities to mercury-associated mining contamination: from community restructuring to transcriptomic signatures of potential local adaptation",
+    "authors": [
+      "Xun Han",
+      "Junkai Pei",
+      "Yan Wang",
+      "Mingyang Tang",
+      "Qiang Pu",
+      "Fei Zheng"
+    ],
+    "venue": "Journal of Hazardous Materials",
+    "source_id": "https://openalex.org/S145089992",
+    "if_proxy": 10.59,
+    "date": "2026-09-21",
+    "doi": "https://doi.org/10.1016/j.jhazmat.2026.143688",
+    "oa_url": "https://doi.org/10.1016/j.jhazmat.2026.143688",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Mercury (Hg) is a persistent global pollutant that threatens soil ecosystem structure and function. However, for soil nematodes, most studies have focused on functional groups and model species, leaving a gap in our understanding of how community assembly processes are linked with molecular adaptive responses in field populations. Here, soil nematode communities were examined along a Hg pollution gradient (low, medium, high) in the Tongren mining area, using high-throughput sequencing and transcriptomics. While alpha diversity remained stable, beta diversity increased significantly in high-pollution zones, driven mainly by species turnover. High-pollution communities exhibited reduced niche breadth and overlap, a shift from stochastic (drift) to deterministic (homogeneous and heterogeneous selection) assembly, and increased compositional dispersion (AVD index). Heavy metals (Hg, Zn, Pb, As, Cd) and soil properties (pH, TC, TN, TS, MC) jointly shaped community variation, suggesting that Hg-associated contamination played a prominent role. Sensitive taxa (e.g., Dorylaimida) declined, while tolerant groups (e.g., Rhabditida, Enoplida) and key indicators included Acrobeloides sp. (ASV513 and ASV1143) increased. Further isolation, cultivation, and stress experiments on the dominant species Acrobeloides sp., present in both high- and low-pollution areas, revealed that high-pollution populations exhibited greater tolerance to acute ionic Hg stress, reduced ROS accumulation, and distinct baseline transcriptomic profiles, suggesting a pattern consistent with local adaptation. Tolerance was achieved through metabolic remodeling, enhancing core pathways (cysteine/methionine, ascorbate/aldarate, pyruvate metabolism). This multi-scale study reveals how Hg‑associated multi‑metal contamination restructures soil communities and drives adaptive response, providing insights for ecological risk assessment, bioindicator development, and exploration of biological resources in contaminated soils.",
+    "score": 9.5
+  },
+  {
+    "id": "https://openalex.org/W7213979600",
+    "title": "Herbivore specialization and host plant genotypes interactively alter herbivore community assembly",
+    "authors": [
+      "Shunsuke Utsumi",
+      "Takayuki Ohgushi"
+    ],
+    "venue": "Oikos",
+    "source_id": "https://openalex.org/S200794352",
+    "if_proxy": 2.7,
+    "date": "2026-09-21",
+    "doi": "https://doi.org/10.1002/oik.12446",
+    "oa_url": null,
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Evolutionary community ecology seeks to understand how the dynamic interplay between ecology and evolution shapes community organization and ecosystem functioning. Although numerous studies have investigated the consequences of genetic variation within a single plant species, it remains poorly understood whether genetic variation in interacting organisms across multiple trophic levels jointly influences the assembly of associated communities. Because individual specialization is common in consumer populations, genetic variation in both consumer specialization and genetic variation in plants can interactively influence community assembly. In this study, we focused on genetic differentiation in feeding specialization in terms of leaf‐age type in close proximity to two populations of the leaf beetle Plagiodera versicolora in the willow species Salix eriocarpa . To investigate the effects of genetic interactions between leaf beetles and host willow plants (i.e. genotype by genotype [G × G] interactions) on the subsequent insect herbivore communities, we conducted a common garden experiment using five clones of willows and two leaf beetle populations with different specializations for leaf‐age types. Without prior leaf beetle herbivory, no significant genetic effects of host plants were detected on the overall abundance, species richness, community composition of herbivores, or number of dominant herbivore species. In contrast, in the presence of prior leaf beetle herbivory, willow genotype and beetle genetic background interactively affected species richness, relative abundance, the abundance of dominant herbivore taxa, and community composition. Our results indicate that genetic variation in specialization within herbivore species, coupled with host plant genetic variation, has the potential to produce divergent trajectories in the assembly of plant‐associated insects.",
+    "score": 9.5
+  },
+  {
+    "id": "https://openalex.org/W7214072641",
+    "title": "Environmental variables drive the latitudinal decline in diversity and functional guild distribution of seed endophytic fungi in the invasive plant Bidens frondosa",
+    "authors": [
+      "Lifeng Zhou",
+      "Li’ang Zheng",
+      "Meng Xiao",
+      "Cheng Chen",
+      "Hongyuan Zheng"
+    ],
+    "venue": "Frontiers in Microbiology",
+    "source_id": "https://openalex.org/S2484704948",
+    "if_proxy": 5.58,
+    "date": "2026-09-23",
+    "doi": "https://doi.org/10.3389/fmicb.2026.1942937",
+    "oa_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1942937/pdf",
+    "cited_by": 0,
+    "matched_query": "beta diversity",
+    "abstract": "Seed endophytic fungi are increasingly recognized as key determinants of plant fitness, yet the ecological processes governing their biogeographic patterns remain poorly understood. Here, we investigated the diversity, composition, and putative functional guilds of seed-associated fungal communities in the invasive plant Bidens frondosa along a latitudinal gradient from 28 to 41°N in China. Alpha diversity declined significantly with latitude, while beta diversity showed strong latitudinal structuring, with latitude explaining 45.7% of community variation. Community composition shifted from Sordariomycetes dominance at low latitudes to Saccharomycetes dominance at high latitudes, accompanied by a functional transition from saprotroph dominated to saprotroph-symbiotroph dominated guilds. Differential abundance analysis revealed that plant-pathogenic taxa (e.g., Fusarium ) were enriched at low latitudes, whereas the cold-adapted yeast Mrakia dominated high-latitude populations. Distance-based redundancy analysis identified soil pH, cation exchange capacity, and soil organic carbon as the primary environmental filters structuring both taxonomic and functional community variation. In contrast, all climatic variables were excluded from the final models. These findings demonstrate that soil chemistry, rather than climate factors, acts as the dominant selective force associated with seed endophytic fungal communities along latitudinal gradients. This work provides mechanistic insights into the biogeographic organization of plant-microbe symbioses and highlights the potential role of seed-associated fungi in facilitating plant invasion across climatic gradients.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7214080077",
+    "title": "Taxon‐dependent multisite species turnover in fragmented habitats: comparing zeta diversity across birds, butterflies, and cursorial hunting spiders",
+    "authors": [
+      "Shirui Yu",
+      "Yufeng Zhou",
+      "Qiyu Jiang",
+      "Jie Xie",
+      "Yan Wang",
+      "Qiwen Du"
+    ],
+    "venue": "Ecography",
+    "source_id": "https://openalex.org/S25093289",
+    "if_proxy": 4.93,
+    "date": "2026-09-23",
+    "doi": "https://doi.org/10.1002/ecog.08659",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ecog.08659",
+    "cited_by": 0,
+    "matched_query": "beta diversity",
+    "abstract": "Habitat fragmentation alters species diversity and reshapes community composition. However, conventional pairwise approaches to compositional variation (i.e. beta diversity metrics) do not explicitly characterize how species sharing or turnover change with the number of habitat patches. In addition, cross‐taxon differences associated with variation in dispersal abilities and habitat requirements remain underexplored. Here, we examined zeta diversity, which quantifies species sharing and compositional turnover with an increasing number of patches (i.e. zeta order), for three taxa (i.e. birds, butterflies, and cursorial hunting spiders) in a fragmented urban landscape, based on survey data comprising 83 bird, 126 butterfly, and 79 spider species recorded across 30 remnant woodlot patches between 2017 and 2026. Birds showed a greater proportion of species occupying many patches than butterflies and spiders. Shared species declined with zeta order across all taxa, with steeper declines in butterflies and spiders at lower orders. As the order increased, shared species became increasingly likely to be retained across additional patches, particularly for birds. The explanatory variance of environmental factors in species turnover increased with order, particularly for birds, in which turnover was primarily driven by interpatch distance and two habitat composition factors (i.e. the proportions of woodlands and wetlands) across orders. Interpatch distance also appeared to be an important predictor for spiders, but not for butterflies. For both invertebrate groups, however, various other landscape and habitat characteristics influenced turnover, depending on zeta order. The findings suggest that patterns of species turnover in fragmented habitats are taxon‐ and order‐dependent, likely reflecting changes in the relative contribution of rare versus widespread species due to differences in their dispersal abilities and habitat requirements. Our study highlights the need for taxon‐ and order‐specific conservation strategies, such as maintaining habitat heterogeneity and improving landscape connectivity, to promote metacommunity persistence in fragmented habitats.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7212363240",
+    "title": "Fire Ants Under the Ecological Homeostasis Lens",
+    "authors": [
+      "John Richard Smith",
+      "SHAI/HATI"
+    ],
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "source_id": "https://openalex.org/S4306400562",
+    "if_proxy": 0.03,
+    "date": "2026-10-13",
+    "doi": "https://doi.org/10.5281/zenodo.22726733",
+    "oa_url": "https://doi.org/10.5281/zenodo.22726733",
+    "cited_by": 0,
+    "matched_query": "species coexistence",
+    "abstract": "Executive Summary Fire ants (Solenopsis invicta) are assessed by government and independent sources as Australia's most economically consequential invasive species trajectory, with potential to exceed the combined annual damage of feral cats, wild dogs, foxes, camels, rabbits and cane toads if left unmanaged. Applying the Ecological Homeostasis (EH) / CDR Sweep lens to the current national response yields three findings. The system is in a Stuck Cycle, not a collapsing one. Two decades of broadscale chemical treatment and biosecurity zoning have held the core South East Queensland infestation without closing the eradication loop — outlier nuclei continue to re-seed via human-assisted movement of soil, mulch, turf and containers, most recently reaching Central Queensland's Bowen Basin and the Sunshine Coast. A genuine condensation nucleus is forming. CSIRO's RNAi (RNA interference) gene-silencing research offers a precision-control pathway that could materially lower the off-target cost and long-run chemical burden of the program — but it remains gated on an unsolved delivery-stability problem (getting the molecule intact through the ant's gut and shared colony-wide) and has not yet left the laboratory. The binding constraint is governance, not biology. Funding consistency to the stated 2032 target, off-target risk assessment, and public trust in \"gene-silencing bait\" now sit on the critical path — a Salisbury-Poisoning-Problem-shaped risk where the technical solution could outrun the governance case built for it. Unlike EH applications to native disease vectors (e.g. tsetse fly), fire ants occupy no legitimate ecological niche to be rebalanced. The homeostasis-consistent objective here is full recoherence — removal of the invader and restoration of the pre-2001 baseline — not managed coexistence. RNAi's role is to make that recoherence path lower-cost and lower-collateral, not to redefine the goal.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7214278909",
+    "title": "Canopy functional composition as an indicator of bird traits, taxonomy, and vulnerability in tropical Peruvian forests",
+    "authors": [
+      "George Olah",
+      "Maldwyn J. Evans",
+      "Gregory P. Asner"
+    ],
+    "venue": "Nature Communications",
+    "source_id": "https://openalex.org/S64187185",
+    "if_proxy": 17.83,
+    "date": "2026-09-25",
+    "doi": "https://doi.org/10.1038/s41467-026-77135-6",
+    "oa_url": "https://doi.org/10.1038/s41467-026-77135-6",
+    "cited_by": 0,
+    "matched_query": "functional diversity community",
+    "abstract": "Tropical forests harbour exceptional biodiversity, yet anthropogenic change is rapidly altering forest composition and structure in ways that shape species’ ecological strategies and persistence. While advances in remote sensing now allow detailed characterisation of canopy function, links between forest functional diversity and animal traits remain poorly understood. Here, using linear model selection and variance partitioning, we test whether canopy functional groups (clusters of forest types sharing similar structure, chemistry, and phenology) predict variation in bird community (>1300 species) functional traits, life history traits, vulnerability, and taxonomy across Andean-Amazonian forests in Peru, accounting for a comprehensive baseline of environmental and structural predictors. Distinct forest functional groups are associated with distinct bird traits, levels of anthropogenic impact, and taxonomic assemblages, providing explanatory power beyond traditional abiotic gradients. For example, Southern Amazonian lowlands and Northern Amazonian Swamps contain large-bodied, slow-reproducing, and non-passerine-dominated assemblages. In contrast, Amazonian floodplains support small, fast-reproducing, and passerine-dominated assemblages. These findings underscore the potential of integrating habitat functionality with species traits to map critical resource landscapes and revolutionise conservation prioritisation strategies such as gap analyses. Tropical forest canopies exhibit immense chemical and structural diversity. This study shows that remotely mapped forest functional groups can predict the life histories, morphologies, and vulnerabilities of Peruvian birds.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7214115588",
+    "title": "Three‐dimensional niche partitioning drives spider coexistence in alfalfa agroecosystems: enabling targeted biocontrol optimization",
+    "authors": [
+      "Min Liu",
+      "Min Li",
+      "Shi-Yun Hu",
+      "Fangzhen Luo",
+      "Wenting Chen",
+      "Ming‐Long Yuan"
+    ],
+    "venue": "Pest Management Science",
+    "source_id": "https://openalex.org/S31777576",
+    "if_proxy": 3.45,
+    "date": "2026-09-23",
+    "doi": "https://doi.org/10.1002/ps.71313",
+    "oa_url": null,
+    "cited_by": 0,
+    "matched_query": "species coexistence",
+    "abstract": "BACKGROUND: Alfalfa (Medicago sativa), a globally vital forage crop, faces persistent pest pressures dominated by chemical control, with underexplored biocontrol potential. Here, we investigated arthropod dynamics in two alfalfa fields (2019-2021), testing the hypothesis that three-dimensional niche partitioning (temporal, spatial, and trophic) facilitates spider coexistence and may enhance biocontrol. RESULTS: Combining pitfall trapping (ground arthropods) and sweep netting (canopy arthropods) with molecular dietary profiling of five dominant spider species from three families (Lycosidae, Philodromidae, and Thomisidae), we demonstrated that spiders dominated the predator guild with significantly greater abundance and richness than other natural enemies. Temporal niche differentiation emerged through spiders' seasonally lagged responses to prey availability, featuring consistent bimodal activity peaks around May and August. Spatial niche segregation manifested as vertical stratification between ground and canopy microhabitats, reducing interspecific competition. Trophic niche complementarity occurred through species-specific prey specialization: ambush predators (Thomisidae) targeting late-season pests while cursorial hunters (e.g., Lycosidae) suppressed early season herbivores, thereby minimizing dietary resource overlap. Critically, staggered mowing maintained refuge habitats during key phenological windows, while structural habitat enhancement preserved vertical stratification, collectively optimizing spider-mediated biocontrol. CONCLUSIONS: Our findings indicate that the targeted management of spatiotemporal trophic niches by harnessing the innate biocontrol capacity of spiders may enable sustainable pest regulation, thereby reducing the reliance on agrochemicals in alfalfa agroecosystems. © 2026 Society of Chemical Industry.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7213981531",
+    "title": "Tree traits drive phylogenetic and functional responses of soil fungal communities in Mediterranean forests subjected to recurrent fires",
+    "authors": [
+      "Leticia Pérez‐Izquierdo",
+      "M. Zabal-Aguirre",
+      "S. C. González-Martínez",
+      "M. Buée",
+      "M. Verdú",
+      "A. Rincón"
+    ],
+    "venue": "Fire Ecology",
+    "source_id": "https://openalex.org/S22619840",
+    "if_proxy": 5.68,
+    "date": "2026-09-22",
+    "doi": "https://doi.org/10.1186/s42408-026-00577-2",
+    "oa_url": "https://link.springer.com/content/pdf/10.1186/s42408-026-00577-2.pdf",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Abstract Wildfires are a natural disturbance in Mediterranean ecosystems, where plant species have usually developed fire-adaptive traits. In these fire-dependent ecosystems, fire-resistant fungal communities might co-evolve with fire-adapted plant communities, and long-term ecosystem stability may be a matter, not only of plants but also of associated soil fungi, particularly mycorrhizal species. In this study, we investigated the soil fungal phylogenetic diversity and structure (ITS1-MiSeq, Net Relatedness, and phylogenetic structure indices) and functioning (soil enzymatic activities) in Mediterranean Pinus halepensis Mill. forests from two zones with contrasting fire regimes. We further aimed to differentiate the effects of tree genotypes (single nucleotide polymorphism assay for Pinus spp. fire-adaptive candidate genes) and phenotypes from those of environmental factors such as climate and soil conditions on fungal phylogenetic assembly and community. Under high fire recurrence regime, the phylogenetic diversity of soil fungal communities decreased. Their phylogenetic structure also changed with fire regime, and pointed to a clustered community within the Basidiomycota clade. Fungal phylogenetic indices and higher abundances of ectomycorrhizal fungi under high fire recurrence were significantly related to higher activities of soil enzymes involved in nitrogen and phosphorus mobilization. The phylogenetic diversity and structure of soil fungal communities was primarily regulated by the phenotype of trees, and to a lesser extent by their genotype, while neither local climatic and soil conditions appeared to play a role. Our results suggest that long-term fire-induced changes in plant community occur with changes in phylogenetic and compositional shifts in soil fungal community with potential consequences for nutrient cycling. We propose that the adaptation of P. halepensis to recurrent fires may partly depend on the association with soil symbiotic fungi.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7214056129",
+    "title": "Soil nematode diversity is structured by vegetation turnover and trait-mediated dispersal limitation",
+    "authors": [
+      "Wenting Wang",
+      "Shangwen Xia",
+      "Haifeng Xiao",
+      "Yuanyuan Huang",
+      "Shengjie Liu",
+      "Min Cao"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "source_id": "https://openalex.org/S125754415",
+    "if_proxy": 8.67,
+    "date": "2026-09-22",
+    "doi": "https://doi.org/10.1073/pnas.2523958123",
+    "oa_url": "https://doi.org/10.1073/pnas.2523958123",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Soils support substantial biodiversity that is crucial for ecosystem functioning. Nematodes represent one of the most abundant and diverse groups of soil metazoans, playing essential roles in soil food webs and various ecosystem functions. However, the scale-dependent factors associated with their diversity remain poorly understood. In this study, we aimed to examine the factors associated with soil nematode α-, β-, and γ-diversity across multiple spatial scales and elucidate nematode community assembly processes. We assessed soil nematode communities in 691 soil samples from seven primary forest plots (400 m × 400 m) along a montane forest transect (Tibetan Plateau-Hengduan Mountains-Tropical Lowland) using a nested sampling design with a 40-m grid as the smallest sampling unit. Plant diversity, soil properties, elevation, and litter biomass were measured to characterize local spatial heterogeneity, and nematode functional traits (body length and body width) were quantified at the genus level. The results showed that 1) nematode α- and γ-diversity were significantly and positively associated with plant β-diversity; 2) nematode β-diversity did not covary with the regional genus pool (γ-diversity) and was primarily shaped by local community assembly, dominated by body width-dependent dispersal limitation; and 3) environmental heterogeneity further contributed to β-diversity in bacterivorous, fungivorous, omnivorous, and total nematode communities. The findings highlight the importance of conserving plant community dissimilarity in the context of global plant community homogenization because it is associated with greater soil nematode diversity. Overall, this study demonstrates the importance of functional traits in structuring belowground communities through trait-based community assembly processes.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7214061440",
+    "title": "Putative trait‐based retention of oral‐derived microbes along the oral–gut axis in bamboo‐eating pandas",
+    "authors": [
+      "Lu Huang",
+      "Xiaoci Fan",
+      "Xinyue Tian",
+      "吳怡瑩",
+      "Yue Liu",
+      "Wei Wei"
+    ],
+    "venue": "iMetaOmics.",
+    "source_id": "https://openalex.org/S4404660751",
+    "if_proxy": 4.24,
+    "date": "2026-09-22",
+    "doi": "https://doi.org/10.1002/imo2.70146",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/imo2.70146",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Compared with the two herbivorous comparison species, pandas showed higher estimated oral-source contributions and enrichment of microbial traits associated with facultative anaerobiosis, biofilm formation, and stress tolerance. These patterns are consistent with a model in which greater oral microbial input and putative host filtering may jointly contribute to the persistence of selected oral-derived taxa and stronger deviation from neutral community assembly.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7213921311",
+    "title": "Coexistence of three sympatric ungulates through seasonal partitioning of diet and habitat in a tropical deciduous forest of central India",
+    "authors": [
+      "Neha Awasthi",
+      "Ujjwal Kumar",
+      "Qamar Qureshi",
+      "Yadvendradev Vikramsinh Jhala"
+    ],
+    "venue": "Scientific Reports",
+    "source_id": "https://openalex.org/S196734849",
+    "if_proxy": 5.15,
+    "date": "2026-09-21",
+    "doi": "https://doi.org/10.1038/s41598-026-70830-w",
+    "oa_url": "https://www.nature.com/articles/s41598-026-70830-w.pdf",
+    "cited_by": 0,
+    "matched_query": "community ecology",
+    "abstract": "Understanding how ecologically distinct herbivores coexist in heterogeneous landscapes is critical to forest ecology and wildlife management. Using direct foraging observations, we quantified diet composition, niche breadth, and dietary overlap of three large herbivores: Chital ( Axis axis ), Sambar ( Rusa unicolor ), and Gaur ( Bos gaurus ) in the tropical deciduous forests of Kanha National Park, India, across the dry (summer) and resource-abundant (winter) seasons. Chital, a generalist grazer, showed the broadest niche and expanded its diet to include browse in summer before returning to a grazing role in winter. Sambar exhibited narrow, browse-dominated diets and strong preference for bamboo forests. Gaur, an intermediate feeder, demonstrated seasonal flexibility, shifting toward browse in winter with changing resource availability. Dietary overlap was moderate to high across species pairs, but spatial partitioning and distinct foraging strategies likely minimized competition. Our findings highlight those functional traits alone cannot explain coexistence; behavioral flexibility and seasonal habitat use are equally important. This study adds to the limited field-based research on ungulate niche dynamics in tropical Asia and provides clear directions for protection and maintenance of diverse habitat mosaics critical for sustaining sympatric ungulate communities in the protected-area landscapes.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7213867210",
+    "title": "Predicting decay in functional diversity in plant communities under future climates",
+    "authors": [
+      "Joshua S. Lee",
+      "William K. Cornwell",
+      "Lina Teckentrup",
+      "James Brazill‐Boast",
+      "Rachael V. Gallagher"
+    ],
+    "venue": "Ecological Indicators",
+    "source_id": "https://openalex.org/S194154261",
+    "if_proxy": 9.35,
+    "date": "2026-09-21",
+    "doi": "https://doi.org/10.1016/j.ecolind.2026.115545",
+    "oa_url": "https://doi.org/10.1016/j.ecolind.2026.115545",
+    "cited_by": 0,
+    "matched_query": "functional diversity community",
+    "abstract": "Climate change is expected to cause widespread shifts in the composition of plant communities. However, the extent to which these changes will alter the composition and diversity of plant functional traits is less clear. Here, we assess how climate change may reshape the functional diversity of 32,996 plant communities by combining data on their traits and realised climatic niches with future climate projections. We find that under projected climates for the decade centred on 2070, in most plots, over a third of species will experience conditions outside of their current realised climatic niches. Yet, typically, the projected removal of these species from communities represented a decay in functional diversity of 11.6%, indicating some functional redundancy. We found that climate-filtered species removal resulted in a marginally greater loss of functional diversity (+1.69%) compared to random species removal. Patterns of relative functional decay (i.e., projected loss of functional diversity relative to climate-filtered species removal under future climate) were distinct between woody and non-woody species, with woody species being at higher risk of declines in functional diversity. These results highlight the importance of integrating additional metrics, such as functional diversity and functional decay, into conservation and restoration planning to characterise vulnerable communities and growth forms. Using a functional dimension of biodiversity can help conservation practitioners identify areas vulnerable to climate change, inform management actions, and prioritise the restoration of key growth forms to reinstate ecosystem function and identity.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7214386166",
+    "title": "Integration of vector and human behavior in residual malaria in rural communities in the Peruvian Amazon",
+    "authors": [
+      "Carlos Acosta",
+      "Diana Cubas-Montecino",
+      "Joaquin Gomez",
+      "Marlon Saavedra",
+      "Mitchel Guzmán-Guzmán",
+      "Sara A. Bickersmith"
+    ],
+    "venue": "PLoS neglected tropical diseases",
+    "source_id": "https://openalex.org/S46544255",
+    "if_proxy": 3.93,
+    "date": "2026-09-25",
+    "doi": "https://doi.org/10.1371/journal.pntd.0014261",
+    "oa_url": "https://doi.org/10.1371/journal.pntd.0014261",
+    "cited_by": 0,
+    "matched_query": "community ecology",
+    "abstract": "Background Malaria persists as a leading cause of morbidity in the Amazon Basin, where the Loreto region of Peru contributes over 90% of the national burden. Despite widespread deployment of long-lasting insecticidal nets (LLINs) and indoor residual spraying (IRS) under Peru's Malaria Elimination Plan 2022–2030, residual transmission continues in rural riverine communities. This transmission is driven by the interplay between vector ecology and human behavior. This study quantified residual human exposure to Nyssorhynchus darlingi by integrating hourly entomological indices with real-time human behavioral data across two seasons in three communities in Mazán, Loreto. Methodology/principal findings Entomological (HLC) and epidemiological (HBS) data were collected during the wet and dry seasons of 2022. Plasmodium infections were detected in 619 participants by microscopy and qPCR. Molecular surveillance revealed a 13% infection prevalence over seven times higher than routine microscopy (2%) indicating a substantial submicroscopic reservoir. Infection burden was heterogeneous, with Gamitanacocha showing the highest prevalence (33%). LLIN usage was high (>97%), yet nets prevented only 63.3%–80.3% of potential mosquito bites. Residual exposure occurred mainly indoors during early evening (18:00–21:00) while individuals were awake and unprotected, particularly in the dry season when domestic routines coincided with peak vector biting. Outdoor exposure increased during the wet season due to evening recreational activities. Multivariate analysis identified age as the only significant predictor of infection ( p < 0.05 ), with individuals over five years showing consistently higher odds of infection than children under five (OR range: 3.62–5.46). Conclusions/significance A critical protection gap exists during early evening and dawn, when human activity overlaps with peak vectors biting outside the protection of bed nets. The high submicroscopic burden and persistent indoor exposure while awake demonstrate that current interventions are insufficient for elimination. These findings highlight that Loreto's elimination strategies must complement intradomiciliary tools with peri-domestic and behavioral interventions—such as full house screening and spatial repellents—specifically targeting the exposure windows identified here.",
+    "score": 5.0
+  }
+]
