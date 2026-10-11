@@ -1,0 +1,2 @@
+# 中間生成物（fetch_papers.py の都度出力。ダイジェストと seen_history.json のみ追跡）
+raw_papers.json
