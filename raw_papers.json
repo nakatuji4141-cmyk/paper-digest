@@ -1,0 +1,311 @@
+[
+  {
+    "id": "https://openalex.org/W7222109806",
+    "title": "Time waits for no one: a long-term study of the dynamics of nematode metacommunities in newly formed ponds",
+    "authors": [
+      "Birgit Gansfort",
+      "Nabil Majdi",
+      "Stefanie Gehner",
+      "Walter Traunspurger"
+    ],
+    "venue": "Hydrobiologia",
+    "source_id": "https://openalex.org/S4210238371",
+    "if_proxy": 2.23,
+    "date": "2026-10-15",
+    "doi": "https://doi.org/10.1007/s10750-026-06435-1",
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s10750-026-06435-1.pdf",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Abstract Understanding how ecological communities assemble through time requires integrating temporal dynamics with species’ life-history and functional traits. Here, we investigated long-term dynamics of nematode communities inhabiting the sediment of eight newly created ponds. We measured abundance, species richness, and community composition monthly over 3 years in all ponds and over 10 years in one pond, representing approximately 10–100 generations for most free-living nematode species. Abundances increased, reaching peak densities within 3 years, while local species richness was highest during the first 2 months and declined thereafter. Across ponds, dominant species diverged in relative abundance, indicating parallel colonization followed by idiosyncratic successional trajectories. Early communities were dominated by fast-reproducing, opportunistic species, suggesting trait-based filtering during colonization. Positive temporal covariation among species abundances indicated that dynamics were primarily driven by shared environmental constraints rather than compensatory interactions. Long-term data revealed dramatic community shifts following anoxic events, highlighting how disturbance can reset successional trajectories and favor taxa with contrasting ecological strategies. Our results demonstrate that extended temporal analyses integrating species’ life-history traits are essential for understanding the balance between neutral colonization and niche-based filtering during community assembly. Short-term studies would have missed initial colonization and subsequent community reorganization under realistic disturbance regimes.",
+    "score": 9.5
+  },
+  {
+    "id": "https://openalex.org/W7221621482",
+    "title": "Patterns and drivers of beta diversity of Asteraceae across Africa: A taxonomic and phylogenetic approach",
+    "authors": [
+      "Shiekh Marifatul Haq",
+      "Muhammad Azhar Jameel",
+      "Mohammed Darwish",
+      "Abeer Al‐Andal",
+      "Mohamed M. Moursy",
+      "David M. Richardson"
+    ],
+    "venue": "South African Journal of Botany",
+    "source_id": "https://openalex.org/S31493525",
+    "if_proxy": 3.24,
+    "date": "2026-10-14",
+    "doi": "https://doi.org/10.1016/j.sajb.2026.10.002",
+    "oa_url": "https://doi.org/10.1016/j.sajb.2026.10.002",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Unravelling the spatial and temporal dynamics of biodiversity is a central goal in ecology and evolutionary biology, requiring an integration of taxonomic and phylogenetic beta-diversity. However, a lack of comprehensive studies at continental scales for major ecologically diverse plant groups hinders both fundamental biogeographical research and effective conservation planning. Using a curated and consolidated dataset of 6439 taxa of Asteraceae across 68 African botanical countries, we assess the geographic patterns and determinants of the taxonomic and phylogenetic beta-diversity of across Africa. Both taxonomic and phylogenetic beta-diversity vary considerably across the continent, with the lowest values concentrated in moist tropical regions. On average, total taxonomic beta-diversity is higher than phylogenetic beta-diversity, whereas the opposite is true for the nestedness component. Both facets are predominantly driven by species turnover rather than nestedness. Local neighbourhood analyses using a moving window approach reveal that environmental variations in taxonomic and beta-diversity are primarily driven by temperature seasonality and annual mean temperature. At the continental scale, multiple regression on distance matrices (MRM) show that geographical distance explains the largest share of variation in both diversity facets, followed by paleoclimatic distance. These findings suggest that dispersal limitation plays a greater role than environmental filtering in shaping African Asteraceae assemblages. By integrating taxonomic and evolutionary histories, this study advances our understanding of plant community assembly in Africa and highlights the critical need for multifaceted approaches to conservation planning.",
+    "score": 9.5
+  },
+  {
+    "id": "https://openalex.org/W7222563116",
+    "title": "Drivers of invertebrate community structure in a high-volume Neotropical cave system: a newly recognized subterranean biodiversity hotspot",
+    "authors": [
+      "Gabriel Augusto Silva Vaz",
+      "Rodrigo Lopes Ferreira",
+      "Marconi Souza‐Silva"
+    ],
+    "venue": "Oecologia",
+    "source_id": "https://openalex.org/S67154222",
+    "if_proxy": 2.39,
+    "date": "2026-10-16",
+    "doi": "https://doi.org/10.1007/s00442-026-05989-0",
+    "oa_url": "https://doi.org/10.1007/s00442-026-05989-0",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Abstract Understanding how niche-based and neutral processes shape biological communities is a central objective in ecology, particularly in extreme and poorly explored environments such as large subterranean systems. Here, we investigated the mechanisms structuring terrestrial invertebrate communities in the one of the most extensive and voluminous cave systems in South America. Sampling across 56 sectors (30 m²) and 168 quadrats (1 m²) revealed 123 terrestrial invertebrate species. Complementary intuitive searches conducted throughout the cave, combined with standardized sampling, indicated that the system harbors at least 23 obligate cave species, supporting its recognition as a new hotspot of subterranean biodiversity. Total species richness, as well as the richness of non-troglobitic species, increased with resource availability and shelter availability, indicating a strong influence of niche partitioning. In contrast, troglobitic species richness declined markedly with increasing distance from aquatic environments, highlighting microclimatic stability as a key environmental filter. Beta diversity was primarily structured by microclimatic stability and resource availability, whereas geographic distance and cave identity had comparatively minor effects, suggesting that dispersal does not represent a major constraint on species distribution within this highly connected system. Resource gradients promoted species turnover in troglobitic assemblages, while richness differences predominated in non-troglobitic assemblages. Overall, our findings indicate that community assembly in large cave systems emerges from the joint action of environmental filtering and niche partitioning, with responses varying across spatial scales and degrees of ecological specialization. These results reinforce the conservation importance of high-volumnous cave systems as unique environments that harbor highly diverse and specialized biotas.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7222582022",
+    "title": "Weak dispersal and landscape size inevitably promote local biodiversity in heterogeneous metacommunities of competing species",
+    "authors": [
+      "Frederik De Laender",
+      "Andrew Gonzalez",
+      "Olivia Bleeckx",
+      "Dieter Ebert",
+      "György Barabás"
+    ],
+    "venue": "PLoS Computational Biology",
+    "source_id": "https://openalex.org/S86033158",
+    "if_proxy": 4.69,
+    "date": "2026-10-16",
+    "doi": "https://doi.org/10.1371/journal.pcbi.1014028",
+    "oa_url": "https://doi.org/10.1371/journal.pcbi.1014028",
+    "cited_by": 0,
+    "matched_query": "species coexistence",
+    "abstract": "We provide a general theoretical explanation for a longstanding result in spatial ecology: weak dispersal among habitat patches promotes local species richness. Using analytical approximations of spatial Lotka–Volterra competition models, we show that local species persistence in heterogeneous landscapes can be expressed as the balance between the total density across patches and the local exclusion rate. We further demonstrate that local multispecies coexistence is governed by the feasibility domain, linking spatial coexistence to a structural property of nonspatial competitive systems. Together, these results explain why weak dispersal increases local species richness and why this effect strengthens with the number of available patches, i.e., landscape size. We test these predictions using numerical simulations and find that the theory breaks down only when both dispersal and competitive interactions are very strong, in which case dispersal has a unimodal effect on coexistence. In contrast, landscape size retains a positive effect on coexistence whenever an effect is detectable. We then apply the theory to long-term data from a natural metacommunity of microcrustaceans. We detect strong competition among species and find no detectable effect of dispersal rate on local coexistence, whereas species co-occurrence increases with local landscape size, as predicted by theory. Together, our results identify how dispersal, interaction strength, and landscape size jointly regulate local species richness in competitive systems.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7222122436",
+    "title": "Flow regulation capacity determines reservoir phytoplankton community assembly: threshold, mechanisms, and implications",
+    "authors": [
+      "Yumeng Tang",
+      "Ruxia Qiao",
+      "Qiuwen Chen",
+      "Jianyun Zhang",
+      "Xia Zhang",
+      "Tao Feng"
+    ],
+    "venue": "Journal of Environmental Management",
+    "source_id": "https://openalex.org/S44455300",
+    "if_proxy": 10.12,
+    "date": "2026-10-15",
+    "doi": "https://doi.org/10.1016/j.jenvman.2026.131121",
+    "oa_url": "https://doi.org/10.1016/j.jenvman.2026.131121",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Dam construction changes lotic rivers to lentic reservoirs with divergent hydraulic residence time (HRT), altering phytoplankton communities. However, how community assembly shifts along HRT gradients and the underlying mechanisms remain unclear. Here, we investigated phytoplankton communities from 21 reservoirs spanning a broad HRT range (0.21-94.65 d) in China, quantifying assembly patterns and disentangling the roles of the regional species pool and local habitat in shaping community assembly. The modified stochasticity ratio (MST) declined non-linearly with increasing HRT and a breakpoint at 10 d was identified. Reservoirs with HRT < 10 d had MST > 0.5, whereas those with HRT > 10 d showed an MST < 0.5, indicating a shift from stochastic- to deterministic-dominated assembly across this threshold. For reservoirs with HRT < 10 d, observed β-γ relationships matched null expectations, consistent with a stronger influence of the regional species pool; stochastic processes were dominated by drift and dispersal. Among reservoirs > 10 d HRT, observed β-γ relationships deviated from null expectations, indicating stronger local habitat filtering. Nutrients (nitrogen and phosphorus) explained ∼33% of habitat effects, while water temperature explained ∼13%. Deterministic assembly was characterized by strong species sorting and niche partitioning. By linking HRT to phytoplankton assembly timescales, our findings identified an operationally relevant 10-day HRT threshold, highlighting that strategic manipulation of HRT can steer phytoplankton assembly and support ecosystem resilience in dammed rivers.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7221451387",
+    "title": "Plant invasions are associated with lower community stability at multiple spatial scales",
+    "authors": [
+      "Rongxu Shan",
+      "Mingyan Hu",
+      "Zilong Ma"
+    ],
+    "venue": "Nature Communications",
+    "source_id": "https://openalex.org/S64187185",
+    "if_proxy": 18.46,
+    "date": "2026-10-12",
+    "doi": "https://doi.org/10.1038/s41467-026-78617-3",
+    "oa_url": "https://www.nature.com/articles/s41467-026-78617-3_reference.pdf",
+    "cited_by": 0,
+    "matched_query": "metacommunity",
+    "abstract": "Plant invasions are threatening the long-term sustainability of ecosystem functions. Yet, how plant invasions impact the temporal stability of community cover across spatial scales remains poorly understood, hindering effective invasion management. Using the National Ecological Observatory Network dataset, we examine how plant invasions influence multi-scale stability of total community abundance (used total community cover) via altering community functional diversity, as well as growth and dispersal strategies. We find that invasion-associated losses of functional α diversity and functional shifts toward acquisitive strategies, reduce species asynchrony and species stability, respectively. These changes ultimately lead to lower temporal stability at the local scale (α stability). Meanwhile, invasion-associated functional shifts toward acquisitive seed dispersal strategies weaken functional β diversity, which reduces asynchrony community dynamics among local communities (spatial asynchrony). These concurrent declines in α stability and spatial asynchrony collectively destabilize metacommunity-scale stability. Our findings reveal that plant invasions may trigger destabilizing effects across spatial scales, associated with changes in functional diversity as well as growth and dispersal strategies, underscoring the need for a multi-scale invasion management framework focusing on both local diversity and the connectivity among local communities. Plant invasions can threaten ecosystems by making plant communities less stable over time. The study shows that invasions reduce stability from local to metacommunity scales by eroding functional diversity and favoring fast-growing strategies.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7222631384",
+    "title": "River network position and cascade dam effects on macroinvertebrate communities: implications for hierarchical river conservation",
+    "authors": [
+      "Xiaopeng Tang",
+      "Chang Chen",
+      "Fei Xu",
+      "Qiang Qin",
+      "Fubin Zhang"
+    ],
+    "venue": "Journal of Environmental Management",
+    "source_id": "https://openalex.org/S44455300",
+    "if_proxy": 10.12,
+    "date": "2026-10-16",
+    "doi": "https://doi.org/10.1016/j.jenvman.2026.131178",
+    "oa_url": "https://doi.org/10.1016/j.jenvman.2026.131178",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "The interplay between the natural gradient of river networks and the fragmentation effects of cascade dams in shaping macroinvertebrate diversity and community assembly remains unclear. This study focused on the middle Jialing River in the upper Yangtze basin, a highly developed area. We quantified taxonomic and functional α- and β-diversity across the river network. Generalized additive models revealed a clear spatial gradient. Dam impacts amplified in distal secondary tributaries and attenuated in proximal mainstem reaches. The strongest dam-related effects occurred in secondary tributaries, where high local damming intensity co-occurred with low background connectivity. Random forests and structural equation modeling showed that dam distance consistently affected diversity. This effect was strong on taxonomic β-diversity in secondary tributaries, with a direct path coefficient of 0.53. Functional β-diversity was highly responsive to dam distance and exhibited a pronounced nestedness pattern in secondary tributaries. Variation partitioning revealed that community assembly mechanisms shifted along the river network. Dispersal limitation dominated at the basin scale. Environmental filtering drove the mainstream and primary tributaries. Secondary tributaries were jointly driven by dam distance, environmental filtering, and spatial constraints. These findings extend the network position hypothesis to regulated rivers by re-parameterizing its dispersal-directionality assumption. We recommend designating secondary tributaries as priority conservation areas, primary tributaries as connectivity management zones, implementing multi-site protection along the mainstream, and incorporating functional β-diversity into routine monitoring as a sensitive indicator for ecological assessment. This study provides new insights into the coupled effects of cascade dams and natural river network structure, offering a scientific basis for hierarchical river management in the upper Yangtze River.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7222681124",
+    "title": "Spatial ecology and recovery patterns of a translocated mammal community in southern Africa",
+    "authors": [
+      "Cara L. Appel",
+      "Damon B. Lesmeister",
+      "Alinafe Chibwana",
+      "Raymond J. Davis",
+      "Samuel Kamoto",
+      "John Kerkering"
+    ],
+    "venue": "Biological Conservation",
+    "source_id": "https://openalex.org/S80660208",
+    "if_proxy": 4.61,
+    "date": "2026-10-16",
+    "doi": "https://doi.org/10.1016/j.biocon.2026.112154",
+    "oa_url": "https://doi.org/10.1016/j.biocon.2026.112154",
+    "cited_by": 0,
+    "matched_query": "community ecology",
+    "abstract": "Conservation translocations are an increasingly common tool to restore wildlife populations within protected areas. Along with identifying and mitigating threats, post-release monitoring allows managers to evaluate recovery effectiveness and improve success rates. Multispecies translocations present challenges in monitoring design, data processing, and analysis. Camera traps coupled with computer-vision-assisted workflows, environmental data, and spatially explicit occupancy models show promise for efficient multispecies monitoring over broad spatiotemporal scales. We applied this approach to a large translocation program in Nkhotakota Wildlife Reserve, Malawi, using a six-year camera-trap dataset to assess recovery patterns of nine large herbivore species. We fit spatial occupancy models to estimate species distributions and trends in landscape use while incorporating environmental covariates and accounting for spatial autocorrelation. African bush elephants ( Loxodonta africana ) and cape buffalo ( Syncerus caffer ) showed the strongest evidence of establishment and expansion, while common eland ( Taurotragus oryx ), greater kudu ( Tragelaphus strepsiceros ), plains zebra ( Equus quagga ), and impala ( Aepyceros melampus ) showed positive but weaker or uneven trends. Sable antelope ( Hippotragus niger ) showed evidence of establishment without expansion, whereas waterbuck ( Kobus ellipsiprymnus ) and warthog ( Phacochoerus africanus ) exhibited negative trends, although support for waterbuck declines was weak. Species exhibited variable and seasonally specific relationships with tree density, proximity to water, elevation, slope, and the reserve boundary, indicating that a range of environmental conditions support this mammal community. Our results demonstrate how spatial occupancy models can provide interpretable recovery indicators for multispecies translocations while highlighting how long-term monitoring can distinguish early recovery, behavioral shifts, and interannual variation from long-term population responses.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7222738222",
+    "title": "Geo-Ecosystem Services Provided by Scandinavian Glacial Erratic Boulders in Natural Settings and Lapidaria",
+    "authors": [
+      "Maria Górska-Zabielska"
+    ],
+    "venue": "Sustainability",
+    "source_id": "https://openalex.org/S10134376",
+    "if_proxy": 5.85,
+    "date": "2026-10-16",
+    "doi": "https://doi.org/10.3390/su182010537",
+    "oa_url": "https://doi.org/10.3390/su182010537",
+    "cited_by": 0,
+    "matched_query": "geodiversity",
+    "abstract": "The paper combines a systematic review of the current state of knowledge on geosystem services with findings derived from the author’s own geowatching activities, field observations, and extensive field experience in this domain. Erratic boulders are distinctive components of geodiversity and valuable elements of geological heritage. This paper examines the geo-ecosystem services provided by several dozen Scandinavian glacial erratics occurring in Poland, both in natural settings and in lapidaria. Although ecosystem service research has traditionally focused on biotic resources, erratic boulders also deliver a broad range of regulating, supporting, cultural, and knowledge-based services. It is presented here that erratics contribute to geomorphological and hydrological processes, support soil formation, and provide microhabitats that enhance local biodiversity, particularly for epilithic lichens. At the same time, they possess considerable cultural, educational, and scientific value. Erratic boulders strengthen local and regional identity, support geotourism development, and serve as effective tools for geoeducation and public engagement with Earth sciences. They also provide important evidence for reconstructing past ice-sheet dynamics and support advanced geochronological research. The results highlight the multifunctional role of erratic boulders and their contribution to environmental sustainability, cultural heritage preservation, scientific advancement, and human well-being.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7214611911",
+    "title": "Root-Associated Fungal Communities of Different-Aged Silver Birch Stands Naturally Regenerated on Abandoned Farmland",
+    "authors": [
+      "Marta Aleksandrowicz-Trzcińska",
+      "Szymon Bijak",
+      "Jolanta Behnke‐Borowczyk",
+      "Michał Zasada",
+      "Wojciech Kwasowski",
+      "Karol Bronisz"
+    ],
+    "venue": "Sustainability",
+    "source_id": "https://openalex.org/S10134376",
+    "if_proxy": 5.85,
+    "date": "2026-10-14",
+    "doi": "https://doi.org/10.3390/su182010436",
+    "oa_url": "https://doi.org/10.3390/su182010436",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Natural regeneration of forests on abandoned agricultural land represents a cost-effective and sustainable pathway for restoring ecosystem functions and enhancing biodiversity. Root-associated fungi can influence the success of forest regeneration, especially under harsh habitat conditions, and serve as indicators of ecosystem maturation. Therefore, this study analyzed root-associated fungal communities in four silver birch stands regenerated by self-sowing on post-agricultural land. Stand ages were 13–14, 14–19, 18–23, and 23–28 years. Community analysis was based on sequencing of the ITS1 region using the AVITI (Element Biosciences), and soil C, N, and C:N ratios were determined. Taxa richness differed among stands, both for exclusive taxa (4–28) and total taxa per stand (49–84), with higher richness ecorded in the older stands. Trophic structure and α-diversity remained stable across stands. Ordination revealed a distinct clustering of root-associated fungal communities among the four studied stands. Late-stage ectomycorrhizal taxa dominated the older sites, whereas soil chemistry showed no clear association with community structure. Differences in fungal community assembly were likely driven by inoculum availability, local microsite conditions, and stochastic processes. These findings indicate that fungal succession during passive forest restoration on post-agricultural land is characterized primarily by progressive turnover in community composition rather than increasing diversity, with stand development and local factors jointly shaping fungal community assembly.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7221790176",
+    "title": "Complementary root and mycorrhizal foraging strategies for phosphorus acquisition among arbuscular and ectomycorrhizal trees in a subtropical forest",
+    "authors": [
+      "Yuanzhi Yang",
+      "Qiuyue Gong",
+      "Ganxin Feng",
+      "Yuke Li",
+      "Jieyi Liu",
+      "Xiangyang Liang"
+    ],
+    "venue": "Functional Ecology",
+    "source_id": "https://openalex.org/S174303711",
+    "if_proxy": 4.72,
+    "date": "2026-10-14",
+    "doi": "https://doi.org/10.1111/1365-2435.70462",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2435.70462",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Abstract Phosphorus (P) availability is widely recognized as an important constraint on plant growth in many subtropical forest ecosystems, yet how contrasting mycorrhizal strategies mediate the use of inorganic and organic P forms remains unclear. In a subtropical forest, we integrated a 50‐ha survey of adult tree dominance, a seedling growth survey across six 1‐ha plots and a shade‐house experiment to examine how arbuscular mycorrhizal (AM) and ectomycorrhizal (ECM) trees adjust root‐fungal foraging strategies across gradients of inorganic and organic P availability. In the field, quadrats with higher inorganic P availability were dominated by AM trees, whereas ECM trees were dominant in soils with greater organic P availability. In both the field survey and the shade‐house experiment, the growth of AM seedlings increased with inorganic P availability, whereas that of ECM seedlings increased with organic P availability. The results of structural equation modelling showed that, in AM seedlings, inorganic P enhanced specific root area and mycorrhizal colonization, thereby increasing root P concentration and biomass. In ECM seedlings, organic P increased mycorrhizal colonization and acid phosphatase activity, elevating root P concentration and biomass. Our findings reveal functional complementarity between AM and ECM tree species in nutrient acquisition strategies. By providing a trait‐based framework, we offer mechanistic insight into variation in seedling performance and community assembly along soil P gradients in subtropical forests. Read the free Plain Language Summary for this article on the Journal blog.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7221722024",
+    "title": "Sympatric pikas partition microhabitats differently across a spatial-elevational gradient",
+    "authors": [
+      "Harsha K. Kumar",
+      "Dhanesh Ponnu",
+      "Senan D'Souza",
+      "Dhiraj Das",
+      "Skarma Thundup",
+      "Nandini Rajamani"
+    ],
+    "venue": "Royal Society Open Science",
+    "source_id": "https://openalex.org/S2737558550",
+    "if_proxy": 4.11,
+    "date": "2026-10-14",
+    "doi": "https://doi.org/10.1098/rsos.250865",
+    "oa_url": "https://royalsocietypublishing.org/rsos/article-pdf/doi/10.1098/rsos.250865/6169941/rsos.250865.pdf",
+    "cited_by": 0,
+    "matched_query": "community ecology",
+    "abstract": "Abstract How closely related, ecologically similar species co-occur and navigate competition remains a central question in community ecology. Microhabitat partitioning in patchy environments can support the co-existence of sympatric species on small spatial scales. We quantified niche spaces and directional niche overlaps of three cold-adapted, high-altitude pikas (Ochotona spp.) from the Trans-Himalayas to understand their responses to interspecific competition across elevational and spatial scales. Vegetation- and landscape-level features were documented across elevational bands. The social, burrowing O. nubrica preferred tall stands and high shrub cover on pastures (2800–4500 m). Conversely, the social, burrowing O. ladacensis emerged as a high-elevation specialist (4200–6000 m), occupying stunted alpine scrub and steppes. The asocial, rock-dwelling O. macrotis preferred microhabitats with high rock cover across elevations (2800–6000 m), associating with significantly greener microhabitats at lower elevations in summer. Visualizing directional niche overlaps revealed scale-dependent patterns of niche segregation; species functioning as generalists at large spatial scales behaved as specialists at smaller scales. As climate change and shifting land-use patterns threaten cold-adapted Himalayan specialists, this nuanced understanding of microhabitat associations in sympatric zones is vital for informing conservation planning.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7212363240",
+    "title": "Fire Ants Under the Ecological Homeostasis Lens",
+    "authors": [
+      "John Richard Smith",
+      "SHAI/HATI"
+    ],
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "source_id": "https://openalex.org/S4306400562",
+    "if_proxy": 0.04,
+    "date": "2026-10-13",
+    "doi": "https://doi.org/10.5281/zenodo.22726732",
+    "oa_url": "https://doi.org/10.5281/zenodo.22726732",
+    "cited_by": 0,
+    "matched_query": "species coexistence",
+    "abstract": "Executive Summary Fire ants (Solenopsis invicta) are assessed by government and independent sources as Australia's most economically consequential invasive species trajectory, with potential to exceed the combined annual damage of feral cats, wild dogs, foxes, camels, rabbits and cane toads if left unmanaged. Applying the Ecological Homeostasis (EH) / CDR Sweep lens to the current national response yields three findings. The system is in a Stuck Cycle, not a collapsing one. Two decades of broadscale chemical treatment and biosecurity zoning have held the core South East Queensland infestation without closing the eradication loop — outlier nuclei continue to re-seed via human-assisted movement of soil, mulch, turf and containers, most recently reaching Central Queensland's Bowen Basin and the Sunshine Coast. A genuine condensation nucleus is forming. CSIRO's RNAi (RNA interference) gene-silencing research offers a precision-control pathway that could materially lower the off-target cost and long-run chemical burden of the program — but it remains gated on an unsolved delivery-stability problem (getting the molecule intact through the ant's gut and shared colony-wide) and has not yet left the laboratory. The binding constraint is governance, not biology. Funding consistency to the stated 2032 target, off-target risk assessment, and public trust in \"gene-silencing bait\" now sit on the critical path — a Salisbury-Poisoning-Problem-shaped risk where the technical solution could outrun the governance case built for it. Unlike EH applications to native disease vectors (e.g. tsetse fly), fire ants occupy no legitimate ecological niche to be rebalanced. The homeostasis-consistent objective here is full recoherence — removal of the invader and restoration of the pre-2001 baseline — not managed coexistence. RNAi's role is to make that recoherence path lower-cost and lower-collateral, not to redefine the goal.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7221618672",
+    "title": "Butterfly Female Proportion Increases in the Understorey During the Rainy Season in a Tropical Dry Forest",
+    "authors": [
+      "Camila Montesdeoca",
+      "Sebastián Mena",
+      "Jacqueline Rodríguez",
+      "Camila Rodríguez",
+      "Erika Páez",
+      "María F. Checa"
+    ],
+    "venue": "Insects",
+    "source_id": "https://openalex.org/S28057480",
+    "if_proxy": 3.13,
+    "date": "2026-10-13",
+    "doi": "https://doi.org/10.3390/insects17101053",
+    "oa_url": "https://doi.org/10.3390/insects17101053",
+    "cited_by": 0,
+    "matched_query": "forest canopy",
+    "abstract": "Vertical stratification is common among tropical forest butterflies. While the phenomenon has been broadly studied with respect to taxonomy and morphology, less is known about how seasons affect vertical distribution. Males and females often differ in morphology, reflecting divergent priorities such as mate location versus oviposition. No study has evaluated how seasons affect the vertical stratification of butterfly sexes, which is key to community dynamics. Here, we describe how the sex ratio of fruit-feeding butterflies varies between strata and seasons using bait trap data from a one-year study in a tropical dry forest in coastal Ecuador. We report a consistent seasonal shift in sex ratio across vertical strata for the ten most abundant species (89% of records). While the sex ratio was similar in the canopy and understory in the dry season, females became relatively more abundant in the understory and males relatively more abundant in the canopy during the rainy season. Firstly, new leaf flushes in young plants may attract females to the understory to search for oviposition sites. Secondly, males may spend more time in mate-location activities, in particular patrolling the forest canopy. These results highlight the complexity of drivers influencing vertical distribution in tropical dry forests.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7202225437",
+    "title": "Environmental and geographic predictors of seed plant diversity across South American terrestrial coastal lomas",
+    "authors": [
+      "Fiorella N. Gonzales",
+      "Holger Kreft",
+      "Luis P. Arapa",
+      "Dylan Craven"
+    ],
+    "venue": "Frontiers of Biogeography",
+    "source_id": "https://openalex.org/S2765041714",
+    "if_proxy": 2.21,
+    "date": "2026-10-12",
+    "doi": "https://doi.org/10.21425/fob.19.142560",
+    "oa_url": "https://biogeography.pensoft.net/article/142560/download/pdf/",
+    "cited_by": 0,
+    "matched_query": "species coexistence",
+    "abstract": "Understanding the predictors of plant diversity gradients remains a major challenge in biogeography, particularly in understudied arid ecosystems where water availability is highly constrained. Coastal lomas—isolated, fog-fed vegetation oases distributed across the Peruvian and Chilean coastal deserts of South America–provide a unique system for examining how climate, topography, and geography shape plant diversity under extreme aridity. Here, we evaluated the geographic variation and predictors of the taxonomic and phylogenetic diversity of seed plants in these environments. We compiled the most comprehensive data set to date of 71 coastal lomas and used generalized linear models to assess latitudinal diversity gradients. We also evaluated the relative importance of environmental, topographic, and geographic predictors of plant taxonomic and phylogenetic diversity. We found that mean phylogenetic distance (MPD) exhibited non-linear relationships with latitude, and standardized phylogenetic diversity (PD) showed a weak variation with latitude, with both peaking in the hyper-arid core of the Atacama Desert. In contrast, standardized mean nearest taxon distance (MNTD) and species richness (adjusted by area) showed no significant association with latitude. Our results suggest that current climate, environmental heterogeneity, and geographical factors are the primary predictors of seed plant diversity in these regions. Plant species richness (adjusted by area) increased with aridity and cloud cover, while standardized PD decreased with aridity and distance to the coast while increasing with human footprint and northness. Standardized MNTD also increased with human footprint and northness, and decreased with increasing aridity and temperature. Standardized MPD increased with slope, temperature, northness, and aridity, and decreased with cloud cover, isothermality, and distance to the coast. These results suggest that environmental filtering is not the only macroecological process acting on plant diversity across coastal lomas and is often counterbalanced at different points in evolutionary time by factors associated with environmental heterogeneity, possibly reflecting the presence of climate refugia and habitats that promote species coexistence. Over evolutionary time, these factors may have significantly contributed to shaping the current composition of coastal lomas. Plant diversity did not follow a simple latitudinal gradient across coastal lomas. Aridity predominantly explains variation in diversity facets, underscoring the importance of water availability in shaping coastal lomas. Evolutionary diversity reached its peak unexpectedly in the hyper-arid Atacama Desert. Plant communities were clustered into distinct assemblages that correspond to geographic barriers along the coastal desert. Coastal lomas reflect multiple ecological and evolutionary processes rather than environmental filtering alone.",
+    "score": 6.5
+  }
+]
