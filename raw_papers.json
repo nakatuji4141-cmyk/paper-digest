@@ -1,0 +1,313 @@
+[
+  {
+    "id": "https://openalex.org/W7160917074",
+    "title": "The Human‐Imprinted Regional Species Pool: Functional Trait Patterns of Commercial and Established Plants",
+    "authors": [
+      "Vivien Grothe",
+      "Gala Mona Louise Dädlow",
+      "Joan Casanelles‐Abella",
+      "Sebastian Ruile",
+      "Marco Moretti",
+      "Bertrand Fournier"
+    ],
+    "venue": "Ecology and Evolution",
+    "source_id": "https://openalex.org/S2482021738",
+    "if_proxy": 3.03,
+    "date": "2026-11-01",
+    "doi": "https://doi.org/10.1002/ece3.74610",
+    "oa_url": "https://doi.org/10.1002/ece3.74610",
+    "cited_by": 1,
+    "matched_query": "community assembly",
+    "abstract": "Urban plant communities assemble from a regional species pool shaped by both ecological processes and horticultural trade, yet how these two forces jointly structure its functional composition remains poorly understood. We characterized the potential regional species pool of Switzerland by compiling 5295 vascular plant species spanning herbs, shrubs, and trees and comparing established species (wild-established only), commercial species (horticulturally available only), and overlapping species (both). Using a trait database covering life-history strategies, morphology, environmental preferences, and human use, we examined functional trait space using principal component analysis and quantified functional richness, dispersion, and originality. We further tested which traits were associated with wild establishment among non-native species and invasive status among overlapping species using Firth logistic regression. Commercial species were unevenly distributed across growth forms, dominating among trees (67.9%) and shrubs (59.7%) but less represented among herbs (17.9%). Functional differentiation was strongest along an environmental niche axis, with commercial herbs associated with drier conditions and commercial woody species with warmer conditions. Commercial species consistently had the lowest functional richness, dispersion, and originality across all growth forms. Wild establishment was associated with multiple environmental, reproductive, and ecological traits, whereas invasive status was associated with warmer temperature preference and anthropogenic tolerance, although the latter analysis was exploratory. These results indicate that commercial availability creates a functionally selective pool of species that may influence later urban community assembly. By shaping the functional possibilities available before local assembly occurs, horticultural trade may therefore leave an important human imprint on urban biodiversity, with potential downstream consequences for ecosystem functioning and trophic interactions.",
+    "score": 9.5
+  },
+  {
+    "id": "https://openalex.org/W7225427058",
+    "title": "Recent environmental change shapes biotic homogenisation of Orthoptera and Mantodea communities in semi-dry grasslands",
+    "authors": [
+      "Dominik Poniatowski",
+      "Felix Maximilian Freienstein",
+      "Marco Drung",
+      "Marcel Kettermann",
+      "Florian Fumy",
+      "Felix Helbing"
+    ],
+    "venue": "Journal of Environmental Management",
+    "source_id": "https://openalex.org/S44455300",
+    "if_proxy": 11.29,
+    "date": "2026-11-06",
+    "doi": "https://doi.org/10.1016/j.jenvman.2026.131303",
+    "oa_url": "https://doi.org/10.1016/j.jenvman.2026.131303",
+    "cited_by": 0,
+    "matched_query": "beta diversity",
+    "abstract": "Semi-dry grasslands are among the most species-rich ecosystems in Europe. However, many grassland remnants are undergoing gradual habitat degradation due to climate change, atmospheric nitrogen deposition, and the relaxation or abandonment of traditional management. While declines of specialised insects have repeatedly been reported, the extent to which these drivers promote long-term community reorganisation and biotic homogenisation remains poorly understood. Using a nationwide resurvey of 221 semi-dry grassland patches across Germany, spanning two to three decades, we investigated long-term changes in Orthoptera and Mantodea communities. We quantified changes in species richness, community composition, and beta diversity, and related these patterns to major global change drivers. Despite an increase in total species richness, these communities became increasingly homogenised, as indicated by declining beta diversity. Community reorganisation was characterised by pronounced winner-loser dynamics, with highly mobile generalists and thermophilous species expanding, whereas threatened species, low-mobility habitat specialists, and species associated with High Nature Value farmland declined. Winner species richness increased particularly in warm and dry regions, under elevated atmospheric nitrogen deposition, and outside protected areas. By contrast, low-mobility habitat specialists and threatened species persisted most successfully in structurally heterogeneous habitats. High shrub cover was negatively associated with both winners and losers, indicating an overall deterioration of habitat suitability. Our findings demonstrate that environmental change does not necessarily reduce species richness but can profoundly reorganise communities through selective filtering of species. Maintaining habitat heterogeneity with appropriate management strategies is therefore crucial for buffering biodiversity loss under ongoing global change.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7225254152",
+    "title": "Mechanisms of local regeneration and community assembly under broad-leaved Korean pine ( Pinus koraiensis ) forests in northeastern China",
+    "authors": [
+      "杜昕",
+      "Shuli He",
+      "董本宽",
+      "Yelin Zhang",
+      "Huiwu Jiang"
+    ],
+    "venue": "PeerJ",
+    "source_id": "https://openalex.org/S1983995261",
+    "if_proxy": 4.45,
+    "date": "2026-11-04",
+    "doi": "https://doi.org/10.7717/peerj.21819",
+    "oa_url": "https://doi.org/10.7717/peerj.21819",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Aims Seedling and sapling community assembly is a key process affecting forest regeneration and succession, yet the spatial aggregation patterns and assembly mechanisms of locally regenerating communities in broad-leaved Korean pine ( Pinus koraiensis ) forests remain poorly understood. To address this gap, we identified aggregation scales and patch sizes and elucidated the assembly mechanisms of local seedling and sapling communities. Methods We conducted stand and regeneration surveys in four broad-leaved Korean pine forest plots. For each regenerating individual, we recorded its species identity, spatial position, and height. Leaf traits were measured at the species level, and local canopy environmental variables were quantified based on stand survey data. Ripley’s g(r) , fitted using a Thomas process with a two-nested-scale function, was used to identify aggregation scales, and hierarchical clustering was used to delineate local communities. Abundance-based and presence-based standardized effect sizes of mean pairwise trait distance (SES.MPD), standardized effect sizes of Pielou’s evenness (SES.E), and the degree of distribution tendency ( D ) were then used to characterize community structure, and redundancy analysis (RDA) was used to assess trait–environment relationships. Results Both local seedling and sapling communities exhibited two characteristic aggregation scales, at approximately 1 and 15 m. Compared with sapling communities, seedling communities showed stronger aggregation at both the small and large scales, had more patches and more individuals per patch. Across 1–15 m scales, abundance-weighted SES.MPD , presence-based SES.MPD , SES.E , and their corresponding D values indicated non-random functional structure in both communities, with stronger abundance-based patterns in seedlings but more consistent presence-based patterns in saplings, and stronger signals of competition at smaller scales in saplings. The RDA showed that environmental explanatory power was relatively weak overall, but increased with spatial scale and developmental stage. Compared with the seedling communities, the sapling communities demonstrated weaker or even opposite correlations in community-weighted mean leaf area (CWM.LA), specific leaf area (SLA), and leaf width (LW) with vertical distribution tendency degrees and local coniferous leaf area index. Conclusions Overall, stochastic processes played a major role in shaping local regeneration communities. Limited dispersal caused regenerating individuals with similar traits to cluster across spatial scales. As seedlings developed into saplings, the influence of canopy conditions progressively accumulated, and local competition apparently became stronger, especially at small spatial scales. These findings suggest that the mechanisms shaping regeneration communities change during development, and that seedlings and saplings respond differently to canopy structure.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7225138056",
+    "title": "Drivers of bird species turnover in the largest archipelago of China: Insights from zeta (ζ) diversity and multi‐site generalized dissimilarity modelling ( MS ‐ GDM )",
+    "authors": [
+      "Meng Zhang",
+      "Xingmin Chen",
+      "Jiang Wang",
+      "Yanping Wang"
+    ],
+    "venue": "Journal of Animal Ecology",
+    "source_id": "https://openalex.org/S33456383",
+    "if_proxy": 3.15,
+    "date": "2026-11-02",
+    "doi": "https://doi.org/10.1111/1365-2656.70394",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2656.70394",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Species turnover, the spatial dissimilarity in species composition, is a central concept in island biogeography and community ecology. Traditional pairwise beta diversity metrics are limited to two-site comparisons and cannot fully resolve the mechanisms driving turnover across multiple communities. Zeta (ζ) diversity overcomes this limitation by quantifying multi-site species sharing and capturing how both rare and widespread species contribute to species turnover along a continuum. However, existing applications of zeta diversity to birds have focused mainly on continental, urban or land-use gradients, and have not examined island systems while simultaneously comparing phenological periods and migratory groups, nor have they separated richness differences from species replacement. As a typical land-bridge archipelago containing multiple bird groups, the Zhoushan Archipelago of China provides an ideal system for addressing these research gaps. We surveyed forest bird assemblages across 40 islands in this archipelago. We combined zeta diversity, multi-site generalized dissimilarity modelling (MS-GDM) and generalized additive models, using both Sørensen and Simpson normalizations to distinguish the contribution of richness differences from that of species replacement. We classified forest birds by season (breeding vs. wintering) and by migratory strategy (resident vs. migrant), yielding five ecological groups: all forest birds, breeding birds, wintering birds, residents and migrants. We then tested whether the relative importance of island characteristics varied among these five bird groups. Zeta decay followed a pure power-law form in all five bird groups, indicating a scale-invariant pattern of species loss across sites. Comparing MS-GDM results based on Sørensen-normalized and Simpson-normalized zeta diversity revealed a fundamental duality: island area primarily drove richness differences through selective species loss on small islands, whereas distance to the nearest mainland consistently governed true species replacement across all bird groups. Overall, our results demonstrate that deterministic assembly operates through two distinct pathways, that is area-driven environmental filtering and isolation-driven dispersal limitation, which jointly structure multi-site species turnover. The richness difference and replacement duality identified here can be generalizable to other land-bridge archipelagos and fragmented landscapes where area and isolation jointly shape community assembly, and provides a mechanistic framework for interpreting multi-site species turnover beyond simple richness gradients.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7225094250",
+    "title": "Root‐associated fungi modulate plant recruitment in Mediterranean forests",
+    "authors": [
+      "Mariona Pajares‐Murgó",
+      "José Luis Hernando Garrido",
+      "Antonio J. Perea",
+      "Jesús M. Bastida",
+      "Álvaro López‐García",
+      "Julio M. Alcántara"
+    ],
+    "venue": "Functional Ecology",
+    "source_id": "https://openalex.org/S174303711",
+    "if_proxy": 5.1,
+    "date": "2026-11-02",
+    "doi": "https://doi.org/10.1111/1365-2435.70487",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2435.70487",
+    "cited_by": 0,
+    "matched_query": "forest canopy",
+    "abstract": "Abstract Established plants affect directly and indirectly the success of juvenile plants recruiting in their close vicinity, what is defined as a canopy–recruit interaction. Such interactions affect plant species demography and community dynamics. Root‐associated fungi (RAF) can influence plant performance and survival, thus contributing to the sign and intensity of canopy–recruit interactions. Pathogenic RAF negatively affect individual plants and their neighbours, while mycorrhizal fungi can positively counteract those effects. Additionally, saprotrophic RAF decompose organic matter, modifying nutrient availability in the soil, possibly enhancing recruitment. Therefore, understanding the role of RAFs in canopy–recruit interactions will help us understand their potential effect on the dynamics of natural plant communities. We combined information on canopy–recruit interactions for 24 woody species in two Mediterranean mixed forests with high‐throughput sequencing of root DNA from each species. We determined the relationships between plant recruitment and the similarity and richness of RAF communities among woody species associated with different mycorrhizal types. The probability of canopy–recruit interactions decreased between plants sharing more similar pathogenic RAF communities. However, their effect on the frequency of recruitment was modulated by the mycorrhizal association of the recruit, being negative for plant species associated with AM fungi but not significant for those associated with ECM. At the plant species level, plants hosting higher richness of pathogenic RAF presented scarcer recruitment and recruited under a narrower set of canopy species; on the other hand, canopy species associated with ECM fungi or hosting higher richness of saprotrophic RAF promoted denser recruit banks of any species in their vicinity. Our findings provide evidence of the importance of RAF for plant recruitment in natural habitats, and thus for plant population and community dynamics. They support the hypothesis that pathogenic RAF interact with mycorrhizal associations, and that plant species susceptibility to multiple pathogens limits its recruitment success. They also suggest that the positive effect of certain plant species on the recruitment of others (i.e. nurse effect) is likely mediated by a higher diversity of saprotrophic RAF. Read the free Plain Language Summary for this article on the Journal blog.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7203812363",
+    "title": "Changes in Native Bee Foraging Behavior Following Reductions in Honeybee Density",
+    "authors": [
+      "Cody Wright"
+    ],
+    "venue": "Digital Commons - East Tennessee State University (East Tennessee State University)",
+    "source_id": "https://openalex.org/S4377196424",
+    "if_proxy": 0.01,
+    "date": "2026-12-01",
+    "doi": null,
+    "oa_url": null,
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Species competition is a key ecological process determining species coexistence and community assembly. In plant-pollinator systems, understanding how pollinators respond behaviorally to competitive interactions is critical to identifying the mechanisms that shape pollinator niche breadth and the structure of plant-pollinator communities. Theoretical models predict that changes in foraging behavior (adaptive foraging) mitigate floral resource overlap and facilitate coexistence in the presence of competitors. However, empirical tests of bee foraging responses in the absence of competitors remain limited. Here, I investigated adaptive foraging responses across three native bee species, Bombus, Osmia, and Andrena, in response to a natural fluctuation in the density of Apis mellifera, a dominant introduced competitor. The study took place in plant communities at the McLaughlin Nature Reserve in California where honeybee abundance declined significantly between 2021 and 2022, providing an opportunity to assess shifts in foraging behavior under reduced competitive pressure.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7225375259",
+    "title": "Tree species mixing shifts community-level leaf economics trait composition and functional diversity in phosphorus-limited plantations",
+    "authors": [
+      "Mingjing Wei",
+      "Xiaorui Qin",
+      "Wenjie Zhu",
+      "Lyu Changxiao",
+      "Shouchao Yu",
+      "Chuanqiang Yang"
+    ],
+    "venue": "Frontiers in Forests and Global Change",
+    "source_id": "https://openalex.org/S4210178346",
+    "if_proxy": 5.01,
+    "date": "2026-11-06",
+    "doi": "https://doi.org/10.3389/ffgc.2026.2005754",
+    "oa_url": "https://www.frontiersin.org/journals/forests-and-global-change/articles/10.3389/ffgc.2026.2005754/pdf",
+    "cited_by": 0,
+    "matched_query": "forest canopy",
+    "abstract": "Understanding how tree species mixing alters community-level functional strategies is critical for managing phosphorus-limited plantations, yet empirical evidence linking species composition to community functional composition remains scarce. Here, we investigated whether increasing tree species diversity shifts the community-weighted position on the leaf economics spectrum (LES) and enhances functional diversity in planted forests. We measured five leaf functional traits (specific leaf area, leaf dry matter content, leaf nitrogen,leaf phosphorus, and N:P ratio) across 54 plots, comprising monocultures, two-species mixtures, and three-species mixtures in the Yellow River Floodplain, China. Community-weighted means, non-metric multidimensional scaling (NMDS), functional dispersion (FDis), and structural equation modeling (SEM) were used to evaluate trait responses to species mixing and environmental gradients. Leaf phosphorus increased from 0.253 in monocultures ( n = 33) to 0.337 in two-species ( n = 15) and 0.467 in three-species mixtures ( n = 6; +84.6%; bootstrap 95% CI = 0.161–0.262). The three-species result should be interpreted with caution given the small sample size and limited species combinations. Functional diversity (FDis) increased from 0 in monocultures to 0.954 in two-species and 1.233 in three-species mixtures ( p < 0.001). NMDS revealed that mixed stands exhibited distinct community functional composition and occupied a significantly broader functional space than pure stands. SEM further demonstrated that the canopy–soil structure gradient (PC2) irectly and negatively associated with leaf phosphorus concentration ( β = −0.693, p < 0.001) and indirectly associated with it via decreased species richness, with the model explaining 67.5% of the variance in LTP. Collectively, our findings confirm that species mixing shifts the community-level leaf economic trait composition—particularly along nutrient-related dimensions—and enhances functional diversity in P-limited plantations, providing robust quantitative evidence that trait-based indicators can effectively guide biodiversity-oriented forest management in nutrient-poor alluvial soils.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7225382203",
+    "title": "The elusive alien fauna of soil and leaf litter of Socorro Island, Revillagigedo Archipelago, México",
+    "authors": [
+      "Noemí Matías‐Ferrer",
+      "Patricia Rojas",
+      "Carlos Fragoso",
+      "Yolotli Morales-Góngora",
+      "Alejandra Domínguez-Meneses",
+      "Bertha Pérez-Hernández"
+    ],
+    "venue": "Scientific Reports",
+    "source_id": "https://openalex.org/S196734849",
+    "if_proxy": 6.27,
+    "date": "2026-11-06",
+    "doi": "https://doi.org/10.1038/s41598-026-70338-3",
+    "oa_url": "https://doi.org/10.1038/s41598-026-70338-3",
+    "cited_by": 0,
+    "matched_query": "leaf litter ant",
+    "abstract": "Global trade and migration have facilitated the arrival of alien species within new ecosystems. Alien species that become invasive constitute a major driver of biodiversity loss. On Socorro Island, alien species in the soil have not been sistematically searched where their arrival is possibly associated with introduced plant species and the movement of various goods. We searched for alien and invasive fauna in the soil and leaf litter of Socorro Island and compared their present distribution with historical records. We recorded for the first time four earthworm species, 10 new ant species, and a fossorial snake. Snakes and earthworms were detected in areas where alien tree species were introduced several decades ago, suggesting a parallel invasion. Native and alien ant species were found across all sampling sites; nonetheless, invasive ant species were found solely around the naval base, the area with the highest human disturbance. Alien and invasive species represent a threat to soil structure and composition, and interactions with other species could facilitate their spread and establishment. Our findings highlight the need for immediate conservation actions to avert damage to soil communities on Socorro Island.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7172482854",
+    "title": "Impacts of post-fire straw mulching on plant diversity dynamics and mid-term persistence of introduced weed species in a Mediterranean chronosequence",
+    "authors": [
+      "Javier Gonzalez-Romero",
+      "D. Moya",
+      "A. Fajardo-Cantos",
+      "J. De Las Heras",
+      "P. Ferrandis"
+    ],
+    "venue": "Ecological Engineering",
+    "source_id": "https://openalex.org/S134185576",
+    "if_proxy": 4.78,
+    "date": "2026-11-05",
+    "doi": "https://doi.org/10.1016/j.ecoleng.2026.108209",
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S0925857426003198/pdf",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Post-fire straw mulching is widely used to reduce soil erosion and facilitate vegetation recovery in fire-affected ecosystems. However, straw mulch may introduce agricultural weedy species, raising concerns about their persistence and potential effects on post-fire plant community assembly. This study evaluated the medium-term ecological implications of straw mulch application using a post-fire chronosequence in semi-arid Mediterranean ecosystems of southeastern Spain. Vegetation was surveyed in 54 plots (27 mulched and 27 untreated) distributed across sites representing 1, 2 and 6 years after fire (YAF). Species richness, diversity, composition and the abundance of agricultural weedy species were analysed to assess treatment effects across the chronosequence. Straw mulching increased species richness and diversity during the early post-fire stages, through the introduction of agricultural weedy species. Community composition differed significantly among post-fire stages and between treatments, although post-fire stage explained a substantially larger proportion of the variation than mulching treatment. The abundance of agricultural weedy species declined markedly along the chronosequence, and these species showed very low abundance at the site representing 6 YAF. Plant communities in mulched and untreated plots became more similar at the latest stage represented in the chronosequence. Overall, the results suggest that straw mulching can temporarily enhance plant diversity during early post-fire recovery without evidence of negative medium-term effects on vegetation recovery under the environmental conditions evaluated in this study. These findings support the use of straw mulching as a post-fire restoration measure in semi-arid Mediterranean ecosystems while highlighting the importance of considering straw provenance when assessing early community responses.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7225270742",
+    "title": "Seasonal fungal signatures across Amazonian floodplain and upland soils",
+    "authors": [
+      "Júlia Brandão Gontijo",
+      "Jéssica Adriele Mandro",
+      "Wanderlei Bieluczyk",
+      "Fabiana S. Paula",
+      "Andressa M. Venturini",
+      "Luís F.G. Zagatto"
+    ],
+    "venue": "Applied Soil Ecology",
+    "source_id": "https://openalex.org/S148244296",
+    "if_proxy": 5.36,
+    "date": "2026-11-04",
+    "doi": "https://doi.org/10.1016/j.apsoil.2026.107578",
+    "oa_url": "https://doi.org/10.1016/j.apsoil.2026.107578",
+    "cited_by": 0,
+    "matched_query": "beta diversity",
+    "abstract": "The Amazon rainforest represents the largest continuous tropical forest on Earth and plays a central role in global biodiversity and carbon cycling. Among its major forest types, seasonally flooded and upland forests differ markedly in hydrology, soil properties, and ecological dynamics, yet the diversity and predicted functional potential of their soil fungal communities remain poorly understood. Here, we investigated fungal community composition, diversity, and predicted functional potential in soils from two Amazonian floodplain forests and one upland forest across wet and dry seasons. Using high-throughput sequencing of the Internal Transcribed Spacer (ITS) region combined with multivariate and machine-learning approaches, we found that fungal community structure differed markedly among sites and was strongly associated with variation in soil physicochemical properties. Fungal beta diversity was primarily site-specific, reflecting pronounced environmental differences among the studied soils, whereas seasonal patterns were more evident in floodplain alpha diversity. Floodplain soils also harbored higher proportions of specialist taxa, while upland forest soils showed greater evenness, broader predicted functional diversity, and a more balanced distribution of specialists and generalists. Predicted functional guild composition also varied among sites and showed a significant site × season interaction. During the wet season, no statistically significant difference in predicted functional guild composition was detected between the two floodplain sites, whereas both remained distinct from the upland forest. Together, these findings reveal strong spatial structuring of Amazonian soil fungal communities along local edaphic gradients, while seasonal variation is more prominently reflected in diversity patterns, network organization, and predicted functional guild composition within floodplain soils.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7225137851",
+    "title": "Understanding biodiversity patterns under the emergence of urban megaregions",
+    "authors": [
+      "Thanasis A Moraitis",
+      "Roy Paco Remme",
+      "Peter M. van Bodegom",
+      "Rita Sousa‐Silva"
+    ],
+    "venue": "BioScience",
+    "source_id": "https://openalex.org/S121830084",
+    "if_proxy": 6.57,
+    "date": "2026-11-03",
+    "doi": "https://doi.org/10.1093/biosci/biag155",
+    "oa_url": null,
+    "cited_by": 0,
+    "matched_query": "metacommunity",
+    "abstract": "Abstract Urban megaregions are polycentric, highly connected networks of urbanised nodes. Human management and landscape hyperconnectivity make these systems fundamentally different from individual cities and other urban regions. Here, we present the ‘Urban Megaregion Amplification Hypothesis’, describing patterns that emerge at the regional level due to feedbacks between energy inputs and organism dispersal facilitation. These feedback loops amplify ecological processes and alter biodiversity patterns. We put forward 6 predictions: the urban megaregion metacommunities are structured under the mass effects paradigm; biodiversity increases within nodes but communities across the megaregion become more similar; gene flow increases and the gene pool is homogenised; trophic networks simplify and rely on human subsidies with mesopredator release; and temporal dynamics are altered by energy inputs and human management.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7225176557",
+    "title": "What does green mean? Modelling herbivore foodscapes and resource tracking in forested environments",
+    "authors": [
+      "Amanda J. May",
+      "Amy N. Hilger‐Tisdale",
+      "Katey S. Huggler",
+      "Mark A. Hurley",
+      "Ryan B. Martin",
+      "Matthew A. Mumma"
+    ],
+    "venue": "Journal of Animal Ecology",
+    "source_id": "https://openalex.org/S33456383",
+    "if_proxy": 3.15,
+    "date": "2026-11-03",
+    "doi": "https://doi.org/10.1111/1365-2656.70386",
+    "oa_url": null,
+    "cited_by": 0,
+    "matched_query": "forest canopy",
+    "abstract": "Abstract The forage maturation hypothesis predicts that herbivores should select plants at intermediate growth stages because they strike a balance between biomass and nutritional quality. Methods for identifying this key stage of plant phenology commonly rely on satellite‐based greenness indices and their derivatives. By combining such indices with fine‐scale movement data, ecologists have uncovered many novel behaviours and life‐history strategies, including ‘green‐wave surfing’ by herbivores. Yet, few studies have evaluated the degree to which greenness indices accurately reflect variation in forage characteristics or their selection by herbivores in forested habitats. We studied relationships among remotely sensed greenness indices, on‐the‐ground measures of forage biomass and quality and resource selection by white‐tailed deer ( Odocoileus virginianus ), elk ( Cervus canadensis ) and moose ( Alces alces ) in the coniferous forests of northern Idaho, USA. We hypothesized that remote‐sensing methods for measuring the green wave (i.e. the phenological progression of understory food plants) are not useful in coniferous forests because variation in greenness is driven mainly by conifers. We also hypothesized that patterns of forage selection by large herbivores are not detectable in the forest using greenness indices. We tested predictions derived from these hypotheses using on‐the‐ground measures of forage biomass and quality and more than 10 years of movement data from GPS collars. Remotely sensed greenness indices explained <2.5% of variation in forage biomass (adjusted R 2 < 0.024), which was more readily predicted by variation in tree canopy cover, topography and climate (total biomass: adjusted R 2 = 0.313; high‐quality biomass: adjusted R 2 = 0.174). Moreover, with only one exception (elk selected pixels where the instantaneous rate of green‐up was near its peak), greenness indices were among the least useful predictors of selection by large herbivores. Indeed, although all three species selected forage biomass, elk and moose simultaneously avoided greener pixels. Our results indicate that greenness indices are of limited value for predicting variation in forage resources or their selection by large herbivores in forested environments. Despite their intuitive appeal and ease of accessibility, such indices cannot always be substituted for on‐the‐ground measurements of plant traits that directly influence nutrient intake by herbivores.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7225167027",
+    "title": "Diversity of belowground foraging ants is buffered from livestock grazing disturbance in a semi-arid wooded dryland",
+    "authors": [
+      "James R. N. Glasier",
+      "Samantha Kay Travers",
+      "Max Mallen‐Cooper",
+      "David John Eldridge"
+    ],
+    "venue": "Cambridge Prisms Drylands",
+    "source_id": "https://openalex.org/S5407040138",
+    "if_proxy": 1.23,
+    "date": "2026-11-03",
+    "doi": "https://doi.org/10.1017/dry.2026.10059",
+    "oa_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E3AB35C7A0BE8CF9538BDF6CFB4C0F99/S2976529326100592a.pdf/div-class-title-diversity-of-belowground-foraging-ants-is-buffered-from-livestock-grazing-disturbance-in-a-semi-arid-wooded-dryland-div.pdf",
+    "cited_by": 0,
+    "matched_query": "functional diversity community",
+    "abstract": "Australia has had a short evolutionary history of grazing by European livestock.Grazing has resulted therefore in marked impacts on Australia's plants, soils and biota.Here we focus on the effects of grazing history (long ungrazed, recently ungrazed, long grazed sites) and grazing pressure (using distance from water as a proxy) on both aboveground and belowground foraging ant communities in a semi-arid woodland.We expected that 1) ant richness and composition would vary along a gradient in grazing pressure, particularly at sites with a long history of grazing, 2) locations closest to water would be dominated by ant functional types that favour",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7225262088",
+    "title": "The Promise and Limitations of Metabolic Trait Prediction Across Diverse Bacteria",
+    "authors": [
+      "Matti Gralka"
+    ],
+    "venue": "Environmental Microbiology",
+    "source_id": "https://openalex.org/S6919857",
+    "if_proxy": 4.0,
+    "date": "2026-11-01",
+    "doi": "https://doi.org/10.1111/1462-2920.70478",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1462-2920.70478",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Metabolic traits mediate microbial interactions and underpin mechanistic models of community assembly. With the rapid expansion of genomic data and bioinformatic tools, it is widely assumed that metabolic traits such as substrate utilization can be reliably inferred from genomes alone. Here, we systematically evaluate this assumption by comparing genome-based predictions from four commonly used tools to high-throughput growth phenotypes of 186 marine bacteria. For simple substrates, prediction accuracy was limited and highly variable across taxa and substrates, with many strains predicted at or near chance levels. For three of four tools, most errors were false positives, indicating that apparent pathway completeness frequently fails to translate into growth under laboratory conditions. In contrast, genomic prediction of polysaccharide utilization based on carbohydrate-active enzyme content performed substantially better, suggesting that traits that depend on a few highly specific enzymes are easier to predict. While genome-based approaches can recover broad statistical patterns in metabolic strategies, their limited strain-level reliability constrains ecological inference and modelling. For the foreseeable future, large-scale experimental phenotypic characterization will remain an indispensable component of microbial ecology, both to reveal trait distributions and to ground-truth and improve genomic predictions.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7225187899",
+    "title": "The filtering effects of climate limitation and habitat fragmentation: Driving factors of crane breeding distribution in Hulunbuir, China",
+    "authors": [
+      "Lingze Zhang",
+      "Yajie Xu",
+      "Runhong Gao",
+      "Yu Jin",
+      "Jia Li"
+    ],
+    "venue": "Avian Research",
+    "source_id": "https://openalex.org/S4210204301",
+    "if_proxy": 2.34,
+    "date": "2026-11-01",
+    "doi": "https://doi.org/10.1016/j.avrs.2026.100451",
+    "oa_url": "https://doi.org/10.1016/j.avrs.2026.100451",
+    "cited_by": 0,
+    "matched_query": "species coexistence",
+    "abstract": ": The synergistic effects of habitat fragmentation and climatic factors act as core drivers reshaping the geographical patterns of biodiversity. Focusing on four sympatric crane species in the Hulunbuir region of China, this study integrated multi-source occurrence data from 2020 to 2025 with remote sensing data. An Ensemble of Small Models (ESMs) strategy was employed to predict their potential suitable habitats. Using these potential habitats as an environmental background, we combined Outlying Mean Index (OMI) analysis with landscape threshold evaluations to quantify the niche response mechanisms of these crane species under the compound pressure of \"climate-landscape\" factors. The results indicate that while the minimum temperature in May (Tmin_May) establishes a shared fundamental thermal boundary for all four species, other environmental variables drive distinct ecological strategies. Specifically, July potential evapotranspiration (PET_Jul) strongly limits wetland-dependent species, canopy height (CanopyH) exerts a universally negative constraint due to shared visual field requirements, and distance to human settlements (Dist_Sett) triggers contrasting responses ranging from strict avoidance to synanthropy. Spatially, the potential breeding habitats form a geographic pattern of \"core overlap and edge differentiation.\" The Red-crowned Crane ( Grus japonensis ) and White-naped Crane ( Antigone vipio ) predominantly overlap in southwestern wetland cores, though the latter extends dendritically along river ecotones. The Common Crane ( Grus grus ) occupies the broadest farming-pastoral matrix, whereas the Demoiselle Crane ( Grus virgo ) is widely embedded within open, continuous typical steppes. Furthermore, OMI analysis (Axis 1 explained 93.0% of variance) and threshold evaluations revealed significant realized niche stratification along the fragmentation gradient. The Red-crowned Crane is highly sensitive to fragmentation, strictly relying on intact habitats with low patch density (< 8.65 patches/100 ha), whereas White-naped Crane exhibits high specialization (OMI = 3.18) for ecotones with high edge density. Conversely, Common Crane demonstrates strong adaptability to varying fragmentation (LPI > 36.8%), and Demoiselle Crane displays low tolerance for habitat heterogeneity but adapts to the steppe matrix. This study elucidates the complex, multi-variable filtering mechanisms shaping sympatric coexistence and provides a theoretical basis for formulating differentiated spatial conservation policies for endangered cranes.",
+    "score": 6.5
+  }
+]
