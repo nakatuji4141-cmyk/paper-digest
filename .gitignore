@@ -1,0 +1,4 @@
+# transient fetch output (regenerated each run)
+raw_papers.json
+*.log
+__pycache__/
