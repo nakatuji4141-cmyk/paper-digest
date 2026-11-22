@@ -1,0 +1,6 @@
+# 毎回の取得で上書きされる中間出力（コミット不要）
+raw_papers.json
+
+# Python
+__pycache__/
+*.pyc
