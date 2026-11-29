@@ -1,0 +1,305 @@
+[
+  {
+    "id": "https://openalex.org/W7163706959",
+    "title": "Trophic interactions of ants are robust to tree species loss in experimental tree plantations",
+    "authors": [
+      "Joshua Spitz",
+      "Annika Langlotz",
+      "Julian Lunow",
+      "Steffen Seitz",
+      "Xianglu Deng",
+      "Xiaojuan Liu"
+    ],
+    "venue": "Ecological Entomology",
+    "source_id": "https://openalex.org/S30982003",
+    "if_proxy": 2.13,
+    "date": "2026-11-27",
+    "doi": "https://doi.org/10.1111/een.70175",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/een.70175",
+    "cited_by": 0,
+    "matched_query": "leaf litter ant",
+    "abstract": "Whether trophic interactions of insects are robust to changes in habitat conditions remains largely unknown, despite extensive research on how such changes affect insect diversity. Higher habitat heterogeneity is often hypothesized to promote niche partitioning and complementarity in resource use among interacting species, yet evidence from animal interaction networks is sparse. In a large‐scale biodiversity experiment we tested how manipulated tree species richness influences ant–nutrient interaction networks using a replicated and standardized set of nutrient baits. The structure of ant–nutrient networks was quantified with selected quantitative network indices representing diversity, generality and specialization of interactions. Contrary to expectations, tree species richness in the experimental plantations had no direct or indirect effects on network complementarity. Instead, the diversity of interactions declined slightly with increasing tree species richness, while network generality and specialization did not change. Likewise, variation in slope curvature and leaf litter cover did not affect network structure. This indicates that higher tree diversity may influence the diversity of trophic links, but not overall network structure. These patterns are consistent with nutrient regulation theory predicting that ant foragers should concentrate interactions on resources that best satisfy the nutritional targets of colonies, reducing interaction diversity when nutritionally relevant resources are readily available. Our results suggest that for trophic networks of ants, habitat heterogeneity alters interaction frequencies rather than promoting complementarity or structural reorganization, indicating that trophic interactions of ground‐foraging ants are robust to tree species loss.",
+    "score": 9.5
+  },
+  {
+    "id": "https://openalex.org/W7239885115",
+    "title": "A trait‐based framework for aquatic plant life forms: The emergent–floating–submerged (EFS) continuum",
+    "authors": [
+      "Yang Liu",
+      "Lindsay Louise Trottier",
+      "Lars Baastrup‐Spohr",
+      "Ying Pan",
+      "Yu Cao",
+      "Ole Pedersen"
+    ],
+    "venue": "Journal of Ecology",
+    "source_id": "https://openalex.org/S11271929",
+    "if_proxy": 6.52,
+    "date": "2026-11-24",
+    "doi": "https://doi.org/10.1111/1365-2745.70510",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2745.70510",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Freshwater plants exhibit diverse life‐form strategies that allow them to persist across environments ranging from temporary flooded wetlands to deep lakes. Existing frameworks for freshwater plants, such as emergent, floating and submerged life forms, rely on the categorical classifications of species into fixed groups. Although they are widely used to describe ecological and evolutionary patterns in plant communities, these categorical schemes remain inconsistent across studies, fail to capture mixed or plastic morphologies within species and do not provide a quantitative link between fluctuating freshwater environments and plant morphology and function. Here, we introduce a continuous trait‐based framework—the emergent–floating–submerged (EFS) continuum—to describe aquatic plants based on the proportional expression of emergent, floating and submerged leaf types. Using a dataset spanning 1635 species worldwide, we show that the EFS continuum captures morphological variability that can be used to understand ecological and evolutionary plant adaptations. We found that continuous EFS traits outperform classical categorical definitions in predicting trait–environment relationships, revealing life‐form‐dependent community responses to water transparency, alkalinity and nutrient enrichment in community assembly models. We also show that the EFS framework can be used to map the evolutionary transitions among aquatic life forms. Emergent leaf strategies represent the ancestral condition within aquatic lineages and the principal source of transitions to alternative life forms, particularly submerged strategies. Floating strategies were comparatively rare and exhibited few inferred transitions. Together, these findings demonstrate that life‐form identity is more accurately represented as a continuous and evolutionarily dynamic spectrum rather than as fixed categories. Synthesis. By integrating inter‐ and intraspecific leaf variation within a unified quantitative framework, the EFS continuum provides a scalable quantitative framework for investigating functional change and ecosystem responses in freshwater systems under changing environmental conditions.",
+    "score": 9.5
+  },
+  {
+    "id": "https://openalex.org/W7125806372",
+    "title": "Is within-host viral community assembly shaped by local adaptation?",
+    "authors": [
+      "Maija Jokinen",
+      "Hanna Susi",
+      "Anna‐Liisa Laine"
+    ],
+    "venue": "Philosophical Transactions of the Royal Society B Biological Sciences",
+    "source_id": "https://openalex.org/S91660768",
+    "if_proxy": 6.55,
+    "date": "2026-11-26",
+    "doi": "https://doi.org/10.1098/rstb.2025.0300",
+    "oa_url": "https://royalsocietypublishing.org/rstb/article-pdf/doi/10.1098/rstb.2025.0300/6179798/rstb.2025.0300.pdf",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Host-parasite coevolution describes the continuous reciprocal selection driving host defence and parasite infectivity, with direct consequences for disease dynamics. While abundant evidence exists for coevolution shaping host-parasite dynamics within the 'one host-one parasite' framework, hosts are typically infected by multiple parasites, and the extent to which coevolutionary processes shape within-host parasite communities remains poorly understood. Investigating interactions between parasite communities and their hosts is essential for understanding how coevolution drives parasite diversity, competition and coexistence within hosts. Local adaptation, where parasites perform better on their local hosts compared to other hosts, arises from coevolutionary processes and can be tested using reciprocal transplant experiments. Here, we investigated the effect of coevolution on within-host viral community assembly, by reciprocally transplanting individuals of the host Plantago lanceolata into wild populations during natural viral epidemics. We combined small-RNA sequencing to identify the viral communities and joint species distribution modelling to quantify the effects of local adaptation and host characteristics on viral community assembly. Our results show that host origins vary in the extent to which local adaptation influences within-host viral diversity. Host maternal line and host origin emerged as key factors strongly influencing viral community composition and infection status. The influence of host characteristics varied across virus families, suggesting virus-specific assembly processes and variation in the potential for coevolution to shape these interactions. This article is part of the theme issue 'Ecological and evolutionary interactions between parasites across scales'.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7240092333",
+    "title": "Within-host adaptation in two ectoparasitic mites modifies their likelihood of coexistence via competition–colonization trade-offs",
+    "authors": [
+      "Inês Fragata",
+      "Óscar Godoy",
+      "Diogo Prino Godinho",
+      "Sara Magalhães"
+    ],
+    "venue": "Philosophical Transactions of the Royal Society B Biological Sciences",
+    "source_id": "https://openalex.org/S91660768",
+    "if_proxy": 6.55,
+    "date": "2026-11-26",
+    "doi": "https://doi.org/10.1098/rstb.2025.0297",
+    "oa_url": "https://royalsocietypublishing.org/rstb/article-pdf/doi/10.1098/rstb.2025.0297/6179871/rstb.2025.0297.pdf",
+    "cited_by": 0,
+    "matched_query": "species coexistence",
+    "abstract": "Adaptation to a novel host can affect coexistence between parasites by modifying traits involved in competition within hosts or transmission between hosts. Here, we test this by performing experimental evolution of the ectoparasitic spider mites Tetranychus urticae or Tetranychus evansi on tomato plants that accumulated cadmium or not, then assessing how such evolution affected their likelihood to coexist in each environment. We found that, in the presence of competitors, the dispersal rate of T. urticae was higher than that of T. evansi, the better competitor, irrespective of the selection regime or the environment. Additionally, the dispersal rate of T. urticae increased when both competitors evolved in the cadmium environment. Moreover, we found a negative correlation between dispersal rate and sensitivity to interspecific competition across populations evolving in the same selection regime, especially in the cadmium environment, indicating a competition-colonization trade-off. Model simulations using this data showed that coexistence was more likely across environments and selection regimes when allowing for extinction-recolonization dynamics, reinforcing the critical role of differences in dispersal between species for coexistence. Our results indicate that adaptation to a novel environment can shape ectoparasite coexistence by modifying both dispersal and sensitivity to competition, thus altering the competition-colonization trade-off. This article is part of the theme issue 'Ecological and evolutionary interactions between parasites across scales'.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7166586670",
+    "title": "Strategic coexistence theory for evolutionary games",
+    "authors": [
+      "Sang Woo Park"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "source_id": "https://openalex.org/S125754415",
+    "if_proxy": 10.59,
+    "date": "2026-11-25",
+    "doi": "https://doi.org/10.1073/pnas.2623502123",
+    "oa_url": "https://doi.org/10.1073/pnas.2623502123",
+    "cited_by": 1,
+    "matched_query": "community ecology",
+    "abstract": "Evolutionary game theory and ecological coexistence theory both seek to predict the outcome of competition between biological entities, be they strategies or species, but the two fields have relied on largely separate approaches. Replicator equations provide a foundation for predicting the outcome of strategic competition, but comparing how different mechanisms alter competition across games remains challenging. Inspired by modern coexistence theory from community ecology, we develop Strategic Coexistence Theory (SCT), which translates payoff-based invasion conditions at monomorphic boundary conditions into strategic niche differences and fitness differences between any two competing strategies described by classic replicator dynamics. We show that SCT recovers the classic classification of two-strategy games and also allows us to compare mechanisms for the evolution of cooperation within a shared niche-fitness difference space. In stochastic games, environmental stochasticity increases both boundary invasion growth rates, whereas in multiplayer public-goods games, nonlinear benefits can either stabilize or destabilize competition. These applications also show that the number or stability of internal equilibria generally cannot be predicted from invasion growth rates at monomorphic boundaries, illustrating a key limitation of characterizing competitive systems using boundary invasion rates alone. Together, these results show that SCT provides a coexistence-theoretic perspective for characterizing how different mechanisms alter strategy competition across games.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7239754548",
+    "title": "Metatranscriptomic Characterization of the Virome Associated with Globally Distributed Phlebotomine Sandflies",
+    "authors": [
+      "David Gabriel Nascimento Souza",
+      "João Pedro Nunes Santos",
+      "Lucas Barbosa de Amorim Conceição",
+      "David Willian Oliveira dos Santos",
+      "Gabriel Victor Pina Rodrigues",
+      "Joannan Lima Silva"
+    ],
+    "venue": "Biology",
+    "source_id": "https://openalex.org/S153489431",
+    "if_proxy": 5.84,
+    "date": "2026-11-25",
+    "doi": "https://doi.org/10.3390/biology15232176",
+    "oa_url": "https://doi.org/10.3390/biology15232176",
+    "cited_by": 0,
+    "matched_query": "community ecology",
+    "abstract": "Phlebotomine sandflies are hematophagous vectors of major medical and veterinary significance, yet their resident virome remains largely unexplored. Characterizing these viral communities is crucial to understanding vector ecology and its impact on animal and agricultural health. In this exploratory survey, we investigated viral diversity across New and Old-World lineages by mining 162 public RNA-sequencing libraries from 15 sandfly species using a validated transcriptomic pipeline. Our analysis recovered 47 non-redundant putative viral sequences representing 35 viruses across 16 families. A divergent tombus-like lineage was the most widely distributed group among Old World Phlebotomus species, alongside viruses whose characterized relatives infect plants and fungi. Notably, in the non-vector species Sergentomyia schwetzi, we recovered the two most completely assembled genomes of the survey, an iflavirus and a dicistrovirus, the first a new species and the second the first species-level record of a virus previously known only from genus-level pools. In the New World, we identified the first record of Polycipiviridae in phlebotomines, alongside a putative nodavirus in Nyssomyia neivai. Most recovered viruses were insect-specific and host-restricted; however, the tombus-like lineage was shared across five Old World Phlebotomus species, indicating that related viruses can circulate among distinct sandfly hosts. Lutzomyia nodavirus was detected at low abundance in embryonic-stage libraries, raising the question of how it is maintained between generations, which remains to be tested experimentally. These findings suggest that sandfly viromes reflect the ecological niches these insects occupy. This work expands the documented viral diversity in these species and highlights the value of publicly available transcriptomic data for continuous environmental surveillance.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7239776281",
+    "title": "Experimental transplants reveal cryptogam responses to microclimate buffering across a boreal forest‐management gradient",
+    "authors": [
+      "Shengmin Zhang",
+      "Jörgen Sjögren",
+      "Mari T. Jönsson"
+    ],
+    "venue": "Journal of Applied Ecology",
+    "source_id": "https://openalex.org/S82098733",
+    "if_proxy": 5.91,
+    "date": "2026-11-24",
+    "doi": "https://doi.org/10.1111/1365-2664.70669",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1365-2664.70669",
+    "cited_by": 0,
+    "matched_query": "forest canopy",
+    "abstract": "Understorey cryptogams are fundamental to forest biodiversity and ecosystem functioning, yet their persistence is increasingly threatened as climate warming and forest harvesting expose them to hotter, drier microclimates. Because stand structure can buffer below‐canopy temperatures and humidity, an important management challenge is to determine whether retention forestry can maintain microclimatic conditions that support sensitive cryptogams. We experimentally transplanted four bryophytes (Hylocomiadelphus triquetrus, Hylocomium splendens, Neckera oligocarpa, Hylocomiastrum umbratum) and one lichen (Lobaria pulmonaria) across a management gradient of clearcuts, retention patches and old forests in the cool, relatively dry inland boreal climate of central Sweden. We modelled seasonal growth and vitality in relation to forest management, microclimate, stand structure and thermal deviation from occurrence‐derived realised thermal reference conditions. Old forests most effectively buffered microclimates and supported the highest growth with the smallest decline in vitality. Retention patches reduced performance declines relative to clearcuts in microclimate‐sensitive taxa, but provided little additional benefit for tolerant species whose growth was maintained across treatments. Growth and vitality provided complementary indicators of performance: growth followed quadratic relationships with thermal deviation, declining under both colder‐ and warmer‐than‐reference conditions, whereas vitality declined primarily under warmer‐than‐reference conditions. Compared with old forests, performance in clearcuts and retention patches was more strongly influenced by microclimatic and structural drivers. Synthesis and applications. Maintaining canopy cover and structural continuity is important for buffering cryptogams against microclimatic stress. Conservation of old, closed‐canopy stands provides the strongest protection for sensitive bryophytes and lichens, while retention patches can partially reduce harvesting impacts but do not fully reproduce old‐forest conditions. Retention planning should therefore prioritise sufficient canopy cover and structural continuity, especially where late‐successional and thermally sensitive bryophytes and lichens are conservation targets.",
+    "score": 8.0
+  },
+  {
+    "id": "https://openalex.org/W7221771155",
+    "title": "A UNIQUE GEOSITE OF A LAVA SUBFOSSIL FOREST IN THE GALÁPAGOS",
+    "authors": [
+      "Theofilos Toulkeridis",
+      "Grace Tatiana Páez-Barrera",
+      "José Luis Muñoz",
+      "Guillermo E. ALVARADO"
+    ],
+    "venue": "GeoJournal of Tourism and Geosites",
+    "source_id": "https://openalex.org/S2764858393",
+    "if_proxy": 4.38,
+    "date": "2026-12-31",
+    "doi": "https://doi.org/10.30892/gtg.68417-1898",
+    "oa_url": "https://doi.org/10.30892/gtg.68417-1898",
+    "cited_by": 0,
+    "matched_query": "geodiversity",
+    "abstract": "The Galápagos archipelago is an extraordinary place known for its bio- and geodiversity, especially due to its extensive volcanic origin. Very frequently, a volcanic disaster or hazard may not only destroy parts of its environment, but it may also conserve parts of it. Hereby, in the northern caldera rim of the Sierra Negra volcano on Isabela Island, a remarkabl e discovery was made of a geosite, where lava flows with an age of some 3,000 years enabled the preservation of subfossil structures with more than 80 lava trees and tree moulds along 50 sites in a main area of some 2400 m2. Such structures develop when very liquid, low-viscosity basaltic pahoehoe lava flows surround the existing trees and while they burn them to the ground, they may crystallize by solidifying the basaltic pahoehoe flow, impregnating the outer texture of the trees, forming a lava tree, prior to draining down with the residual viscous to fluid basaltic lava flow. In case of tree molds, they form when lava does not drain away, while a cylindrical hollow remains in the ground. In the study area, after georeferencing all these structures, they have been subsequently described in detail. Lava trees and tree molds vary slightly in the diameter of these cylindrical structures, while they demonstrate considerable depths of 25 to 215 cm until reaching either the base or th eir root ball. Lava tree piles may reach above-ground altitudes of up to 60 cm. Based on our findings, lava trees and tree moulds appear in an area of approximately several dozen square meters between the caldera rim and a circumferential fissure. The altitude difference is about 17 m and the lava flow which covered most of the trees, has a thickness exceeding two meters, having a clear flowing direction downhill, meaning away from the caldera rim. The endemic flora which gave rise to lava trees and moulds were mainly candelabra cactus (Jasminocereus thouarsii var. sclerocarpus (Schum.) Anderson & Walk) and Scalesia (Scalesia cordata A. Stewart) in the development phase. These subfossils structures is a relevant discovery due to the enormous quantity of these features, being unique in the Galápagos.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7203812363",
+    "title": "Changes in Native Bee Foraging Behavior Following Reductions in Honeybee Density",
+    "authors": [
+      "Cody Wright"
+    ],
+    "venue": "Digital Commons - East Tennessee State University (East Tennessee State University)",
+    "source_id": "https://openalex.org/S4377196424",
+    "if_proxy": 0.09,
+    "date": "2026-12-01",
+    "doi": null,
+    "oa_url": null,
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Species competition is a key ecological process determining species coexistence and community assembly. In plant-pollinator systems, understanding how pollinators respond behaviorally to competitive interactions is critical to identifying the mechanisms that shape pollinator niche breadth and the structure of plant-pollinator communities. Theoretical models predict that changes in foraging behavior (adaptive foraging) mitigate floral resource overlap and facilitate coexistence in the presence of competitors. However, empirical tests of bee foraging responses in the absence of competitors remain limited. Here, I investigated adaptive foraging responses across three native bee species, Bombus, Osmia, and Andrena, in response to a natural fluctuation in the density of Apis mellifera, a dominant introduced competitor. The study took place in plant communities at the McLaughlin Nature Reserve in California where honeybee abundance declined significantly between 2021 and 2022, providing an opportunity to assess shifts in foraging behavior under reduced competitive pressure.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7240025790",
+    "title": "Quantifying priority effects in community assembly experiments",
+    "authors": [
+      "Benjamin M. Delory",
+      "Chelsea J. Little",
+      "Hannah Marton",
+      "Fletcher W. Halliday",
+      "Elle M. Barnes",
+      "Isabelle Stiver"
+    ],
+    "venue": "Methods in Ecology and Evolution",
+    "source_id": "https://openalex.org/S1131227",
+    "if_proxy": 6.96,
+    "date": "2026-11-26",
+    "doi": "https://doi.org/10.1111/2041-210x.70449",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/2041-210x.70449",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "The history of community assembly can affect biodiversity and ecosystem functioning. This historical contingency is often driven by priority effects, whereby species interactions are influenced by the order and timing of species arrival. Experimental manipulations of the order of arrival of species have been instrumental in elucidating the causes and consequences of priority effects. Nevertheless, quantifying priority effects is challenging due to the complexity of experimental designs and the lack of consensus regarding the most appropriate comparisons and metrics for estimating the direction and magnitude of priority effects. This paper compares approaches that differ in (1) the reference scenario against which the performance of the response species is evaluated (synchronous arrival or reverse arrival), (2) the method used to standardise the interval between species introductions and the measurement of species performance (species‐specific or assembly‐specific comparison) and (3) the metric used to quantify priority effects. Using a previously published in vitro experiment that manipulated the order of arrival of four human‐associated Bifidobacterium species as an illustrative example, we show that different approaches and metrics to quantifying priority effects can yield divergent conclusions regarding the strength and, in some cases, even the direction of priority effects. This finding underscores the importance of carefully selecting and clearly reporting the approach and metric used, as each is best suited to address distinct questions related to arrival history. When designing experiments to quantify priority effects, we recommend always including a synchronous reference where all species are introduced simultaneously and grow for the same duration as the late‐arriving (response) species in the target arrival sequence. It may help to include a reference scenario in which species are introduced sequentially, with the response species having the same time to establish and develop in the target and reference arrival sequences. Although we could not use this approach in our study case, it seems well suited to isolate order of arrival effects on species performance. Additionally, we advocate using standardised mean differences and log response ratios to quantify priority effects, as these metrics offer robust estimates and facilitate quantitative synthesis across taxa and ecosystems.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7240039258",
+    "title": "Vegetation-Associated Differences on Zokor Mounds Shape Soil Microbial Assembly and Co-Occurrence Networks on the Qinghai-Tibetan Plateau",
+    "authors": [
+      "Xiaodong Zhang",
+      "Lili Nian",
+      "Lei Li",
+      "Ibrahim Awuku",
+      "Peng Qi"
+    ],
+    "venue": "Biology",
+    "source_id": "https://openalex.org/S153489431",
+    "if_proxy": 5.84,
+    "date": "2026-11-26",
+    "doi": "https://doi.org/10.3390/biology15232187",
+    "oa_url": "https://doi.org/10.3390/biology15232187",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Vegetation succession on zokor (Eospalax baileyi) mounds illuminates microbial recovery in alpine grasslands, yet community assembly mechanisms remain unclear. We compared native grassland (CK), bare new mounds (NM), Potentilla anserina mounds (PM), and Leontopodium leontopodioides mounds (LM) on the Qinghai-Tibetan Plateau using sequencing, co-occurrence networks, null models, and redundancy analysis. CK had higher soil water content (SW), soil organic carbon (SOC), total nitrogen (TN), available phosphorus (AP), microbial biomass carbon (MBC), and microbial biomass nitrogen (MBN), but lower pH. LM had the lowest nutrient availability and highest pH. Co-occurrence network analysis showed more positive associations in CK and more negative associations in LM. Null-model analysis indicated stochastic predominance in bacterial and fungal assembly, although environmental filtering contributed significantly to bacterial structuring. Undominated processes prevailed in bacteria, while dispersal limitation was more prominent in fungal CK and LM. Bacterial βNTI was associated with SW, SOC, TN, TP, AK, MBC, and MBN, while fungal βNTI was associated with SOC, TN, AP, AK, MBC, and MBN. Redundancy analysis linked bacterial composition to AP, MBN, TP, SOC, and SW, whereas only AP significantly explained fungal composition. These findings indicate that vegetation-mediated resource changes accompany restructured mounds’ soil microbial co-occurrence patterns and assembly, informing alpine grassland restoration.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7240039369",
+    "title": "Joint effects of spatial scale and environmental factors on the assembly mechanisms of ectomycorrhizal fungal communities in subalpine meadow herbaceous plants",
+    "authors": [
+      "Tianyu Huang",
+      "Lu Wang",
+      "Jinyan Li",
+      "Wang Yonglong",
+      "Yongning Hu",
+      "Jiang Lu"
+    ],
+    "venue": "Frontiers in Microbiology",
+    "source_id": "https://openalex.org/S2484704948",
+    "if_proxy": 6.88,
+    "date": "2026-11-26",
+    "doi": "https://doi.org/10.3389/fmicb.2026.1985110",
+    "oa_url": "https://doi.org/10.3389/fmicb.2026.1985110",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Background Ectomycorrhizae (ECM) play a crucial role in maintaining plant community stability and nutrient cycling. Previous studies have primarily focused on woody plants, with relatively little attention paid to ECM in herbaceous plants. The subalpine meadows of Inner Mongolia are located in the arid-semiarid transition zone and have a fragile ecological environment. Methods Therefore, this study investigated ectomycorrhizal fungi (EMF) associated with herbaceous plants in six typical subalpine sites in this region. By integrating morphological observations, high-throughput sequencing, and network analysis, we systematically examined the diversity, community distribution patterns, and assembly mechanisms of herbaceous plant EMF. Results A total of 28 ECM morphological types were identified, dominated by carotenoid-like and filamentous forms, with the dominant clades being /tomentella-thelephora and /sebacina. Annual mean temperature, available phosphorus, and ammonium nitrogen were identified as key limiting factors. The community exhibited significant geographical clustering (R 2 = 0.307) and highly significant distance decay (p < 0.001). At the local scale, heterogeneous selection prevailed in complex habitats, whereas ecological drift dominated in homogeneous environments. Environmental heterogeneity altered the topology of co-occurrence networks, leading to geographic replacement of keystone species; SEM analysis revealed that geographic climate indirectly regulated communities through soil, while co-occurrence network complexity was strongly associated with diversity. Conclusion This study elucidates the distribution patterns and underlying mechanisms of the EMF of subalpine herbaceous plants in Inner Mongolia, providing a basis for regional biodiversity conservation and vegetation restoration.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7240086338",
+    "title": "Associations of soil properties and stand structure with fern diversity and leaf traits in a mature subtropical forest",
+    "authors": [
+      "Weixing Xue",
+      "Xianyan Wang",
+      "Ximing Quan",
+      "Byron B. Lamont",
+      "Zhaogui Yan",
+      "Jun Chen"
+    ],
+    "venue": "Frontiers in Plant Science",
+    "source_id": "https://openalex.org/S2493613807",
+    "if_proxy": 7.09,
+    "date": "2026-11-26",
+    "doi": "https://doi.org/10.3389/fpls.2026.1992500",
+    "oa_url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1992500/pdf",
+    "cited_by": 0,
+    "matched_query": "community ecology",
+    "abstract": "Understanding how local aboveground and belowground factors shape forest understory communities is central to plant community ecology, yet their relative importance may change as forest structure stabilizes during succession. We surveyed 30 plots in a mature subtropical evergreen broad-leaved forest to compare the effects of stand structure and soil properties on understory fern communities. Stand structure was characterized by mingling, crowding, and forest layer indices, while soil properties was represented by soil organic matter, total nitrogen, and total phosphorus. We recorded fern species composition and abundance, measured six leaf morphological/structural and chemical traits, and quantified species diversity, functional diversity, and community weighted mean traits. Individual environmental variables showed generally weak relationships with fern diversity, whereas multivariate analyses revealed distinct environmental associations. Stand structure was significantly associated with morphological/structural-trait PC1, while soil properties showed a stronger association with leaf-chemical-trait PC1. The SEMs identified significant positive paths from soil properties to species-diversity PC1 and from leaf chemical traits to functional-diversity PC1. However, the models explained only 10.7% and 10.6% of the variation in species- and functional-diversity PC1 scores, respectively. These findings describe associations of soil properties and stand structure with different dimensions of fern community attributes in the studied forest. Their generality requires further evaluation across additional forests and environmental conditions.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7240051182",
+    "title": "Exploring the hidden diversity and host associations of Mycena fungi in roots of tropical and subtropical plants",
+    "authors": [
+      "Chiung‐Chih Chang",
+      "Steven Wu",
+      "Chien-En Liao",
+      "Ko-Hsuan Chen"
+    ],
+    "venue": "Annals of Botany",
+    "source_id": "https://openalex.org/S2254258",
+    "if_proxy": 4.38,
+    "date": "2026-11-26",
+    "doi": "https://doi.org/10.1093/aob/mcag372",
+    "oa_url": null,
+    "cited_by": 0,
+    "matched_query": "functional diversity community",
+    "abstract": "BACKGROUND AND AIMS: Saprotrophic fungi play key roles in nutrient cycling, and some colonize living roots, though their ecological roles remain unclear. Mycena is a large genus of saprotrophic fungi inhabiting diverse substrates. While Mycena exhibits facultative biotrophy and associates with mycorrhizal hosts in temperate ecosystems, its interactions with living plants across broader geographic regions remain largely uncharacterized. METHODS: To investigate the ecological roles of Mycena in tropical and subtropical regions, this study integrates published and newly generated root fungal community datasets to identify potential hosts, assess association pattern variation across plant mycorrhizal types, and determine whether root-associated Mycena are restricted to specific clades. KEY RESULTS: Mycena associates with diverse plant families, showing particularly high occurrence in Pinaceae, Cupressaceae, Lauraceae, and Fagaceae. It was especially abundant in Pinaceae roots across both mycorrhizal-like and ordinary morphologies, appearing in 40%-56% of ordinary root samples, except in low-elevation Pinus taiwanensis. Phylogenetic analyses reveal that root-associated taxa are scattered across the phylogeny, indicating that root colonization is not clade-specific. CONCLUSIONS: These findings expand understanding of Mycena's potential host range and ecological roles in tropical and subtropical systems, and emphasize the need for functional studies to clarify its interactions with diverse living plants.",
+    "score": 6.5
+  },
+  {
+    "id": "https://openalex.org/W7239356220",
+    "title": "Scaling competition from individuals to populations",
+    "authors": [
+      "Noah J. Dean",
+      "Rafael D’Andrea"
+    ],
+    "venue": "Oikos",
+    "source_id": "https://openalex.org/S200794352",
+    "if_proxy": 3.51,
+    "date": "2026-11-24",
+    "doi": "https://doi.org/10.1002/oik.12035",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/oik.12035",
+    "cited_by": 0,
+    "matched_query": "community assembly",
+    "abstract": "Understanding species coexistence requires linking local interactions among individuals to population‐level outcomes. A major obstacle is that much of coexistence theory relies on mean‐field models that overlook spatial structure in species distributions and require more parameters than are typically available. Here, we investigate how spatial structure shapes the scaling from individuals to populations, and whether it permits meaningful simplification of interspecific interaction networks. Using spatially explicit simulations, we find a clear linear relationship between individual‐ and population‐level interaction coefficients, suggesting that interaction matrices may admit low‐dimensional structure grounded in individual‐level processes. However, this simplification does not extend to collapsing all heterospecific interactions into a single effective coefficient per species as has been recently suggested. We evaluate this stronger simplification and find that its core spatial assumption that heterospecific neighbor distributions share a common scale parameter is violated in both simulated communities and in a tropical forest. Population‐level interaction estimates from in silico removal experiments greatly outperformed the effective coefficients in predicting species abundances, suggesting that these violations of the shared‐scale assumption are a major source of error. Together, our results suggest that meaningful simplification of interspecific interaction networks is possible but takes the form of structured constraints on the interaction matrix rather than heterospecific equivalence. Identifying the sources and limits of this structure will be essential for developing mean‐field models capable of accurately predicting community assembly in spatially structured systems.",
+    "score": 6.5
+  }
+]
