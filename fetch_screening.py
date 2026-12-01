@@ -12,12 +12,18 @@ import argparse, datetime
 import oa_common as oa
 
 HISTORY_FILE = "screening_history.json"   # 判定済み（採用・不採用とも）。消さない
+LEGACY_TOPICS = {"canopy_ants", "canopy_soil_fauna"}  # 履歴がテーマ別になる前のテーマ
+
+
+def seen(hist, key, wid):
+    return f"{key}:{wid}" in hist or (wid in hist and key in LEGACY_TOPICS)
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=30)
-    ap.add_argument("--max-per-query", type=int, default=50)
+    ap.add_argument("--max-per-query", type=int, default=50, help="テーマ側に max_per_query がなければこの値")
+    ap.add_argument("--only", default=None, help="このテーマ（key）だけ取得する。カンマ区切り可")
     args = ap.parse_args()
 
     cfg = oa.load_json("config/screening_topics.json", {"topics": []})
@@ -25,13 +31,21 @@ def main():
     s = oa.since(args.days)
     items, titles = {}, set()
 
-    for t in cfg["topics"]:
+    topics = cfg["topics"]
+    if args.only:
+        keys = set(args.only.split(","))
+        topics = [t for t in topics if t["key"] in keys]
+    for t in topics:
+        extra = ""
+        if t.get("issn"):
+            extra = ",primary_location.source.issn:" + "|".join(t["issn"])
+        per = min(t.get("max_per_query", args.max_per_query), 200)
         for q in t["queries"]:
-            d = oa.get(oa.WORKS, {"filter": f"title_and_abstract.search:{q},from_publication_date:{s},is_paratext:false",
-                                  "sort": "publication_date:desc", "per-page": args.max_per_query})
+            d = oa.get(oa.WORKS, {"filter": f"title_and_abstract.search:{q},from_publication_date:{s},is_paratext:false,type:article|review{extra}",
+                                  "sort": "publication_date:desc", "per-page": per})
             for w in (d or {}).get("results", []):
                 rec = oa.to_record(w)
-                if rec["id"] in hist:
+                if seen(hist, t["key"], rec["id"]):
                     continue
                 norm = "".join(c.lower() for c in rec["title"] if c.isalnum())
                 if rec["id"] in items:

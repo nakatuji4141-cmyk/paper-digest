@@ -49,7 +49,7 @@ Twitter風のタイムラインとして読める。
 6. 候補を取得:
    ```
    python3 fetch_feed.py        # 研究者の新着論文＋その論文を引用した新着論文 → raw_feed.json
-   python3 fetch_screening.py   # テーマ別の検索結果 → raw_screening.json
+   python3 fetch_screening.py   # テーマ（タブ）ごとの検索結果 → raw_screening.json
    ```
    どちらも履歴（feed_history.json / screening_history.json）で既出を除外済み。
 
@@ -61,6 +61,8 @@ Twitter風のタイムラインとして読める。
    - **screening**: raw_screening.json の全件について、
      config/screening_topics.json の `criteria` に照らして
      `decision`（include / exclude）を判定する。迷ったら include。
+     ただし「群集生態学の重要論文」（community_ecology）は基準を厳しめにし、採用は2〜3割程度にする。
+     複数テーマにヒットした論文は、`topics` で載せるテーマを絞ってよい。
      - include なら `relation`（直接関係 / 比較・背景 / 手法 / 反証・対立 のいずれか）、
        `summary_ja`、`memo`（自分の仮説・研究とどう関係するか）
      - exclude なら `reason` を短く
@@ -82,6 +84,9 @@ Twitter風のタイムラインとして読める。
 ### 設定の変更
 - 研究者の追加・削除: `config/researchers.json`（OpenAlex の著者IDで指定）
 - スクリーニングのテーマ・検索式・判定基準: `config/screening_topics.json`
+  - テーマを1つ追加すると、ページに新しいタブが自動で増える（`tab` がタブ名）
+  - `issn` で雑誌を限定できる。新しいテーマを足したら、初回だけ
+    `python3 fetch_screening.py --days 180 --only <key>` で過去分を取り込むとよい
 - 被引用論文は研究者1人あたり上位8件まで（`fetch_feed.py --max-citing`）
 
 ## 検索内容を変えたいとき

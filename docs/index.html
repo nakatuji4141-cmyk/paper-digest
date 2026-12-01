@@ -13,8 +13,10 @@
   .wrap{max-width:680px;margin:0 auto;padding:0 14px}
   h1{font-size:18px;margin:12px 0 2px}
   .upd{color:var(--sub);font-size:12px}
-  nav.tabs{display:flex;gap:4px;margin-top:8px}
-  nav.tabs button{flex:1;border:0;background:none;padding:10px 0;font:inherit;font-weight:600;color:var(--sub);border-bottom:3px solid transparent;cursor:pointer}
+  nav.tabs{display:flex;gap:2px;margin-top:8px;overflow-x:auto;scrollbar-width:none}
+  nav.tabs::-webkit-scrollbar{display:none}
+  nav.tabs button{flex:1 0 auto;border:0;background:none;padding:10px 12px;font:inherit;font-size:14px;font-weight:600;color:var(--sub);border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+  nav.tabs button .n{font-weight:400;font-size:12px;margin-left:3px}
   nav.tabs button.on{color:var(--ink);border-color:var(--accent)}
   .filters{display:flex;gap:6px;flex-wrap:wrap;padding:10px 0}
   .filters button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:3px 11px;font:inherit;font-size:13px;cursor:pointer}
@@ -43,10 +45,7 @@
 <header><div class="wrap">
   <h1>林冠フィード</h1>
   <div class="upd" id="upd"></div>
-  <nav class="tabs">
-    <button data-tab="feed" class="on">研究者タイムライン</button>
-    <button data-tab="scr">文献スクリーニング</button>
-  </nav>
+  <nav class="tabs" id="tabs"></nav>
   <div class="filters" id="filters"></div>
 </div></header>
 <main class="wrap" id="list"></main>
@@ -66,7 +65,7 @@ function card(p,tab){
     head=`<span class="who">${esc(p.researcher)}</span>`+(p.kind==="new"?'<span class="badge">新着論文</span>':'<span class="badge cite">引用されました</span>');
     if(p.kind==="cites"&&p.cited_works?.length) extra=`<div class="cited">引用された論文：${p.cited_works.map(c=>esc(c.title)+(c.year?` (${c.year})`:"")).join(" ／ ")}</div>`;
   }else{
-    head=`<span class="who">${esc(p.topic_labels)}</span>`+(p.relation?`<span class="badge">${esc(p.relation)}</span>`:"");
+    head=(p.relation?`<span class="badge">${esc(p.relation)}</span>`:"")+((p.topics||[]).length>1?`<span class="who" style="font-weight:400;color:var(--sub)">${esc(p.topic_labels)}</span>`:"");
   }
   const why=tab==="feed"?p.why_ja:p.memo;
   return `<article><div class="top">${head}${isNew}<span class="date">${esc(p.date||"")}</span></div>
@@ -77,9 +76,26 @@ function card(p,tab){
     <div class="links"><a href="${esc(link(p))}" target="_blank" rel="noopener">論文を開く</a>${p.oa_url&&p.oa_url!==link(p)?`<a href="${esc(p.oa_url)}" target="_blank" rel="noopener">OA版</a>`:""}</div></article>`;
 }
 
+function itemsFor(tab){
+  return tab==="feed"?data.feed:data.scr.filter(p=>(p.topics||[]).includes(tab));
+}
+
+function renderTabs(){
+  const tabs=[{key:"feed",label:"研究者"},...topics];
+  const el=document.getElementById("tabs");
+  el.innerHTML=tabs.map(t=>{
+    const fresh=itemsFor(t.key).filter(p=>p.added===latest).length;
+    return `<button data-tab="${esc(t.key)}" class="${t.key===state.tab?"on":""}">${esc(t.label)}<span class="n">${fresh?"+"+fresh:""}</span></button>`}).join("");
+  el.querySelectorAll("button").forEach(b=>b.onclick=()=>{
+    state.tab=b.dataset.tab;state.filter="すべて";
+    try{localStorage.setItem("tab",state.tab)}catch(e){}
+    renderTabs();render();window.scrollTo(0,0)});
+}
+
 function render(){
-  const items=state.tab==="feed"?data.feed:data.scr;
-  const key=state.tab==="feed"?(p=>p.researcher):(p=>p.topic_labels);
+  const isFeed=state.tab==="feed";
+  const items=itemsFor(state.tab);
+  const key=isFeed?(p=>p.researcher):(p=>p.relation||"その他");
   const opts=["すべて",...new Set(items.map(key))];
   if(!opts.includes(state.filter)) state.filter="すべて";
   document.getElementById("filters").innerHTML=opts.map(o=>`<button class="${o===state.filter?"on":""}">${esc(o)}</button>`).join("");
@@ -87,19 +103,18 @@ function render(){
   const shown=items.filter(p=>state.filter==="すべて"||key(p)===state.filter);
   if(!shown.length){document.getElementById("list").innerHTML='<div class="empty">まだ論文がありません</div>';return}
   let html="",cur="";
-  for(const p of shown){ if(p.added!==cur){cur=p.added;html+=`<div class="week">${esc(cur)} 追加</div>`} html+=card(p,state.tab) }
+  for(const p of shown){ if(p.added!==cur){cur=p.added;html+=`<div class="week">${esc(cur)} 追加</div>`} html+=card(p,isFeed?"feed":"scr") }
   document.getElementById("list").innerHTML=html;
 }
 
-document.querySelectorAll("nav.tabs button").forEach(b=>b.onclick=()=>{
-  document.querySelectorAll("nav.tabs button").forEach(x=>x.classList.toggle("on",x===b));
-  state.tab=b.dataset.tab;state.filter="すべて";render();window.scrollTo(0,0)});
-
+let topics=[];
 (async()=>{
   const [f,s,m]=await Promise.all([load("feed.json"),load("screening.json"),load("meta.json")]);
   data.feed=f;data.scr=s;latest=m.updated||"";
+  topics=m.topics||[...new Set(s.flatMap(p=>p.topics||[]))].map(k=>({key:k,label:k}));
+  try{const t=localStorage.getItem("tab");if(t&&(t==="feed"||topics.some(x=>x.key===t)))state.tab=t}catch(e){}
   document.getElementById("upd").textContent=latest?`最終更新 ${latest}`:"";
-  render();
+  renderTabs();render();
 })();
 </script>
 </body>

@@ -1,6 +1,18 @@
 {
-  "_note": "スクリーニングのテーマと検索式（OpenAlex の title_and_abstract.search。AND / OR / \"フレーズ\" が使える）。queries を増減して調整",
+  "_note": "タブ＝テーマ。topics にテーマを1つ足すと、ページに新しいタブが自動で増える。queries は OpenAlex の title_and_abstract.search（AND / OR / \"フレーズ\" が使える）。issn を書くと、その雑誌に限定して検索する。max_per_query で1検索あたりの上限を変えられる。 tab はページのタブに表示する短い名前。",
   "topics": [
+    {
+      "key": "canopy_ants",
+      "label": "林冠のアリ群集",
+      "criteria": "樹上・林冠のアリ群集、アリの垂直成層、林冠と林床の比較、樹上アリの生態・行動・群集形成。単なる林床アリの研究や、農地の害虫防除のみの研究は除外。",
+      "queries": [
+        "(arboreal OR canopy) AND (ant OR ants OR Formicidae)",
+        "\"vertical stratification\" AND (ant OR ants OR Formicidae)",
+        "\"arboreal ant\" OR \"canopy ant\" OR \"tree-dwelling ant\"",
+        "(epiphyte OR \"ant garden\" OR myrmecophyte) AND (ant OR ants) AND canopy"
+      ],
+      "tab": "林冠のアリ"
+    },
     {
       "key": "canopy_soil_fauna",
       "label": "着生植物・樹冠土壌の土壌動物",
@@ -11,18 +23,44 @@
         "epiphyte AND (\"soil fauna\" OR microarthropod OR Collembola OR Oribatida OR mesofauna OR macrofauna)",
         "(\"bird's nest fern\" OR Asplenium) AND (arthropod OR invertebrate OR fauna OR ant)",
         "(bromeliad OR \"epiphytic fern\") AND (arthropod OR invertebrate OR \"soil fauna\")"
-      ]
+      ],
+      "tab": "樹冠土壌・着生植物"
     },
     {
-      "key": "canopy_ants",
-      "label": "林冠のアリ群集",
-      "criteria": "樹上・林冠のアリ群集、アリの垂直成層、林冠と林床の比較、樹上アリの生態・行動・群集形成。単なる林床アリの研究や、農地の害虫防除のみの研究は除外。",
+      "key": "community_ecology",
+      "label": "群集生態学の重要論文",
+      "criteria": "群集生態学の理論・概念・方法の前進となる論文。群集集合、メタ群集、共存理論、β多様性（turnover/nestedness）、ニッチと中立、機能・系統的多様性、遷移と群集の再集合、垂直・空間的な群集構造、撹乱と群集などについて、新しい理論・枠組み、大規模な統合解析（メタ解析・グローバルデータ）、広く使える新しい解析手法、影響力の大きい総説を採用する。特定の地域・分類群の記載的な研究、応用・保全のみの研究、単一の系での小規模な検証は除外。基準は厳しめにし、採用は全体の2〜3割程度を目安にする。",
+      "issn": [
+        "1461-023X",
+        "0012-9658",
+        "0012-9615",
+        "2397-334X",
+        "1466-822X",
+        "0022-0477",
+        "0021-8790",
+        "0030-1299",
+        "0906-7590",
+        "0003-0147",
+        "0169-5347",
+        "0962-8452",
+        "0269-8463",
+        "0305-0270",
+        "2041-210X",
+        "0028-0836",
+        "0036-8075",
+        "0027-8424"
+      ],
+      "max_per_query": 40,
       "queries": [
-        "(arboreal OR canopy) AND (ant OR ants OR Formicidae)",
-        "\"vertical stratification\" AND (ant OR ants OR Formicidae)",
-        "\"arboreal ant\" OR \"canopy ant\" OR \"tree-dwelling ant\"",
-        "(epiphyte OR \"ant garden\" OR myrmecophyte) AND (ant OR ants) AND canopy"
-      ]
+        "\"community assembly\" OR \"assembly rules\" OR \"assembly process\"",
+        "metacommunity OR \"metacommunities\"",
+        "coexistence AND (community OR competition OR niche)",
+        "\"beta diversity\" OR \"beta-diversity\" OR nestedness OR \"species turnover\"",
+        "(\"functional diversity\" OR \"phylogenetic diversity\") AND community",
+        "succession AND (community OR assembly OR reassembly)",
+        "(\"vertical stratification\" OR canopy) AND (community OR diversity) AND (arthropod OR insect OR ant)"
+      ],
+      "tab": "群集生態学"
     }
   ]
 }

@@ -19,7 +19,8 @@ build_site.py — Claude が書いた注釈を取り込み、タイムライン�
   },
   "screening": {
     "W789...": {"decision": "include", "relation": "直接関係|比較・背景|手法|反証・対立",
-                "summary_ja": "...", "memo": "自分の仮説・研究との関係"},
+                "summary_ja": "...", "memo": "自分の仮説・研究との関係",
+                "topics": ["canopy_ants"]},   # 任意：複数テーマにヒットしたとき、載せるテーマを絞る
     "W000...": {"decision": "exclude", "reason": "短く"}
   }
 }
@@ -83,10 +84,18 @@ def main():
             a = sa.get(p["id"])
             if a is None:
                 missing.append(p["id"]); continue
-            sh[p["id"]] = today
+            for k in p["topics"]:
+                sh[f"{k}:{p['id']}"] = today
             if a.get("decision") != "include":
                 exc += 1; continue
-            if p["id"] in skn:
+            p = dict(p)
+            if a.get("topics"):  # 注釈でテーマを絞り込める
+                p["topics"] = [k for k in p["topics"] if k in a["topics"]] or p["topics"]
+            if p["id"] in skn:  # 別のテーマで採用済みならテーマだけ追加
+                for x in scr:
+                    if x["id"] == p["id"]:
+                        x["topics"] = list(dict.fromkeys(x.get("topics", []) + p["topics"]))
+                        x["topic_labels"] = " / ".join(labels.get(k, k) for k in x["topics"])
                 continue
             topic = " / ".join(labels.get(k, k) for k in p["topics"])
             rec = {k: v for k, v in p.items() if k != "abstract"}
@@ -101,7 +110,8 @@ def main():
     oa.save_json("docs/screening.json", scr, indent=1)
     oa.save_json("screening_history.json", sh)
 
-    oa.save_json("docs/meta.json", {"updated": today})
+    oa.save_json("docs/meta.json", {"updated": today,
+                                     "topics": [{"key": t["key"], "label": t.get("tab", t["label"])} for t in cfg["topics"]]})
     print(f"タイムライン +{added_feed}件 / スクリーニング 採用 {inc}件・不採用 {exc}件")
     if missing:
         print(f"[warn] 注釈のない候補 {len(missing)}件（スクリーニング分は次回また候補に出ます）: {', '.join(missing[:10])}")
