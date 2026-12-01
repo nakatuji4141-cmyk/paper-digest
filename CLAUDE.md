@@ -41,6 +41,49 @@
    「論文ダイジェスト/YYYY-MM-DD」として Drive にも保存し、
    月曜の朝にどこからでも読めるようにする。
 
+## 林冠フィード（研究者タイムライン＋文献スクリーニング）
+
+ダイジェストの後に、続けて次を行う。結果は `docs/index.html`（GitHub Pages）で
+Twitter風のタイムラインとして読める。
+
+6. 候補を取得:
+   ```
+   python3 fetch_feed.py        # 研究者の新着論文＋その論文を引用した新着論文 → raw_feed.json
+   python3 fetch_screening.py   # テーマ別の検索結果 → raw_screening.json
+   ```
+   どちらも履歴（feed_history.json / screening_history.json）で既出を除外済み。
+
+7. 注釈を書く: `annotations/YYYY-MM-DD.json` を作る（形式は build_site.py 冒頭を参照）。
+   - **feed**: raw_feed.json の全件について、
+     - 関心外（医学・工学、群集生態とほぼ無関係なもの）は `{"skip": true}`
+     - それ以外は `summary_ja`（2〜3文の日本語要約。何をどう調べ、何がわかったか）と
+       `why_ja`（自分の研究との接点を1文。特になければ空文字）
+   - **screening**: raw_screening.json の全件について、
+     config/screening_topics.json の `criteria` に照らして
+     `decision`（include / exclude）を判定する。迷ったら include。
+     - include なら `relation`（直接関係 / 比較・背景 / 手法 / 反証・対立 のいずれか）、
+       `summary_ja`、`memo`（自分の仮説・研究とどう関係するか）
+     - exclude なら `reason` を短く
+   - 要旨がない論文は、タイトルと誌名から判断し、要約に「要旨はOpenAlex未収録」と書く。
+   - 自分の関心: 林冠・樹上アリの垂直成層、火山島（三宅島・奄美）の遷移とアリ群集、
+     地形×群集、nestedness/turnover、樹冠土壌・着生植物の土壌動物、
+     着生植物の林冠への移植仮説、アカメガシワの花外蜜腺（EFN）と稚樹〜成木の変化、LiDAR。
+
+8. 反映:
+   ```
+   python3 build_site.py
+   ```
+   `docs/feed.json` `docs/screening.json` `screening/library.csv` と履歴が更新される。
+
+9. 【必ずコミット】`annotations/` `docs/` `screening/` `feed_history.json`
+   `screening_history.json` をコミットしてプッシュする。
+   （raw_*.json はコミット不要）
+
+### 設定の変更
+- 研究者の追加・削除: `config/researchers.json`（OpenAlex の著者IDで指定）
+- スクリーニングのテーマ・検索式・判定基準: `config/screening_topics.json`
+- 被引用論文は研究者1人あたり上位8件まで（`fetch_feed.py --max-citing`）
+
 ## 検索内容を変えたいとき
 fetch_papers.py 冒頭の以下を編集する:
 - QUERIES_BROAD / QUERIES_NICHE … 検索語

@@ -1,0 +1,28 @@
+{
+  "_note": "スクリーニングのテーマと検索式（OpenAlex の title_and_abstract.search。AND / OR / \"フレーズ\" が使える）。queries を増減して調整",
+  "topics": [
+    {
+      "key": "canopy_soil_fauna",
+      "label": "着生植物・樹冠土壌の土壌動物",
+      "criteria": "着生植物（シダ・ラン・アナナス等）の根塊や樹冠土壌（canopy/suspended soil）に住む土壌動物・節足動物の群集、またはその比較対象として林床土壌と比べた研究。着生植物そのものの生態のみの論文は、動物との関係がなければ除外。",
+      "queries": [
+        "\"canopy soil\" AND (fauna OR arthropod OR invertebrate OR Collembola OR mite OR Acari OR Oribatida)",
+        "\"suspended soil\" AND (fauna OR arthropod OR invertebrate OR Collembola OR mite)",
+        "epiphyte AND (\"soil fauna\" OR microarthropod OR Collembola OR Oribatida OR mesofauna OR macrofauna)",
+        "(\"bird's nest fern\" OR Asplenium) AND (arthropod OR invertebrate OR fauna OR ant)",
+        "(bromeliad OR \"epiphytic fern\") AND (arthropod OR invertebrate OR \"soil fauna\")"
+      ]
+    },
+    {
+      "key": "canopy_ants",
+      "label": "林冠のアリ群集",
+      "criteria": "樹上・林冠のアリ群集、アリの垂直成層、林冠と林床の比較、樹上アリの生態・行動・群集形成。単なる林床アリの研究や、農地の害虫防除のみの研究は除外。",
+      "queries": [
+        "(arboreal OR canopy) AND (ant OR ants OR Formicidae)",
+        "\"vertical stratification\" AND (ant OR ants OR Formicidae)",
+        "\"arboreal ant\" OR \"canopy ant\" OR \"tree-dwelling ant\"",
+        "(epiphyte OR \"ant garden\" OR myrmecophyte) AND (ant OR ants) AND canopy"
+      ]
+    }
+  ]
+}
