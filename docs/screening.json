@@ -115,5 +115,598 @@
   "summary_ja": "マダガスカル原産の樹上性外来アリ Technomyrmex difficilis が新たにテキサスへ侵入。在来・外来アリ8種との攻撃性を室内で検定し、異種には高い攻撃性を示したが、本種自身の反応は受け身・防御的だった。",
   "memo": "樹上性の外来アリの例。南西諸島のアシジロヒラフシアリ（Technomyrmex 属）との関連で、島嶼の樹上アリ群集の議論に使える。",
   "added": "2026-12-01"
+ },
+ {
+  "id": "W7224422417",
+  "title": "Ecology and vertical distribution of epiphytic species of the genus Peperomia Ruiz & Pav. (Piperaceae) in the tropical montane cloud forests of the southern Western Ghats, India, with special reference to Peperomia tetraphylla (G.Forst.) Hook. & Arn",
+  "authors": [
+   "Arjun Thomas",
+   "J. Jameson"
+  ],
+  "n_authors": 2,
+  "venue": "Tropical Ecology",
+  "date": "2026-10-28",
+  "doi": "https://doi.org/10.1007/s42965-026-00457-5",
+  "oa_url": null,
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "比較・背景",
+  "summary_ja": "熱帯山地雲霧林で、着生植物サダソウ属 Peperomia の生態と垂直分布を調べた研究（要旨はOpenAlex未収録）。",
+  "memo": "着生植物の垂直分布の研究で、着生植物の林冠への移植仮説の背景になる。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7221034300",
+  "title": "Contribution to the Thrips (Thysanoptera) Fauna of the Andaman Islands: A New Species and Two New Records",
+  "authors": [
+   "Rajan Remani Rachana",
+   "Bellapu Amarendra"
+  ],
+  "n_authors": 2,
+  "venue": "Annales Zoologici",
+  "date": "2026-10-08",
+  "doi": "https://doi.org/10.3161/00034541anz2026.76.27.27",
+  "oa_url": "https://bioone.org/journals/annales-zoologici/volume-76/issue-27/00034541ANZ2026.76.27.27/Contribution-to-the-Thrips-Thysanoptera-Fauna-of-the-Andaman-Islands/10.3161/00034541ANZ2026.76.27.27.pdf",
+  "topics": [
+   "canopy_soil_fauna"
+  ],
+  "topic_labels": "着生植物・樹冠土壌の土壌動物",
+  "relation": "比較・背景",
+  "summary_ja": "アンダマン諸島で、シマオオタニワタリ（Asplenium nidus）とオジギソウから採集されたアザミウマの新種 Capitothrips kalapani を記載し、2種を新記録として報告した。",
+  "memo": "シマオオタニワタリから新種が見つかった例。着生シダに特有の節足動物相がいる可能性を示す。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7223177895",
+  "title": "Height From the Ground and Phytotelm pH Affect Prokaryotic Diversity in Epiphytic Bromeliads",
+  "authors": [
+   "Xaali O’REILLY-BERKELEY",
+   "Thomas D. Hughes",
+   "Hannah L. Mossman",
+   "Jennifer K. Rowntree",
+   "Richard F. Preziosi"
+  ],
+  "n_authors": 5,
+  "venue": "Environmental Microbiology Reports",
+  "date": "2026-10-01",
+  "doi": "https://doi.org/10.1111/1758-2229.70421",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1758-2229.70421",
+  "topics": [
+   "canopy_soil_fauna"
+  ],
+  "topic_labels": "着生植物・樹冠土壌の土壌動物",
+  "relation": "比較・背景",
+  "summary_ja": "着生アナナス2種のタンク内の原核生物群集を16S rRNAで解析し、地上からの高さとタンク水のpHが微生物の多様性に影響することを示した。",
+  "memo": "着生植物の内部環境が高さによって変わるという結果で、樹冠土壌の動物群集が高さで変わるかという問いの背景になる。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7221800287",
+  "title": "Vertical distribution of ant species in a tropical African rainforest",
+  "authors": [
+   "Alain Déjean",
+   "Maurice Leponce",
+   "Frédéric Azémar",
+   "Martin Kenné",
+   "Maurice Tindo",
+   "Axel Touchard",
+   "Jérôme Orivel",
+   "Arthur Compin"
+  ],
+  "n_authors": 8,
+  "venue": "Arthropod-Plant Interactions",
+  "date": "2026-10-01",
+  "doi": "https://doi.org/10.1007/s11829-026-10292-z",
+  "oa_url": null,
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "直接関係",
+  "summary_ja": "アフリカの熱帯雨林でアリ種の垂直分布を調べた研究（要旨はOpenAlex未収録）。",
+  "memo": "自分の研究と同じテーマ。全文を確認して手法と結果を比較したい。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7219097240",
+  "title": "Social and Spatial Organization of Dolichoderus quadripunctatus (Hymenoptera, Formicidae) Colonies in Forests, Urban Habitats, and Supercolonial Systems",
+  "authors": [
+   "S. V. Stukalyuk",
+   "Yaroslav Sydorenko"
+  ],
+  "n_authors": 2,
+  "venue": "Sociobiology",
+  "date": "2026-09-30",
+  "doi": "https://doi.org/10.13102/sociobiology.v73i3.13050",
+  "oa_url": "https://periodicos.uefs.br/index.php/sociobiology/article/download/13050/10403",
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "比較・背景",
+  "summary_ja": "樹上性のアリ Dolichoderus quadripunctatus で、森林では競争で制限された小さなコロニーだが、人為的な環境では巨大なスーパーコロニーになるという、環境に応じた社会構造の変化を調べた。",
+  "memo": "樹上アリのコロニー構造が環境で変わる例。在来の樹上アリの生態の基礎知識として。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7214787601",
+  "title": "Guardians of the canopy: two new turtle ant species (Hymenoptera: Formicidae: Cephalotes), from Ecuador’s Chocó and Amazonia, revealed by morphology and DNA barcoding",
+  "authors": [
+   "Adrián Troya",
+   "Akayky Yumbay",
+   "Elian Ilguan",
+   "Alex Pazmiño‐Palomino",
+   "Fernanda Salazar-Buenaño",
+   "David A. Donoso"
+  ],
+  "n_authors": 6,
+  "venue": "PeerJ",
+  "date": "2026-09-29",
+  "doi": "https://doi.org/10.7717/peerj.21610",
+  "oa_url": "https://doi.org/10.7717/peerj.21610",
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "比較・背景",
+  "summary_ja": "エクアドルから樹上性のナベブタアリ属 Cephalotes の新種2種を、形態とDNAで記載した。",
+  "memo": "樹上アリの分類の動向として。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7214063414",
+  "title": "Does topography matter in the canopy? Spatial variation of ant assemblages across vertical and horizontal gradients",
+  "authors": [
+   "Kohei Nakatsuji",
+   "Soki Shinkawa",
+   "Yuta Kobayashi",
+   "Shin Ugawa",
+   "Tomohiro Yoshida"
+  ],
+  "n_authors": 5,
+  "venue": "Insect Conservation and Diversity",
+  "date": "2026-09-22",
+  "doi": "https://doi.org/10.1111/icad.70146",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/icad.70146",
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "直接関係",
+  "summary_ja": "奄美大島の尾根・谷で林床と樹冠のアリ群集を比較し、地形の影響は林床より樹冠で小さいという仮説を検証した。",
+  "memo": "自分の論文（Insect Conservation and Diversity）。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7239342530",
+  "title": "The ant genus Tetraponera (Hymenoptera: Formicidae) in the Afrotropical region: taxonomic review and key to species",
+  "authors": [
+   "Philip S. Ward"
+  ],
+  "n_authors": 1,
+  "venue": "Global Biodiversity Information Facility",
+  "date": "2026-09-10",
+  "doi": "https://doi.org/10.15468/9pp33s",
+  "oa_url": "https://doi.org/10.15468/9pp33s",
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "比較・背景",
+  "summary_ja": "樹上性のアリ Tetraponera 属のアフリカ熱帯区の種を分類学的に再検討し、検索表を示した（Ward 2022の電子化データ）。",
+  "memo": "樹上アリの分類の基礎文献。日本産のナガフシアリ属との関連で。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7211912161",
+  "title": "Avian nest-boxes enhance ant assemblage diversity across altitudinal and habitat gradients in Mediterranean woodlands",
+  "authors": [
+   "Ángela Salido",
+   "J.L. Reyes-López",
+   "Deseada Parejo",
+   "Maurício Cantor",
+   "Jesús Miguel Avilés"
+  ],
+  "n_authors": 5,
+  "venue": "Basic and Applied Ecology",
+  "date": "2026-09-07",
+  "doi": "https://doi.org/10.1016/j.baae.2026.151858",
+  "oa_url": "https://www.sciencedirect.com/science/article/pii/S143917912600068X/pdf",
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "比較・背景",
+  "summary_ja": "地中海の林で鳥の巣箱を樹洞の代わりに使い、巣箱の有無と鳥の利用がアリ群集に与える影響を調べた。巣箱はアリの多様性を高めていた。",
+  "memo": "樹上の小さな空間がアリの生息場所として群集を支える例。着生植物や樹冠土壌をアリの営巣場所として考える際の参考になる。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7212121496",
+  "title": "Data from: Does topography matter in the canopy? Spatial variation of ant communities across vertical and horizontal gradients",
+  "authors": [
+   "Kohei Nakatsuji",
+   "Soki Shinkawa",
+   "Yuta Kobayashi",
+   "Shin Ugawa",
+   "Tomohiro Yoshida"
+  ],
+  "n_authors": 5,
+  "venue": "DRYAD",
+  "date": "2026-09-07",
+  "doi": "https://doi.org/10.5061/dryad.h9w0vt4zf",
+  "oa_url": "https://doi.org/10.5061/dryad.h9w0vt4zf",
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "直接関係",
+  "summary_ja": "奄美大島の26地点（尾根・谷）でベイトトラップによりアリを採集したデータセット。",
+  "memo": "自分の論文のデータ（Dryad公開）。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7203748352",
+  "title": "An insect-eating caterpillar associated with arboreal ants: life cycle, diet, social integration and substrate-borne vibrations",
+  "authors": [
+   "Sabrina Amador‐Vargas",
+   "Martín Concepción Vásquez",
+   "Amalia Victoria Ceballos‐González",
+   "Judith A. H. Smit",
+   "Yorlenis González",
+   "Lucas Augusto Kaminski"
+  ],
+  "n_authors": 6,
+  "venue": "Insectes Sociaux",
+  "date": "2026-08-20",
+  "doi": "https://doi.org/10.1007/s00040-026-01136-3",
+  "oa_url": null,
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "比較・背景",
+  "summary_ja": "樹上性のアリと共生する肉食性のイモムシについて、生活史・食性・アリ社会への統合・振動による交信を調べた研究（要旨はOpenAlex未収録）。",
+  "memo": "樹上アリと共生する昆虫の例として。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7202202120",
+  "title": "A keystone ant species (Hymenoptera: Formicidae) drives patterns of arboreal ant diversity in the canopy of a tropical coffee agroforest",
+  "authors": [
+   "Stephanie Coronado",
+   "Román A. López-Muñoz",
+   "Jonathan R. Morris",
+   "Estelí Jiménez‐Soto"
+  ],
+  "n_authors": 4,
+  "venue": "Österreichische Gesellschaft für Entomofaunistik (OEGEF)",
+  "date": "2026-08-11",
+  "doi": "https://doi.org/10.25849/myrmecol.news_036:231",
+  "oa_url": "https://myrmecologicalnews.org/cms/index.php?option=com_download&view=download&filename=volume36/mn36_231-242_printable.pdf&format=raw",
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "直接関係",
+  "summary_ja": "熱帯のコーヒーアグロフォレストの林冠で、要となる1種のアリ（キーストーン種）が樹上アリの多様性のパターンを決めていることを示した研究（要旨はOpenAlex未収録）。",
+  "memo": "樹上アリ群集の構造を優占種が決めるという視点は、樹上アリ群集の解析で優占種の効果を考える際に重要。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7172514387",
+  "title": "Limited canopy buffering of seasonal effects on soil fauna in a dragon fruit plantation",
+  "authors": [
+   "Yesica Daniela Rodríguez-Beltrán",
+   "Rubén Martínez‐Camilo",
+   "Vidal Hernández-García",
+   "Miguel Prado-López"
+  ],
+  "n_authors": 4,
+  "venue": "Applied Soil Ecology",
+  "date": "2026-08-05",
+  "doi": "https://doi.org/10.1016/j.apsoil.2026.107345",
+  "oa_url": null,
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "比較・背景",
+  "summary_ja": "ドラゴンフルーツ農園で、林冠（植物の覆い）による季節変化の緩衝が土壌動物に対して限定的であることを示した研究（要旨はOpenAlex未収録）。",
+  "memo": "林冠による緩衝と土壌動物の関係として、樹冠土壌と林床土壌の比較の背景に。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7213930365",
+  "title": "From ritual to ecology: Ceremonial use of Tillandsia langlasseana and its effects on associated fauna in the Sierra de Taxco, Guerrero, Mexico1",
+  "authors": [
+   "Lilibeth Serrano-Ocampo",
+   "Susana Valencia-Díaz",
+   "Alejandro Flores‐Palacios"
+  ],
+  "n_authors": 3,
+  "venue": "The Journal of the Torrey Botanical Society",
+  "date": "2026-08-03",
+  "doi": "https://doi.org/10.3159/torrey-d-26-00006.1",
+  "oa_url": "https://doi.org/10.3159/torrey-d-26-00006.1",
+  "topics": [
+   "canopy_soil_fauna"
+  ],
+  "topic_labels": "着生植物・樹冠土壌の土壌動物",
+  "relation": "比較・背景",
+  "summary_ja": "メキシコで、儀礼用に採取されるアナナス Tillandsia の採取が、そこに住む動物相に与える影響を2023〜2026年に調べた。",
+  "memo": "着生植物に住む動物相の調査例。採取（撹乱）の影響を見る視点は、着生植物の移植実験の設計にも関わる。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7171420374",
+  "title": "Floristic Composition and Mutualistic Interactions in Ant Gardens of a Tropical Rocky Outcrop Forest in Peru",
+  "authors": [
+   "Jehoshua Macedo-Bedoya",
+   "Fernando Camones-Gonzales",
+   "Abel Salinas-Inga",
+   "Enoc Jara-Peña",
+   "José Campos de la Cruz",
+   "Bruno Padilla-Torres",
+   "Geancarlo Alarcón",
+   "Doris Gómez Ticerán"
+  ],
+  "n_authors": 12,
+  "venue": "Forests",
+  "date": "2026-07-27",
+  "doi": "https://doi.org/10.3390/f17080873",
+  "oa_url": "https://www.mdpi.com/1999-4907/17/8/873/pdf?version=1785149990",
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "直接関係",
+  "summary_ja": "ペルーの熱帯の岩石露頭の森林で植物相を網羅的に調べ、アリ植物園（ant garden）を形成する植物とアリの共生関係を評価した。",
+  "memo": "アリが着生植物を育てるant gardenは、着生植物と樹上アリをつなぐ系として、樹冠土壌・着生植物の研究と林冠アリの研究の両方に直結する。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7169768099",
+  "title": "Carbohydrate resources drive increased ant recruitment in a saline coastal ecosystem",
+  "authors": [
+   "Lucas Gütler Rodrigues",
+   "Jefferson Bruno Bretas de Souza Oliveira",
+   "Tathiana G. Sobrinho",
+   "Vanessa Soares Ribeiro",
+   "Lucas N. Paolucci"
+  ],
+  "n_authors": 5,
+  "venue": "Die Naturwissenschaften",
+  "date": "2026-07-20",
+  "doi": "https://doi.org/10.1007/s00114-026-02136-w",
+  "oa_url": "https://link.springer.com/content/pdf/10.1007/s00114-026-02136-w.pdf",
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "比較・背景",
+  "summary_ja": "ブラジルの海岸植生で、炭水化物の供給に対するアリの反応を地表と樹上で実験的に比較し、炭水化物資源がアリの動員を大きく増やすことを示した。",
+  "memo": "樹上アリの糖資源への依存を示す実験で、EFN仮説と樹上アリの資源制限の議論に使える。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7168141425",
+  "title": "Aphid honeydew in ecosystems and the environment",
+  "authors": [
+   "Jarmo K. Holopainen",
+   "Reima Leinonen",
+   "James D. Blande",
+   "Jouni Sorvari"
+  ],
+  "n_authors": 4,
+  "venue": "Arthropod-Plant Interactions",
+  "date": "2026-07-13",
+  "doi": "https://doi.org/10.1007/s11829-026-10261-6",
+  "oa_url": "https://link.springer.com/content/pdf/10.1007/s11829-026-10261-6.pdf",
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "比較・背景",
+  "summary_ja": "アブラムシなどの甘露の組成と、生態系・環境での役割（アリとの共生を含む）を整理した総説。",
+  "memo": "樹上アリの主要な資源である甘露の総説。EFNの蜜との比較にも使える。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7167840797",
+  "title": "Seed dispersal by ants in Aristolochia kaempferi var. laevipes (Aristolochiaceae), a woody vine in Japan",
+  "authors": [
+   "Kana Watanabe-Toma",
+   "Tetsuo Ohi‐Toma"
+  ],
+  "n_authors": 2,
+  "venue": "Entomological Science",
+  "date": "2026-07-09",
+  "doi": "https://doi.org/10.1111/ens.70030",
+  "oa_url": null,
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "比較・背景",
+  "summary_ja": "日本で、つる植物ウマノスズクサ類の1 m以上の高さにある裂開した果実から、ヤマアリ属のアリが登って直接種子を運ぶ行動を初めて記録した。",
+  "memo": "日本で地上性のアリが樹上の資源を利用する例として。Entomological Science掲載の国内の事例。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7167611369",
+  "title": "Diel variation in invasion impacts: hemipterans supercharge ant ecosystem functions and reshape invertebrate communities",
+  "authors": [
+   "Mark K. L. Wong",
+   "Zohara Scott",
+   "Farhan Bokhari",
+   "Julian Kalau",
+   "Raphaël K. Didham",
+   "Melissa L. Thomas"
+  ],
+  "n_authors": 6,
+  "venue": "Authorea",
+  "date": "2026-07-07",
+  "doi": "https://doi.org/10.22541/authorea.15005772/v1",
+  "oa_url": null,
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "比較・背景",
+  "summary_ja": "オーストラリア・バロー島で、外来カイガラムシが在来イチジクに寄生すると、樹上のアリの生態系機能が昼夜で異なる形で強まり、樹上の無脊椎動物群集が再編されることを示した（Authorea版）。",
+  "memo": "甘露資源が樹上アリの機能を強める例。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7166103232",
+  "title": "Forest disturbance and the spread of invasive species disrupt diel activity patterns in New Guinea ant communities",
+  "authors": [
+   "Jan Lenc",
+   "Petr Klimeš",
+   "Bonny Koane",
+   "Vojtêch Novotný",
+   "Kateřina Sam"
+  ],
+  "n_authors": 5,
+  "venue": "Insect Conservation and Diversity",
+  "date": "2026-06-26",
+  "doi": "https://doi.org/10.1111/icad.70099",
+  "oa_url": "https://doi.org/10.1111/icad.70099",
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "直接関係",
+  "summary_ja": "パプアニューギニアの原生林と二次林で、林床と樹幹のベイトで昼夜のアリの採餌を比較。森林の撹乱と外来種の侵入が日周活動のパターンと共存のパターンを崩していた。",
+  "memo": "林床と樹幹の比較に時間軸を加えた研究。遷移段階（原生林/二次林）での比較という点でも自分の研究と直接関係する。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7165952438",
+  "title": "Invasion impacts vary across the diel cycle: hemipterans supercharge ant ecosystem functions and restructure local invertebrate communities",
+  "authors": [
+   "Mark K. L. Wong",
+   "Zohara Scott",
+   "Farhan Bokhari",
+   "Julian Kalau",
+   "Raphaël K. Didham",
+   "Melissa L. Thomas"
+  ],
+  "n_authors": 6,
+  "venue": "EcoEvoRxiv",
+  "date": "2026-06-25",
+  "doi": "https://doi.org/10.32942/x2437j",
+  "oa_url": "https://ecoevorxiv.org/repository/object/13679/download/24023/",
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "比較・背景",
+  "summary_ja": "オーストラリア・バロー島で、外来カイガラムシの寄生が樹上アリの生態系機能を昼夜で異なる形で強め、樹上の無脊椎動物群集を再編することを示した（EcoEvoRxiv版）。",
+  "memo": "上のAuthorea版と同じ研究。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7165758305",
+  "title": "Structure of Epigeic and Arboreal Ant Communities in Forest Fragments Within Agricultural Landscapes of the Brazilian Cerrado",
+  "authors": [
+   "Helivelton H. M. Araújo",
+   "Vagner Santiago do Vale",
+   "Flávio Gonçalves de Jesus",
+   "Ednaldo Cândido Rocha",
+   "Carlos de Melo e Silva‐Neto",
+   "André Cirilo de Sousa Almeida",
+   "Matheus Carneiro Heinzelmann",
+   "Márcio S. Araújo"
+  ],
+  "n_authors": 8,
+  "venue": "Insects",
+  "date": "2026-06-22",
+  "doi": "https://doi.org/10.3390/insects17060656",
+  "oa_url": "https://doi.org/10.3390/insects17060656",
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "直接関係",
+  "summary_ja": "セラードの農地に囲まれた森林断片で、地表性と樹上性のアリ群集を乾季・雨季に調べ、植生構造との関係を解析した。",
+  "memo": "地表と樹上のアリ群集を同時に比較しており、自分の研究デザインと直接比較できる。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7165621084",
+  "title": "Camponotus (Hymenoptera: Formicidae) ecomorphospace: morphological evolution mediated by nesting adaptation in South American carpenter ants",
+  "authors": [
+   "Alvaro Galbán",
+   "Philip S. Ward",
+   "Rogério Rosa da Silva",
+   "Andrea Fuster",
+   "Luciana Elizalde"
+  ],
+  "n_authors": 5,
+  "venue": "Proceedings of the Royal Society B Biological Sciences",
+  "date": "2026-06-17",
+  "doi": "https://doi.org/10.1098/rspb.2026.0514",
+  "oa_url": "https://doi.org/10.1098/rspb.2026.0514",
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "比較・背景",
+  "summary_ja": "南米のオオアリ属 Camponotus で、地中から樹冠までの営巣場所の違いが形態の進化を方向づけていることを、形態空間の解析で示した。",
+  "memo": "営巣場所（樹上か地中か）と形態の関係は、樹上と林床のアリの形質の違いを解釈する際に使える。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7164832460",
+  "title": "Functional and phylogenetic responses of arboreal ants to land use change in Neotropical savannas",
+  "authors": [
+   "Poliane Neres Morais",
+   "Flávio Camarota",
+   "Edvânia Costa de Oliveira Sá",
+   "Érica Vanessa Durães de Freitas",
+   "Frederico S. Neves",
+   "Wesley Dáttilo",
+   "Lucas N. Paolucci",
+   "Tatianne Gizelle Marques Silva"
+  ],
+  "n_authors": 9,
+  "venue": "Insect Conservation and Diversity",
+  "date": "2026-06-14",
+  "doi": "https://doi.org/10.1111/icad.70100",
+  "oa_url": null,
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "直接関係",
+  "summary_ja": "新熱帯のサバンナで、土地利用の変化に対する樹上性アリ群集の機能的・系統的な応答を調べた。",
+  "memo": "樹上アリ群集を機能・系統の両面から見た研究。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7163521172",
+  "title": "Urbanization affects colony performance of Lasius fuliginosus (Hymenoptera; Formicidae) indirectly through tree structure and resource diversity",
+  "authors": [
+   "S. V. Stukalyuk",
+   "Yaroslav Sydorenko",
+   "Mykola Kozyr"
+  ],
+  "n_authors": 3,
+  "venue": "Research Square",
+  "date": "2026-06-04",
+  "doi": "https://doi.org/10.21203/rs.3.rs-9669958/v1",
+  "oa_url": "https://www.researchsquare.com/article/rs-9669958/latest.pdf",
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "比較・背景",
+  "summary_ja": "都市化がクロクサアリ Lasius fuliginosus のコロニーの状態に、樹木の構造と資源の多様性を介して間接的に影響することを示した。",
+  "memo": "日本にも分布する樹上利用性のアリで、樹木の構造が樹上アリを支えるという点で参考になる。",
+  "added": "2026-12-01"
  }
 ]

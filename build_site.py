@@ -33,12 +33,14 @@ FEED_KEEP = 500
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default=datetime.date.today().isoformat())
+    ap.add_argument("--ann", default=None, help="注釈ファイル（既定: annotations/<date>.json）")
     args = ap.parse_args()
     today = args.date
+    ann_path = args.ann or f"annotations/{today}.json"
 
-    ann = oa.load_json(f"annotations/{today}.json", None)
+    ann = oa.load_json(ann_path, None)
     if ann is None:
-        sys.exit(f"annotations/{today}.json がありません。先に注釈を書いてください。")
+        sys.exit(f"{ann_path} がありません。先に注釈を書いてください。")
     fa, sa = ann.get("feed", {}), ann.get("screening", {})
 
     # ---- 研究者タイムライン ----
