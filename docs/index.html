@@ -38,7 +38,16 @@
   .cited{margin:8px 0 0;font-size:12.5px;color:var(--sub);border-left:3px solid var(--line);padding-left:8px}
   .links{margin-top:8px;font-size:12.5px;display:flex;gap:12px}
   .links a{color:var(--accent)}
-  .empty{color:var(--sub);text-align:center;padding:40px 0}
+  .empty{color:var(--sub);text-align:center;padding:40px 0;line-height:1.9}
+  .links{align-items:center}
+  .star{margin-left:auto;border:1px solid var(--line);background:var(--card);color:var(--sub);border-radius:999px;padding:2px 12px;font:inherit;font-size:13px;cursor:pointer}
+  .star.on{background:var(--accent2);border-color:var(--accent2);color:#fff}
+  .tools{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px}
+  .tools button{border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:8px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+  .tools button.sub{background:var(--card);color:var(--accent)}
+  .hint{color:var(--sub);font-size:12.5px;margin:4px 0 8px}
+  .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:999px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none}
+  .toast.show{opacity:1}
 </style>
 </head>
 <body>
@@ -49,12 +58,47 @@
   <div class="filters" id="filters"></div>
 </div></header>
 <main class="wrap" id="list"></main>
+<div class="toast" id="toast"></div>
 
 <script>
 const esc=s=>(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const by=p=>esc(p.authors.slice(0,4).join(", "))+(p.n_authors>4?" ほか":"")+(p.venue?` — <i>${esc(p.venue)}</i>`:"");
 const link=p=>p.doi||p.oa_url||`https://openalex.org/${p.id}`;
 let state={tab:"feed",filter:"すべて"},data={feed:[],scr:[]},latest="";
+
+let stars={};
+try{stars=JSON.parse(localStorage.getItem("stars")||"{}")}catch(e){}
+const saveStars=()=>{try{localStorage.setItem("stars",JSON.stringify(stars))}catch(e){}};
+function toast(msg){const t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),1800)}
+
+function bibKey(p){
+  const last=((p.authors[0]||"anon").split(" ").pop()||"anon").normalize("NFD").replace(/[^A-Za-z]/g,"");
+  const w=(p.title.match(/[A-Za-z]{4,}/)||["paper"])[0].toLowerCase();
+  return `${last}${(p.date||"").slice(0,4)}${w}`;
+}
+const bibEsc=s=>(s||"").replace(/[{}]/g,"");
+function toBib(p){
+  const f=[`  title = {${bibEsc(p.title)}}`];
+  if(p.authors.length) f.push(`  author = {${p.authors.map(bibEsc).join(" and ")}${p.n_authors>p.authors.length?" and others":""}}`);
+  if(p.venue) f.push(`  journal = {${bibEsc(p.venue)}}`);
+  if(p.date) f.push(`  year = {${p.date.slice(0,4)}}`);
+  if(p.doi) f.push(`  doi = {${p.doi.replace(/^https?:\/\/doi.org\//,"")}}`);
+  f.push(`  url = {${link(p)}}`);
+  const note=[p.summary_ja,p.why_ja||p.memo].filter(Boolean).join(" / ");
+  if(note) f.push(`  note = {${bibEsc(note)}}`);
+  return `@article{${bibKey(p)},\n${f.join(",\n")}\n}`;
+}
+function downloadBib(){
+  const list=Object.values(stars); if(!list.length) return;
+  const blob=new Blob([list.map(toBib).join("\n\n")+"\n"],{type:"application/x-bibtex"});
+  const a=document.createElement("a"); a.href=URL.createObjectURL(blob);
+  a.download=`rinkan-feed-${new Date().toISOString().slice(0,10)}.bib`; a.click();
+  toast(`${list.length}件をBibTeXで書き出しました`);
+}
+async function copyDois(){
+  const dois=Object.values(stars).map(p=>p.doi).filter(Boolean).map(d=>d.replace(/^https?:\/\/doi.org\//,""));
+  try{await navigator.clipboard.writeText(dois.join("\n"));toast(`${dois.length}件のDOIをコピーしました`)}catch(e){toast("コピーできませんでした")}
+}
 
 async function load(name){try{const r=await fetch(name+"?t="+Date.now());return r.ok?await r.json():[]}catch(e){return []}}
 
@@ -73,26 +117,54 @@ function card(p,tab){
     <div class="by">${by(p)}</div>
     ${p.summary_ja?`<p class="sum">${esc(p.summary_ja)}</p>`:""}
     ${why?`<div class="why">💡 ${esc(why)}</div>`:""}${extra}
-    <div class="links"><a href="${esc(link(p))}" target="_blank" rel="noopener">論文を開く</a>${p.oa_url&&p.oa_url!==link(p)?`<a href="${esc(p.oa_url)}" target="_blank" rel="noopener">OA版</a>`:""}</div></article>`;
+    <div class="links"><a href="${esc(link(p))}" target="_blank" rel="noopener">論文を開く</a>${p.oa_url&&p.oa_url!==link(p)?`<a href="${esc(p.oa_url)}" target="_blank" rel="noopener">OA版</a>`:""}<button class="star${stars[p.id]?" on":""}" data-id="${esc(p.id)}" data-kind="${tab}">${stars[p.id]?"★ 保存済み":"☆ 保存"}</button></div></article>`;
 }
 
 function itemsFor(tab){
+  if(tab==="stars") return Object.values(stars).sort((a,b)=>(b._starred||"").localeCompare(a._starred||""));
   return tab==="feed"?data.feed:data.scr.filter(p=>(p.topics||[]).includes(tab));
 }
 
 function renderTabs(){
-  const tabs=[{key:"feed",label:"研究者"},...topics];
+  const tabs=[{key:"feed",label:"研究者"},...topics,{key:"stars",label:"★ 保存"}];
   const el=document.getElementById("tabs");
   el.innerHTML=tabs.map(t=>{
-    const fresh=itemsFor(t.key).filter(p=>p.added===latest).length;
-    return `<button data-tab="${esc(t.key)}" class="${t.key===state.tab?"on":""}">${esc(t.label)}<span class="n">${fresh?"+"+fresh:""}</span></button>`}).join("");
+    const n=t.key==="stars"?Object.keys(stars).length:itemsFor(t.key).filter(p=>p.added===latest).length;
+    const lab=t.key==="stars"?(n?n:""):(n?"+"+n:"");
+    return `<button data-tab="${esc(t.key)}" class="${t.key===state.tab?"on":""}">${esc(t.label)}<span class="n">${lab}</span></button>`}).join("");
   el.querySelectorAll("button").forEach(b=>b.onclick=()=>{
     state.tab=b.dataset.tab;state.filter="すべて";
     try{localStorage.setItem("tab",state.tab)}catch(e){}
     renderTabs();render();window.scrollTo(0,0)});
 }
 
+function renderStars(){
+  document.getElementById("filters").innerHTML="";
+  const list=itemsFor("stars");
+  let html=`<div class="tools"><button onclick="downloadBib()">BibTeXをダウンロード</button><button class="sub" onclick="copyDois()">DOIをコピー</button><button class="sub" onclick="if(confirmClear())clearStars()">すべて外す</button></div>
+    <div class="hint">PaperpileのインポートからこのBibTeXファイルを読み込めます（DOI付きなので書誌情報も補完されます）。☆の保存は、このブラウザ・この端末だけに残ります。</div>`;
+  if(!list.length){document.getElementById("list").innerHTML=html+'<div class="empty">まだ保存した論文がありません<br>各論文の「☆ 保存」を押すとここに集まります</div>';return}
+  html+=list.map(p=>card(p,p._kind||"scr")).join("");
+  document.getElementById("list").innerHTML=html;
+}
+let clearArmed=false;
+function confirmClear(){ if(clearArmed) return true; clearArmed=true; toast("もう一度押すとすべて外します"); setTimeout(()=>clearArmed=false,3000); return false; }
+function clearStars(){stars={};saveStars();clearArmed=false;renderTabs();render();}
+
+document.addEventListener("click",e=>{
+  const b=e.target.closest(".star"); if(!b) return;
+  const id=b.dataset.id;
+  if(stars[id]){delete stars[id]}
+  else{
+    const p=[...data.feed,...data.scr].find(x=>x.id===id); if(!p) return;
+    stars[id]={...p,_kind:b.dataset.kind,_starred:new Date().toISOString()};
+    toast("保存しました");
+  }
+  saveStars(); renderTabs(); render();
+});
+
 function render(){
+  if(state.tab==="stars") return renderStars();
   const isFeed=state.tab==="feed";
   const items=itemsFor(state.tab);
   const key=isFeed?(p=>p.researcher):(p=>p.relation||"その他");
@@ -112,7 +184,7 @@ let topics=[];
   const [f,s,m]=await Promise.all([load("feed.json"),load("screening.json"),load("meta.json")]);
   data.feed=f;data.scr=s;latest=m.updated||"";
   topics=m.topics||[...new Set(s.flatMap(p=>p.topics||[]))].map(k=>({key:k,label:k}));
-  try{const t=localStorage.getItem("tab");if(t&&(t==="feed"||topics.some(x=>x.key===t)))state.tab=t}catch(e){}
+  try{const t=localStorage.getItem("tab");if(t&&(t==="feed"||t==="stars"||topics.some(x=>x.key===t)))state.tab=t}catch(e){}
   document.getElementById("upd").textContent=latest?`最終更新 ${latest}`:"";
   renderTabs();render();
 })();
