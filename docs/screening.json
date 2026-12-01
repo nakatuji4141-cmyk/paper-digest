@@ -1,0 +1,119 @@
+[
+ {
+  "id": "W7237333274",
+  "title": "Repeated enrichment of hexyl acetate in coreid bugs sympatric with weaver ants",
+  "authors": [
+   "Jiamei Zhong",
+   "Ziqiong Hong",
+   "Siquan Ling",
+   "Jinzhu Xu",
+   "Hang Zhang",
+   "Hualong Qiu"
+  ],
+  "n_authors": 6,
+  "venue": "Insect Science",
+  "date": "2026-11-20",
+  "doi": "https://doi.org/10.1111/1744-7917.70388",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1744-7917.70388",
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "比較・背景",
+  "summary_ja": "樹上性の捕食者ツムギアリが、ヘリカメムシ類の化学防御の進化に与える影響を検証。ツムギアリと同所的な系統では酢酸ヘキシルが多く出現し、生物検定でツムギアリへの忌避・接触毒性を示した。",
+  "memo": "樹上アリが樹上昆虫の形質を選択する捕食圧の強さを示す例。樹上アリの生態系での役割の議論に。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7236040667",
+  "title": "A step-by-step protocol for surveying bromeliad micro-ecosystems and their associated invertebrate communities",
+  "authors": [
+   "Nadia Páez",
+   "Sarah M Ravoth",
+   "Pierre Rogy",
+   "Pablo Sandoval‐Acuña",
+   "Natalie Elena Westwood",
+   "Rachel R. Leong",
+   "Diane S. Srivastava"
+  ],
+  "n_authors": 7,
+  "venue": "PLoS ONE",
+  "date": "2026-11-18",
+  "doi": "https://doi.org/10.1371/journal.pone.0359333",
+  "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0359333&type=printable",
+  "topics": [
+   "canopy_soil_fauna"
+  ],
+  "topic_labels": "着生植物・樹冠土壌の土壌動物",
+  "relation": "手法",
+  "summary_ja": "タンク型アナナス内の生態系とそこに住む無脊椎動物群集を標準的に調べるためのプロトコル。水生・陸生の大型無脊椎動物の採集方法を、植物への影響と採集の網羅性のトレードオフに応じて3通り示し、植物形態・水・デトリタスの測定項目も整理した。",
+  "memo": "着生植物の内部に住む動物群集の採集プロトコルとして、シマオオタニワタリの根塊の調査方法を組み立てる際の参考になる。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7225404055",
+  "title": "The diversity and functionality of tree‐dwelling arthropods are sustained in mixed‐species plantations compared with natural forest regeneration",
+  "authors": [
+   "Sabina Noor",
+   "Allison Pamela Yataco",
+   "Miguel Montoro Girona",
+   "Emma Despland"
+  ],
+  "n_authors": 4,
+  "venue": "Ecological Entomology",
+  "date": "2026-11-05",
+  "doi": "https://doi.org/10.1111/een.70161",
+  "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/een.70161",
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "比較・背景",
+  "summary_ja": "カナダ北方林で、混交植林地と天然更新の若いシロトウヒの樹上節足動物を比較。α・γ多様性は同程度だったが、β多様性は天然林で高く、群集組成も異なった。",
+  "memo": "アリそのものではないが、樹上節足動物群集を林分タイプ間でβ多様性（LCBD/SCBD）を使って比べる手法の例。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7225169781",
+  "title": "Coordinated intelligence in weaver ants (Oecophylla): a review of colony organization, nest construction, territoriality, and foraging.",
+  "authors": [
+   "Jithu Unni Krishnan",
+   "Romila Devi",
+   "Arjun Cheru Kutty"
+  ],
+  "n_authors": 3,
+  "venue": "RENDICONTI LINCEI",
+  "date": "2026-11-03",
+  "doi": "https://doi.org/10.1007/s12210-026-01460-7",
+  "oa_url": null,
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "比較・背景",
+  "summary_ja": "ツムギアリ属 Oecophylla のコロニー組織、巣づくり、なわばり、採餌を総説（要旨はOpenAlex未収録）。",
+  "memo": "代表的な樹上優占アリの生態を概観する総説として。",
+  "added": "2026-12-01"
+ },
+ {
+  "id": "W7236132804",
+  "title": "Aggression of the newly invasive white-footed ant, Technomyrmex difficilis (Hymenoptera: Formicidae), against native and nonnative ant species in Texas",
+  "authors": [
+   "Ethan K Ly",
+   "Robert T. Puckett"
+  ],
+  "n_authors": 2,
+  "venue": "Environmental Entomology",
+  "date": "2026-11-01",
+  "doi": "https://doi.org/10.1093/ee/nvag112",
+  "oa_url": null,
+  "topics": [
+   "canopy_ants"
+  ],
+  "topic_labels": "林冠のアリ群集",
+  "relation": "比較・背景",
+  "summary_ja": "マダガスカル原産の樹上性外来アリ Technomyrmex difficilis が新たにテキサスへ侵入。在来・外来アリ8種との攻撃性を室内で検定し、異種には高い攻撃性を示したが、本種自身の反応は受け身・防御的だった。",
+  "memo": "樹上性の外来アリの例。南西諸島のアシジロヒラフシアリ（Technomyrmex 属）との関連で、島嶼の樹上アリ群集の議論に使える。",
+  "added": "2026-12-01"
+ }
+]

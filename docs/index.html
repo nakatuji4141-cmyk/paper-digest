@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>林冠フィード</title>
+<style>
+  :root{--bg:#f6f5f1;--card:#fff;--ink:#1f2421;--sub:#6b716d;--line:#e3e1da;--accent:#2f6b4f;--accent2:#b5651d;--chip:#eef2ee}
+  @media (prefers-color-scheme:dark){:root{--bg:#151917;--card:#1e2320;--ink:#e8ebe8;--sub:#9aa29d;--line:#2d3430;--accent:#7cc09b;--accent2:#e0a46a;--chip:#26302a}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif}
+  header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+  .wrap{max-width:680px;margin:0 auto;padding:0 14px}
+  h1{font-size:18px;margin:12px 0 2px}
+  .upd{color:var(--sub);font-size:12px}
+  nav.tabs{display:flex;gap:4px;margin-top:8px}
+  nav.tabs button{flex:1;border:0;background:none;padding:10px 0;font:inherit;font-weight:600;color:var(--sub);border-bottom:3px solid transparent;cursor:pointer}
+  nav.tabs button.on{color:var(--ink);border-color:var(--accent)}
+  .filters{display:flex;gap:6px;flex-wrap:wrap;padding:10px 0}
+  .filters button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:3px 11px;font:inherit;font-size:13px;cursor:pointer}
+  .filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .week{color:var(--sub);font-size:12px;font-weight:600;margin:18px 0 6px;letter-spacing:.04em}
+  article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 15px;margin:8px 0}
+  .top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px}
+  .who{font-weight:700}
+  .badge{font-size:11px;padding:1px 8px;border-radius:999px;background:var(--chip);color:var(--accent);font-weight:600}
+  .badge.cite{color:var(--accent2)}
+  .new{font-size:10px;background:var(--accent2);color:#fff;border-radius:4px;padding:0 5px;font-weight:700}
+  .date{color:var(--sub);margin-left:auto}
+  h2{font-size:15.5px;line-height:1.45;margin:6px 0 3px}
+  h2 a{color:inherit;text-decoration:none}
+  h2 a:hover{text-decoration:underline}
+  .by{color:var(--sub);font-size:12.5px}
+  .sum{margin:8px 0 0}
+  .why{margin:8px 0 0;padding:7px 10px;background:var(--chip);border-radius:8px;font-size:14px}
+  .cited{margin:8px 0 0;font-size:12.5px;color:var(--sub);border-left:3px solid var(--line);padding-left:8px}
+  .links{margin-top:8px;font-size:12.5px;display:flex;gap:12px}
+  .links a{color:var(--accent)}
+  .empty{color:var(--sub);text-align:center;padding:40px 0}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>林冠フィード</h1>
+  <div class="upd" id="upd"></div>
+  <nav class="tabs">
+    <button data-tab="feed" class="on">研究者タイムライン</button>
+    <button data-tab="scr">文献スクリーニング</button>
+  </nav>
+  <div class="filters" id="filters"></div>
+</div></header>
+<main class="wrap" id="list"></main>
+
+<script>
+const esc=s=>(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const by=p=>esc(p.authors.slice(0,4).join(", "))+(p.n_authors>4?" ほか":"")+(p.venue?` — <i>${esc(p.venue)}</i>`:"");
+const link=p=>p.doi||p.oa_url||`https://openalex.org/${p.id}`;
+let state={tab:"feed",filter:"すべて"},data={feed:[],scr:[]},latest="";
+
+async function load(name){try{const r=await fetch(name+"?t="+Date.now());return r.ok?await r.json():[]}catch(e){return []}}
+
+function card(p,tab){
+  const isNew=p.added===latest?'<span class="new">NEW</span>':"";
+  let head,extra="";
+  if(tab==="feed"){
+    head=`<span class="who">${esc(p.researcher)}</span>`+(p.kind==="new"?'<span class="badge">新着論文</span>':'<span class="badge cite">引用されました</span>');
+    if(p.kind==="cites"&&p.cited_works?.length) extra=`<div class="cited">引用された論文：${p.cited_works.map(c=>esc(c.title)+(c.year?` (${c.year})`:"")).join(" ／ ")}</div>`;
+  }else{
+    head=`<span class="who">${esc(p.topic_labels)}</span>`+(p.relation?`<span class="badge">${esc(p.relation)}</span>`:"");
+  }
+  const why=tab==="feed"?p.why_ja:p.memo;
+  return `<article><div class="top">${head}${isNew}<span class="date">${esc(p.date||"")}</span></div>
+    <h2><a href="${esc(link(p))}" target="_blank" rel="noopener">${esc(p.title)}</a></h2>
+    <div class="by">${by(p)}</div>
+    ${p.summary_ja?`<p class="sum">${esc(p.summary_ja)}</p>`:""}
+    ${why?`<div class="why">💡 ${esc(why)}</div>`:""}${extra}
+    <div class="links"><a href="${esc(link(p))}" target="_blank" rel="noopener">論文を開く</a>${p.oa_url&&p.oa_url!==link(p)?`<a href="${esc(p.oa_url)}" target="_blank" rel="noopener">OA版</a>`:""}</div></article>`;
+}
+
+function render(){
+  const items=state.tab==="feed"?data.feed:data.scr;
+  const key=state.tab==="feed"?(p=>p.researcher):(p=>p.topic_labels);
+  const opts=["すべて",...new Set(items.map(key))];
+  if(!opts.includes(state.filter)) state.filter="すべて";
+  document.getElementById("filters").innerHTML=opts.map(o=>`<button class="${o===state.filter?"on":""}">${esc(o)}</button>`).join("");
+  document.querySelectorAll("#filters button").forEach((b,i)=>b.onclick=()=>{state.filter=opts[i];render()});
+  const shown=items.filter(p=>state.filter==="すべて"||key(p)===state.filter);
+  if(!shown.length){document.getElementById("list").innerHTML='<div class="empty">まだ論文がありません</div>';return}
+  let html="",cur="";
+  for(const p of shown){ if(p.added!==cur){cur=p.added;html+=`<div class="week">${esc(cur)} 追加</div>`} html+=card(p,state.tab) }
+  document.getElementById("list").innerHTML=html;
+}
+
+document.querySelectorAll("nav.tabs button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll("nav.tabs button").forEach(x=>x.classList.toggle("on",x===b));
+  state.tab=b.dataset.tab;state.filter="すべて";render();window.scrollTo(0,0)});
+
+(async()=>{
+  const [f,s,m]=await Promise.all([load("feed.json"),load("screening.json"),load("meta.json")]);
+  data.feed=f;data.scr=s;latest=m.updated||"";
+  document.getElementById("upd").textContent=latest?`最終更新 ${latest}`:"";
+  render();
+})();
+</script>
+</body>
+</html>

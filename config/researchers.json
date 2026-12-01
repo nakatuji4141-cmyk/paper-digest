@@ -1,0 +1,11 @@
+{
+  "_note": "追いかける研究者。id は OpenAlex の著者ID（同姓同名の別人を避けるためIDで固定）。追加は https://api.openalex.org/authors?search=名前 で検索してIDを確認",
+  "researchers": [
+    {"name": "Edmund W. Basham",           "id": "A5022289870"},
+    {"name": "Yves Basset",                "id": "A5071827136"},
+    {"name": "Stephen P. Yanoviak",        "id": "A5074439859"},
+    {"name": "Brett R. Scheffers",         "id": "A5083355562"},
+    {"name": "Petr Klimeš",                "id": "A5025169299"},
+    {"name": "Heraldo L. Vasconcelos",     "id": "A5029209202"}
+  ]
+}
